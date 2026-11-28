@@ -1,0 +1,24 @@
+\subsection{消去分裂的特征多项式纤维}
+\label{tr:parabolic-descent}
+下面局部证明 \S\ref{tr:geometry} 的断言 (ii)。设 $F$ 为所选分裂处的局部域，令 $K=\mathrm{GL}_r(\mathcal O_F)$。设 $R=R_1R_2$ 的两个首一因子互素，次数 $a,b$ 为正，常数项非零。记 $G=\mathrm{GL}_r(F)$、$M=\mathrm{GL}_a(F)\times
+\mathrm{GL}_b(F)$，并以 $U$ 表示上分块幺幂根基，它可与 $a$ 行 $b$ 列矩阵的加法空间等同。假设紧支局部常值检验函数 $f_0$ 满足
+\[
+ \int_U f_0(k m u k^{-1})\,du=0\qquad (k\in K,\ m\in M).
+\]
+对膨胀得到的特征标幂等元，这由 \S\ref{tr:label} 中的根基和得到。事实上，$mu\in K$ 迫使两个对角块都为整且可逆，从而 $u\in U(\mathcal O_F)$。约化时，各剩余类用同一测度积分。如果任意左右乘子下的有限根基和都消失，则检验函数任一固定的左右平移也有上述性质。由 $G=K M U= M U K$，外侧因子化为紧子群中的乘子和 $U$ 中的一个仿射变量替换。
+
+\begin{lemma}
+在 $G$ 上，支集位于 $R$ 的纤维中的每个共轭不变分布均湮灭 $f_0$。
+\end{lemma}
+\begin{proof}
+在此闭纤维上，有序互补子空间 $\ker R_1(g),\ker R_2(g)$ 的维数分别为 $a,b$。由 B\'ezout 恒等式，其投影算子是 $g$ 的固定多项式。因此，到互补对子空间的映射连续且等变，而所有这些对子构成的空间为 $G/M$。坐标对子上方的纤维，是具有所指定特征多项式的对角块 $(A,B)$ 构成的空间 $X$。在闭纤维上为零的检验函数被该分布湮灭，因为它的紧开支集与该纤维不交。取有限紧开覆盖，可将纤维上的检验函数延拓为紧支局部常值函数。因此，局部紧全不连通空间的 Frobenius 下降适用于该纤维上的分布，因为 $G$ 和 $M$ 都是幺模群。参见 Aizenbud、Gourevitch、Rallis 与 Schiffmann 的 \emph{Multiplicity one theorems}，定理 2.2~\cite{agrs}。
+
+具体地，下降到 $X$ 上的分布作用于下列检验函数：
+\[
+ (A,B)\longmapsto \int_K\int_U
+ f_0(k u\operatorname{diag}(A,B)u^{-1}k^{-1})\,du\,dk .
+\]
+这是下降中的商积分。在 Iwasawa 坐标 $g=kum$ 下，将 哈尔测度（Haar measure）分解为 $dk\,du\,dm$ 乘以某个固定正常数，再利用分布在 $X$ 上的不变性吸收 $m$。所列积分在 $X$ 上有紧支集。事实上，共轭以 $K$ 后，紧支集给出对角块和非对角块的界。在这里，映射 $Z\mapsto ZB-AZ$ 的逆一致有界。将 $A,B$ 分别在分裂域上三角化可见，它的行列式除符号外是非零常数 $\operatorname{Res}(R_1,R_2)$。同样的界还保证积分局部常值，并允许在积分号内对分布求值。
+
+固定对角块后，以 $u(Z)$ 共轭所得矩阵的右上块为 $ZB-AZ$。将变量从 $Z$ 换为 $A^{-1}(ZB-AZ)$，内积分就成为假设中根基积分的常数倍，因而为零。论证同样适用于非半单的对角块。
+\end{proof}

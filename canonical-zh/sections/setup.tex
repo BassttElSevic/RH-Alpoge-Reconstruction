@@ -1,0 +1,58 @@
+\section{数据、带符号和与格的两个界}\label{sz:setup} 设 $q_0$ 是 $18480$ 的正倍数，$d\equiv q_0/2-1\pmod{q_0}$ 是素数，记 $P=(q_0,d)$。以下条件规定了 $P$ 的一组容许数据 $D$。定理~\ref{thm:p1-data} 对每个充分大的整数长度都构造出这样的数据。有关形式和提升的构造假设将对每组数据分别施加。
+
+\paragraph{尺度与素位}
+正整数 $x,x_1,b$ 的对数满足
+\[
+ 10^{12}C_P\le\log L,\quad L^{100}\le x,\quad x^{10^6}\le x_1,
+ \quad x_1^{10^6}\le b,\quad (\log x_1)^6\le L,\qquad L=\log b .
+\]
+参数常数 $C_P$ 取为\srcline{New/Reduction/Data/AdmissibleData}{50}{容许性的定义}中的固定常数。特别地，$C_P\ge64$，且它是 $|c_K|$ 的上界，其中 $c_K=\gamma-\Re(L'/L)(1,\chi_d)$，$\chi_d(n)=(n/d)$。长度 $m$ 是区间 $[\sqrt x,2\sqrt x]$ 内的 2 的正整数次幂，酉秩 $r$ 是区间 $[x^5,3x^5]$ 内的 3 的正整数次幂。取 $s=22\log_2 m\le32\log x$、$\ell_0=3^{\lfloor\log_3s\rfloor+4}$、$A=3\ell_0 2^s$、$q_1=q_0A$ 及 $q_2=(q_0d)^{s+6}$，并要求 $q_1x_1\mid b$。令 $a=xb$、$K=\mathbb Q(\sqrt{-d})$ 和 $E=K(\zeta_{q_1})$。用延拓 $K$ 的一个固定嵌入的那些嵌入表示其无穷处。它们组成群 $\Phi\simeq(\mathbb Z/q_1)^\times$，且 $f=|\Phi|$。$1\bmod q_0$ 上方的纤维 $\Phi_a$ 的基数为 $A$。在 $-1$ 上方的纤维中选取满足 $|\Phi_b|L\ge A$ 的 $\Phi_b$。置 $k=r+1-m$。对每个素数 $p\le k(5r)$ 及每组 $0<i<j<\ell_0$，都不存在 $\sigma,\tau,\rho\in\Phi_b$，使得模 $q_1$ 的素于 $p$ 的部分同时有 $\tau/\sigma\equiv\pm p^i$ 和 $\rho/\sigma\equiv\pm p^j$，其中两个符号可独立选取。素位权 $\kappa(\tau)$ 在 $\Phi_b$ 上等于 $b$，在其余位置等于 $a/x_1$。
+
+两个互异的水平素数 $p_0,p_1$ 位于 $[b^{10},b^{11}]$ 中，辅助素数 $N$ 满足下述对数窗口条件。这三个素数都满足 $1\bmod q_2^2$。记 $M=p_0p_1$、$\log\bar\kappa=f^{-1}\sum_\tau\log\kappa(\tau)$ 和 $\mathrm{rd}_E=|\mathrm{disc}(E)|^{1/(2f)}$。$K$ 中存在一个代数整数，它与其共轭之积为 $M$；$E$ 中也有一个代数整数，相应乘积为 $N$。这些选择属于数据 $D$。所需窗口为
+\[
+ \log N_-\le\log N\le\log N_-+\sqrt L,\quad
+ \log N_-=m\log\bar\kappa+(m-1)\log(M\mathrm{rd}_E/(2\pi))-15L/2 .
+\]
+
+\paragraph{两个标量}
+对 $h\in\mathbb N$ 置 $j(h)=\log(h!)+h\log(M/\Omega)$，其中 $\Omega=2\pi e^{c_K}/\mathrm{rd}_E$。若 $t$ 模 $q_1$ 可逆，令 $u(t)=t\bmod q_1$，否则令 $u(t)=1$。记 $v_+=\max(v,0)$，并置
+\[
+ S(y,\tau)=\sum_{1\le\nu\le a}\Lambda(\nu)(1-\chi_d(\nu))
+       (y/\nu-\kappa(u(-\nu)\tau))_+,
+ \qquad S_0=a(\log a-\log\bar\kappa+c_1).
+\]
+这里 $c_1=c_{d,1}$ 是 \eqref{eq:R} 中模数为 1 的中心化常数。具体而言，$c_1=\Re[(L'/L)(1,\chi_d)-((s-1)\zeta(s))'/((s-1)\zeta(s))|_{s=1}-1]$，其中 $(s-1)\zeta(s)$ 在 $1$ 处取其正则值。因此 $c_1=-c_K-1$。采用 \eqref{eq:total} 的归一化，带符号的超额量与公共主高度分别为
+\begin{equation}\label{sz:height}
+ \Tot_D=\sum_{\tau\in\Phi_a}(S(a,\tau)-S_0),\qquad
+ H=mk\sum_{\tau\in\Phi}\bigl(j(\kappa(\tau))-S(\kappa(\tau),\tau)\bigr).
+\end{equation}
+记 $U=faL^3$ 和 $V=faL^4$。两项和中 $S$ 的自变量和求和所遍历的素位集均有区别。两项行列式估计均采用这里的 $H$。
+
+\paragraph{空间与映射}
+设 $X$ 为正定的秩 $k$ 空间 $X_0$ 上具有指定水平和 外尔权（Weyl weight）的代数形式空间。在选定的 $f$ 个素位 $w\mid N$ 的每一处，都有中心伸缩平移 $T_w$，其阶整除 $N-1$。分歧源空间为 $S=\bigcap_w\ker(\sum_{i=0}^{N-2}T_w^i)$。由 $S(y,\tau)$ 的自变量可区分素数和与此空间。用 $Y$ 表示秩 $r$ 的空间 $Y_0$ 上具有指定类型的主水平自守形式空间，赋予 彼得松内积（Petersson inner product）。选定的 $p_0,p_1$ 上方各素位处的有限剩余群 $G$ 通过 $\rho$ 作用。中心好类型投影算子 $e_0$ 的像为 $Y_T=e_0Y$。归一化映射的定义域维数为 $d_S=\dim_\mathbb C S$，目标空间维数为 $d_T=\dim_\mathbb C Y_T$，且 $d_X=\dim_\mathbb C X$。对由所选 贝塞尔泛函（Bessel functional）和点定义的 庞加莱映射（Poincaré map） $\Pi:X\longrightarrow Y$，全文采用如下归一化：
+\[
+ P_g=c_B c_{\rm ss}^{-1}|G|\,e_0\rho(g)\Pi|_S,\qquad g\in G .
+\]
+跷跷板恒等式给出公共单位元 $c_{\rm ss}$，第~\ref{A:section} 节的局部整除界确定正有理数 $c_B$。由中心性有 $P_g=\rho(g)P_1$。在每个无穷处，$Y_0$ 的符号为 $(r-m/2,m/2)$：除 $k$ 个正方向以外，长度为 $m-1$ 的初始串还贡献 $m/2-1$ 对双曲方向和一条负的中心直线。沿链 $\Theta_\xi$ 进行 $m$ 次提升，它的好形式成为正定末端空间 $Y_m$ 上的代数形式。
+
+一个 $m$ 重扭曲 $\xi$ 是 $U(1)$ 的权零驯分歧自守特征标，其容许的有限支集与共轭支集不交，且其范数与 $MN$ 互素。每个满足 $1\le j\le m$ 的幂 $\xi^j$ 在支集的每个素位上都有非平凡的驯分歧特征标。设 $N_\xi$ 为支集上各剩余域范数之积。当 $p\nmid N_\xi$ 时，称该扭曲在 $p$ 处容许。支集为空的平凡扭曲记作 $1$。对一个同构 $\iota:\mathbb C\simeq\overline{\mathbb Q}_p$，记 $|z|_\iota=|\iota z|_p$，其中 $|p|_p=p^{-1}$ 且 $O_\iota=\{z:|z|_\iota\le1\}$。代数形式的整性是指其每个阿代尔值经有限处局部作用的逆变换后均落入整 外尔模（Weyl module）。用 $\mathcal I\subset S$ 表示对每个 $p,\iota$ 均为整的源形式，用 $\mathcal L_{\xi,\iota}$ 表示链末端的相应模。
+
+\paragraph{指数与余体积平方}
+对 $Y_T$ 中的有指标有限族 $y=(y_i)$，断言 $\operatorname{IndexLe}(y,\Delta)$ 中的量词按如下顺序排列。存在一组数 $e_p\ge0$，使每个有限素数集 $F$ 均满足 $\sum_{p\in F}e_p\log p\le\Delta$。对每个素数 $p$ 和其上方的每个 $\iota$，都存在一个以 $y$ 的指标集为行列指标、系数在 $O_\iota$ 中的方阵 $u_\iota$，满足
+\begin{equation}\label{sz:index}
+ |\det u_\iota|_\iota\ge p^{-e_p},\qquad
+ \Theta_\xi\!\left(\sum_j (u_\iota)_{ij}y_j\right)\in\mathcal L_{\xi,\iota}
+ \quad\text{对所有 }i\text{ 以及所有 }\xi\text{ 处容许 }p.
+\end{equation}
+对固定的同构，同一组行必须适用于每个容许扭曲。
+
+对所有末端类代表处 $\Theta_1z$ 的指定坐标分别施以 $\sigma\in\operatorname{Aut}(\mathbb C)$，所得向量记为 $v_\sigma(z)$。在这些坐标下，类上的配对由有理正定矩阵 $G_{\rm cl}$ 给出。置 $N_\sigma(z)=v_\sigma(z)^*G_{\rm cl}v_\sigma(z)$。则
+\begin{equation}\label{sz:covol}
+ \operatorname{CovolumeLe}(y,c)\quad\Longleftrightarrow\quad
+ \left|\det\bigl(v_\sigma(y_i)^*G_{\rm cl}v_\sigma(y_j)\bigr)_{ij}\right|
+       \le e^c\qquad(\sigma\in\operatorname{Aut}(\mathbb C)).
+\end{equation}
+在对坐标施行作用\emph{之后}才形成格拉姆矩阵，因此对每个域自同构它均半正定。即使 $G_{\rm cl}$ 是有理矩阵，此顺序也至关重要，因为任意 $\sigma$ 未必与复共轭可交换。
+
+\paragraph{结论及其依赖条件}
+固定一组容许数据 $D$，第~\ref{A:section}、\ref{B:frontier} 和 \ref{c3:frontier} 节的假设推出逐点行列式估计 \eqref{eq:det}。\hyperref[A:main]{定理 A（Theorem A）} 与 \hyperref[B:statement]{定理 B（Theorem B）} 给出一个线性无关族，其余体积平方较小且指数可控。\hyperref[c3:statement]{定理 C（Theorem C）} 应用于同一个族。第~\ref{sz:comparison} 节由此导出所需估计，并说明假设~\ref{hyp:scale} 所需的量词。附录~\ref{sz:register} 列出构造中仍列为假设的步骤。

@@ -1,0 +1,317 @@
+% Includable section; requires amsmath, amssymb. Labels have prefix B:.
+\section{源形式的分散与行列式族的选取}
+\label{B:section}
+
+沿用第~\ref{sz:setup} 节的记号，以 \(Q=\rho(e_0)\) 表示良型投影算子，于是 \(Y_T=QY\)。在整个源空间上，与剩余作用对应的映射为
+\[
+  G=\prod_{i=0}^1\prod_{w\mid p_i\text{ 选定}}\mathrm{GL}_r(\mathbb F_w),
+  \qquad B_g=|G|Q\rho(g)\Pi:X\longrightarrow Y_T.
+\]
+将 \(B_g\) 限制到 \(S\)，再乘以定理~\ref{A:main} 中的非零标量 \(c_B c_{\rm ss}^{-1}\)，所得恰为 \(P_g\)。
+
+\needspace{3\baselineskip}\phantomsection\label{B:statement}
+\paragraph{定理 B　分散（Theorem B (spreading)）}
+在第~\ref{B:frontier} 节的假设 F0--F7 下，有
+\begin{equation}
+\label{B:theorem}
+ d_T>0,\qquad
+ |t|d_S\le5d_T\log(1+2b^2),\qquad
+ \dim\sum_{g\in t}P_g(S)\ge(1-4/b^2)d_T
+\end{equation}
+其中三个结论对同一个有限集 \(t\subseteq G\) 成立。算术假设给出的两个估计~\eqref{B:near} 和~\eqref{B:moment} 作用于同一缩放后的映射。
+
+\subsection{从两个 \namedresult{hs-moment-estimates}{希尔伯特–施密特估计（Hilbert–Schmidt estimates）}到一个新的平移}
+\label{B:one} 在源空间选取坐标，用源端的类与 贝塞尔坐标（Bessel coordinate）组成的数对编号（坐标同构包含由格的尺度决定的中心平移）。在这些坐标下，\(X\) 是非零欧氏空间。置 \({\Pi_{\rm sc}}=(\operatorname{vol}(K_{\rm pr})\nu)^{-1/2}\Pi\)，其中 \(K_{\rm pr}\) 为主同余层，\(\nu>0\) 为幺幂群的余体积。体积和余体积均为正。采用 希尔伯特–施密特范数（Hilbert--Schmidt norm） \(\|C\|_{\rm HS}^2=\operatorname{tr}(C^*C)\)。算术论证给出的估计为
+\begin{align}
+ \|Q{\Pi_{\rm sc}}\,\operatorname{pr}_Z\|_{\rm HS}^2
+ &\ge \dim Z-5b^{-4}d_X\quad(Z\subset X), \label{B:near}\\
+ d_T\sum_{g\in G}\|{\Pi_{\rm sc}}^*\rho(g){\Pi_{\rm sc}}\|_{\rm HS}^2
+ &\le |G|(1+9b^{-4})d_X^2. \label{B:moment}
+\end{align}
+下文将它们归约到更基本的前提。对 \(Z=X\)，由于 \(b\ge1000\) 且 \(d_X>0\)，式~\eqref{B:near} 给出 \(\|Q{\Pi_{\rm sc}}\|_{\rm HS}^2>0\)。因此 \(d_T>0\)。置 \(\epsilon=(8b^2)^{-1}\)。由容许的尺度可知 \(5b^{-4},9b^{-4}\le\epsilon\) 且 \(0<\epsilon<1/16\)。
+
+令 \(F\subset Y_T\)、\(\alpha=\dim F/d_T\)、\(C_g=\rho(g){\Pi_{\rm sc}}{\Pi_{\rm sc}}^*\rho(g)^*\)。由迹的循环性，
+\[
+ \langle C_g,C_h\rangle_{\rm HS}
+ =\|{\Pi_{\rm sc}}^*\rho(g^{-1}h){\Pi_{\rm sc}}\|_{\rm HS}^2 .
+\]
+对两个下标都求和，再与 \(\operatorname{pr}_F\) 配对取迹，得到恒等式
+\[
+ \left\|\sum_g C_g\right\|_{\rm HS}^2
+ = |G|\sum_g\|\Pi_{\rm sc}^*\rho(g)\Pi_{\rm sc}\|_{\rm HS}^2,
+ \qquad
+ \operatorname{tr}(\operatorname{pr}_F C_g)
+ = \|\operatorname{pr}_F\rho(g)\Pi_{\rm sc}\|_{\rm HS}^2.
+\]
+在算子空间中应用 \namedresult{cauchy-schwarz}{柯西–施瓦茨不等式（Cauchy–Schwarz inequality）}，并用式~\eqref{B:moment}，得
+\[
+ \left(\frac1{|G|}\sum_g
+     \|\operatorname{pr}_F\rho(g){\Pi_{\rm sc}}\|_{\rm HS}^2\right)^2
+ \le\alpha(1+\epsilon)d_X^2 .
+\]
+由于 \(2\sqrt{\alpha(1+\epsilon)}\le\alpha+1+\epsilon\)，存在满足 \(\|\operatorname{pr}_F\rho(g){\Pi_{\rm sc}}\|_{\rm HS}^2
+\le(1+\alpha+\epsilon)d_X/2\) 的 \(g\)。置 \(Z=(Q\rho(g){\Pi_{\rm sc}})^{-1}F\)。在 \(Z\) 上，映射 \(Q\rho(g){\Pi_{\rm sc}}\) 与 \(\operatorname{pr}_F\rho(g){\Pi_{\rm sc}}\) 相同，因为与 \(Y_T\) 正交的分量也与 \(F\) 正交。此外，\(Q\) 与酉算子 \(\rho(g)\) 可交换。故
+\[
+ \dim Z-\epsilon d_X
+ \le\|Q{\Pi_{\rm sc}}\operatorname{pr}_Z\|_{\rm HS}^2
+ =\|\operatorname{pr}_F\rho(g){\Pi_{\rm sc}}\operatorname{pr}_Z\|_{\rm HS}^2
+ \le(1+\alpha+\epsilon)d_X/2.
+\]
+变换坐标或将映射乘以非零标量，均保持每个子空间原像的维数。特别地，\(Q\rho(g){\Pi_{\rm sc}}\) 和 \(B_g\) 给出的原像具有相同维数。由此已证，对每个 \(F\subset Y_T\) 都存在 \(g\) 使得
+\begin{equation}
+\label{B:spread}
+ \dim B_g^{-1}F\le\left(\frac{1+\alpha}{2}
+                  +\frac32\epsilon\right)d_X .
+\end{equation}
+此论证用到了未经投影的完整矩~\({\Pi_{\rm sc}}^*\rho(g){\Pi_{\rm sc}}\)，以及对 \(Q{\Pi_{\rm sc}}\) 的投影下界估计。
+
+\subsection{带基数上界的贪心选取}
+\label{B:greedy} 若 \(c=d_T-\dim F>16\epsilon d_T\)，则将式~\eqref{B:spread} 用于 \(F\)。由 \(B_g\) 诱导的到 \(Y_T/F\) 的映射的核为 \(B_g^{-1}F\)，因此
+\[
+ \dim(F+B_g(X))-\dim F
+ \ge (\tfrac12(1-\alpha)-\tfrac32\epsilon)d_X
+ \ge \tfrac25(1-\alpha)d_X.
+\]
+事实上 \(\tfrac12-\tfrac3{32}=\tfrac{13}{32}>\tfrac25\)。记 \(\lambda=2d_X/(5d_T)>0\)。从 \(F=0\) 开始，可以进行第一步，而所得增量不超过 \(d_T\)，故 \(\lambda\le1\)。每当余维数超过 \(16\epsilon d_T\)，均有一个平移使其降至至多 \((1-\lambda)c\le e^{-\lambda}c\)。由于增量为正，该平移必未在之前选过。达到阈值即停止，否则至多取
+\[
+ j=\left\lceil\lambda^{-1}\log(1/(16\epsilon))\right\rceil
+\]
+步。经过 \(j\) 步后，缺失的比例至多为 \(e^{-j\lambda}\le16\epsilon\)。若提前停止，所求结论也已成立。由于 \(j\lambda\le1+\log(1/(16\epsilon))\)，这样得到的集合 \(t\) 同时满足
+\begin{align}
+ |t|d_X&\le\tfrac52(1+\log(1/(16\epsilon)))d_T
+ \le5d_T\log(1+2b^2),\label{B:count}\\
+ \dim\sum_{g\in t} B_g(X)&\ge(1-16\epsilon)d_T
+ =(1-2/b^2)d_T.\label{B:full}
+\end{align}
+式~\eqref{B:count} 的第二个不等式由 \(1/(16\epsilon)=b^2/2\le1+2b^2\) 和 \(\log(1+2b^2)\ge1\) 得出。上述论证对所述维数比均适用，所取平移的个数没有隐含的取整步骤。
+
+\subsection{限制到分歧形式所造成的损失}
+\label{B:ramification} 在整除 \(\pi\) 的 \(f\) 个素位处，标量平移的阶均整除 \(N-1\)。由式~\eqref{A:dimension} 中自由层的维数计数，定义 \(S\) 的交空间满足
+\begin{equation}
+\label{B:codim}
+ d_X-d_S\le \frac{f}{N-1}d_X\le b^{-8}d_X,
+\end{equation}
+这里使用了 \(f\le b\) 与 \(N-1\ge b^9\)。
+
+选取向量空间补 \(X=S\oplus C\)。对\emph{同一}集合 \(t\)，\(\sum_g B_g(X)\) 的维数不超过 \(\sum_g B_g(S)\) 的维数加上 \(|t|\dim C\)。由式~\eqref{B:count} 和~\eqref{B:codim}，得
+\[
+ |t|(d_X-d_S)\le 5 b^{-8}\log(1+2b^2)d_T
+ \le (2/b^2)d_T .
+\]
+最后一个不等式例如可由 \(\log(1+2b^2)\le 2b^2\) 和 \(b^4\ge5\) 得到。将限制后的各映射乘以 \(c_Bc_{\rm ss}^{-1}\) 不改变其像空间。因此
+\[
+ \sum_{g\in t}P_g(S)=\sum_{g\in t}B_g(S),\qquad
+ \dim\sum_{g\in t}P_g(S)\ge(1-4/b^2)d_T.
+\]
+由于 \(d_S\le d_X\)，式~\eqref{B:count} 也给出 \(|t|d_S\) 的上界。这样便由式~\eqref{B:near} 至~\eqref{B:moment} 证得式~\eqref{B:theorem}。
+
+\subsection{两个矩估计的算术来源}
+\label{B:arithmetic} 现进一步追溯式~\eqref{B:near} 和~\eqref{B:moment} 的来源。采用式~\(D\) 的填充数据，记 \(M=p_0p_1\)，以 \(R\subset G=G_0\times G_1\) 表示 贝塞尔子群（Bessel subgroup）的约化。令 \(\delta\) 为各局部 Bessel 形式次数之积，\(\mu\) 为标准秩 \(r\) 定格的属的质量。置
+\[
+ I_0=|R|d_X,\qquad I_*=d_X^2/(\delta\mu),\qquad q_g={\Pi_{\rm sc}}^*\rho(g){\Pi_{\rm sc}}.
+\]
+类代表 \(h_c\)、截断函数 \(\beta_c\) 及向量值 贝塞尔函数（Bessel function） \(W\) 均取自填充数据。以 \(\mathcal A(g;c,c')\) 表示矩阵
+\[
+ \sum_{\gamma:\ h_c^{-1}\gamma h_{c'}\in K,\,
+             \operatorname{red}(h_c^{-1}\gamma h_{c'})=g}
+ \int \beta_c(x)\beta_{c'}(\gamma^{-1}x)
+             W(x)W(\gamma^{-1}x)^*\,dx .
+\]
+这里 \(K\) 是格的稳定子，积分在填充模型的各实酉群之积上进行，求和遍历有理点。取由 \((c,i)\) 编号的源端标准正交基，则 \(q_g\) 的各分块等于上述分块除以 \(\nu\)。若内积约定对第二个变量线性，则还需对各矩阵元逐个取共轭。特别地，\(\|q_g\|_{\rm HS}^2=\nu^{-2}\sum_{c,c'}\|\mathcal A(g;c,c')\|^2\)。
+
+为得到这一恒等式，从两个 庞加莱级数（Poincaré series）的 彼得松内积（Petersson inner product）出发，将与 \((c,i)\) 对应的级数展开为其种子函数，再把另一列级数在类点 \(h_c\) 由 \(g\) 的一个代表平移后求值。种子函数的有限支集恰好选出上式中的同余条件，并给出因子 \(\operatorname{vol}(K_{\rm pr})\)。用实同胚作变量代换，便得到两个截断函数和 贝塞尔函数的乘积。以 \((\operatorname{vol}(K_{\rm pr})\nu)^{-1/2}\) 缩放两个级数产生因子 \(\nu^{-1}\)。F1 要求由周期定义的 \(\Pi\) 与此级数在适配模型中相符，并满足归一化的种子和分块恒等式。这里振幅积分的绝对可和性由第~\ref{B:cutoff} 节的控制估计得到。
+
+\paragraph{Bessel 子群附近}
+记 \(r_\psi(g)\) 为将同一振幅和限制在 贝塞尔子群后按分块得到的算子。它在 \(R\) 上给出一个酉表示，并在 \(R\) 之外延拓为零。作用和迹在论证中的用法如下。对 \(t\in R\)，与列所对应的类及 \(t^{-1}\) 相配的一个有理 Bessel 项指定一个新类和一次 贝塞尔坐标的酉变换。在该列只保留 Bessel 项的和中，新类处的分块等于这个酉矩阵（是否取共轭由内积约定决定），其余分块均为零。事实上，可将该项移到单位分块，在那里对两个截断函数和 贝塞尔函数积分，得到单位矩阵的 \(\nu\) 倍。F1 的适配恒等式包含这一单位分块的归一化以及类坐标的变换。连续作两次这样的项变换，相应矩阵相乘。将有理项换为其逆，可见群元素与其逆所对应的分块互为伴随。因此 \(r_\psi(1)=1\)，且 \(r_\psi\) 在 \(R\) 上为酉算子。对完整的和在右侧作同样的变量代换，得到 \(q_{gt}=q_g r_\psi(t)\)。对 \(u\in X\)，此时 \(d=\rho(t){\Pi_{\rm sc}}u-{\Pi_{\rm sc}}r_\psi(t)u\) 对每个 \(g\) 都满足 \({\Pi_{\rm sc}}^*\rho(g)^{-1}d=0\)，故与所有 \(\rho(g){\Pi_{\rm sc}}X\) 的线性张成空间正交。它本身又属于该空间，因此 \(d=0\)。这就证明了 \(\rho(t){\Pi_{\rm sc}}={\Pi_{\rm sc}}r_\psi(t)\)。令 \(E_g=q_g-r_\psi(g)\)，从而 \(E_{sg}=r_\psi(s)E_g\)，且当 \(s\in R\) 时 \(E_{gs}=E_gr_\psi(s)\)。记 \(\Omega_i=R G_i\)，其中 \(G_i\) 作为一个因子嵌入。所需的定量估计为
+\begin{equation}
+\label{B:nearBessel}
+ \sum_{g\in\Omega_i}\|E_g\|_{\rm HS}^2\le b^{-12}I_0
+ \qquad(i=0,1).
+\end{equation}
+对 \(g\in R\)，有 \(E_g=({\Pi_{\rm sc}}^*{\Pi_{\rm sc}}-1)r_\psi(g)\)，故其 希尔伯特–施密特范数的平方为常数。将式~\eqref{B:nearBessel} 限制在 \(R\) 上，再除以 \(|R|>0\)，得
+\begin{equation}
+\label{B:defect}
+ \|{\Pi_{\rm sc}}^*{\Pi_{\rm sc}}-1\|_{\rm HS}^2\le b^{-12}d_X .
+\end{equation}
+对每个子空间 \(Z\subset X\)，
+\[
+ \|{\Pi_{\rm sc}}\operatorname{pr}_Z\|_{\rm HS}^2
+ =\dim Z+\operatorname{tr}(\operatorname{pr}_Z({\Pi_{\rm sc}}^*{\Pi_{\rm sc}}-1))
+ \ge\dim Z-b^{-6}d_X\ge\dim Z-b^{-4}d_X.
+\]
+此外 \(\|q_1\|_{\rm HS}^2\le(1+b^{-6})^2 d_X\le 2d_X\)。
+
+为证式~\eqref{B:nearBessel}，按联结对各项分组。对约化的子集 \(\Omega\)，令 \(\mathcal E(\Omega)\) 为标架判别式非零的各项按联结分别计算的截断振幅范数平方和。联结由 \(v,\gamma^{-1}v\) 的类的有序对组成，是一个子模，取值于迷向标架所张空间的正交补模去该张成空间所得的商中，其中 \(v\) 与标架张成空间及该空间的 \(\gamma\) 平移均正交。令 \(\operatorname{meetNorm}(g)\) 为标架张成空间与其平移有非平凡交的各素位的范数之积。近对计数给出如下上界。若在整个 \(\Omega\) 上均有 \(0<z\le\operatorname{meetNorm}(g)\)，则
+\[
+ \mathcal E(\Omega)/\nu^2\le (b^{2f}/z)^k I_*;
+\]
+在归一化的截断二阶矩中，不同联结类或零判别式项带来的误差为 \(b^{-kf}I_0\)，而移去截断所产生误差的范数平方至多为 \(b^{-40}I_0\)（F2--F4）。在避开非平凡单位根标量陪集的区域内，贝塞尔子群之外的项恰是剩余项。按联结展开平方，再在所有分块组成的空间内使用三角不等式，得
+\begin{equation}
+\label{B:rootbound}
+ \sqrt{\sum_{g\in\Omega}\|E_g\|_{\rm HS}^2}
+ \le\sqrt{\mathcal E(\Omega)/\nu^2}+ b^{-15}\sqrt{I_0},
+\end{equation}
+这里用到了 \(kf\ge40\) 和 \(2b^{-20}\le b^{-15}\)。对 \(\Omega_i\)，这些约化在另一个素数及其共轭处与一个 Bessel 元素相符。由第一个标架向量可知它们避开标量陪集，由层素数的可比性可知 \(z\ge(M/b)^f\)。填充界 \(I_*\le(M/b^6)^{kf}I_0\) 和 \(kf\ge40\) 给出
+\[
+ (b^{2f}/z)^k I_*\le b^{-3kf}I_0\le b^{-30}I_0.
+\]
+因此式~\eqref{B:rootbound} 的右端至多为 \(2b^{-15}\sqrt{I_0}\)。取平方并用 \(4b^{-30}\le b^{-12}\)，即得式~\eqref{B:nearBessel}。
+
+\paragraph{投影到良型的代价}
+在素数 \(p_i=q\) 处，\(f\) 个域各有 \(q\) 个元素。该素数处的良型幂等元 \(e_i^{\rm pr}\) 是对一组次数为 \(r\) 的标号元组求和得到的，各标号在每个素位均被允许，且至少在一个素位本原。所谓被允许，指相应多项式首一、无平方因子，且在零或域中的任何 \(M_0\) 次单位根处没有根，其中 \(M_0=q_2\) 是第~\ref{sz:setup} 节的排除模数。所谓本原，指多项式不可约且有一个阶为 \(q^r-1\) 的根。对无平方因子标号的每个不可约因子 \(p\)，记 \(d=\deg p\)，并在 \(\mathbb F_{q^d}^\times\) 中选取一个根。将此循环群与其对偶作忠实识别，这一识别与取 \(q\) 次幂可交换，故根的 \(d\) 次 弗罗贝尼乌斯轨道（Frobenius orbit）给出特征标的一个 \(d\) 次轨道。由引理~\ref{lem:fitted-primary-character}，层投影中使用的 Hall 函数 \(\tau_p\) 等于该轨道按正次数归一化的单格 Green 特征标。\namedresult{green-cuspidal-character}{格林的尖点特征标公式（Green's cuspidal character formula）}\cite[\S8，定理~14 及第~444 页]{green} 给出其次数 \(\prod_{h=1}^{d-1}(q^h-1)\)。不同的不可约因子给出不同的轨道。由于标号无平方因子，这些特征标的抛物诱导是由上述轨道集编号的不可约特征标，每个轨道配以分拆 \((1)\)。不同标号给出不同的特征标。按构造，标号函数恰是这一诱导乘积。若各因子次数为 \(d_j\)，且 \(\sum_j d_j=r\)，由旗的计数可得诱导所用的抛物子群指数为 \(\prod_{h=1}^r(q^h-1)/\prod_j\prod_{h=1}^{d_j}(q^h-1)\)。再乘以被诱导表示的次数，得到
+\[
+ \chi(1)=\frac{\prod_{h=1}^{r}(q^h-1)}{\prod_j(q^{d_j}-1)},
+ \qquad \frac{\chi(1)^2}{|\mathrm{GL}_r(\mathbb F_q)|}
+ \ge q^{-r}\prod_{h=1}^r(1-q^{-h})\ge w_q,
+ \qquad w_q=(1-r/q)q^{-r}.
+\]
+因而每个特征标幂等元在单位元处的正系数至少为 \(w_q\)。
+
+首一 \(r\) 次多项式共有 \(q^r\) 个，其中有禁用根的至多 \((1+M_0)q^{r-1}\) 个。含有平方因子的多项式可写为 \(p^2h\)，其中 \(p,h\) 为首一多项式，且 \(\deg h<r\)。对 \(h\) 的每个可能次数，这样的乘积至多有 \(q^{r-1}\) 个。故被允许的多项式的带权个数至少为 \(1-\eta\)，其中 \(\eta=(1+M_0+2r)/q\)。本原多项式有 \(\varphi(q^r-1)/r\) 个，因为本原元不属于真子域，且在 Frobenius 作用下的轨道大小为 \(r\)。设整数 \(u\) 有 \(j\) 个不同的素因子，按从小到大排列，第 \(i\) 个素因子至少为 \(i+1\)，从而 \(\varphi(u)/u\ge\prod_{i=1}^j i/(i+1)=1/(j+1)\)。又有 \(2^j\le u\)，因此 \(u\le\varphi(u)(1+2\log u)\)。赋予每个首一多项式权 \(w_q\)，则非本原多项式的带权个数至多为 \(\exp[-1/(2r(2r\log q+1))]\)。对全部 \(f\) 个域取带权个数之积，再减去不含本原多项式的元组，得
+\[
+ (1-e_i^{\rm pr})(1)\le1-(1-\eta)^f+
+   \exp[-f/(2r(2r\log q+1))]\le f\eta+b^{-9}\le b^{-8}/2.
+\]
+最后两个不等式由尺度条件 \(0\le\eta\le1\)、\(f\ge 2r(2r\log q+1)\,9\log b\) 与 \(f\eta+b^{-9}\le b^{-8}/2\) 得出。张量积 \(e_0=e_0^{\rm pr}\otimes e_1^{\rm pr}\) 的作用为 \(Q\)。这就是同时对两个素数施加良型条件的原因。
+
+对补幂等元 \(x=1-e_i^{\rm pr}\)，卷积 \(f(g)\mapsto\sum_{t\in G_i}x(t)f(gt)\) 在 \(G\) 上取算子值的函数空间上是正交投影，因为它给出群代数中一个自伴幂等元的作用。将其用于截断到 \(\Omega_i\) 的 \(E_g\)。在 \(R\) 上，其值为 \(r_\psi(s)\sum_{t\in G_i}x(t)E_t\)。用式~\eqref{B:nearBessel} 并除以 \(|R|\)，得
+\[
+ \left\|\sum_{t\in G_i}x(t)E_t\right\|_{\rm HS}^2\le b^{-12}d_X .
+\]
+对 \(t\in G_i\)，另一素数处的分量为单位元。对角 Bessel 项是 \(U_{\rm Bes}\rtimes U(X_0)\) 的一个有理元素，被其类代表共轭后为整，并在另一素数处约化为单位元。这里 \(U_{\rm Bes}\) 为 贝塞尔子群的幺幂根基。中间的 \(U(X_0)\) 分块同样为整，且约化为单位元。由该素数处的自由性，其有理部分为单位元。因此只有当 \(t\) 落在整幺幂元的像中时才可能出现对角项。此时，以一个幺幂代表平移单位分块，会使每个对角元乘上它的剩余特征标值 \(\psi_U(t)\)。对 \(d_X\) 个对角元求和得到 \(\operatorname{tr}r_\psi(t)=d_X\psi_U(t)\)，其中 \(\psi_U\) 在其余处延拓为零。由中心性，在迹和中可用 \(\psi_U\) 的共轭平均 \(\psi_U^\natural\) 代替它。局部双标架质量估计给出
+\begin{equation}\label{B:charmean}
+ \sum_{g\in G}|\psi_U^\natural(g)|^2\le2 .
+\end{equation}
+这是下文的前提 F5。由幂等元自伴且幂等，有 \(\sum_t|x(t)|^2=x(1)\)。由 \namedresult{cauchy-schwarz}{柯西–施瓦茨不等式（Cauchy–Schwarz inequality）}，Bessel 项对迹的贡献的绝对值至多为 \(d_X\sqrt{(b^{-8}/2)2}=b^{-4}d_X\)，其余各项的迹的绝对值至多为 \(\sqrt{d_X}\,b^{-6}\sqrt{d_X}\le b^{-4}d_X\)。由于 \(\rho(x)\) 为正交投影，
+\[
+ \|\rho(x){\Pi_{\rm sc}}\|_{\rm HS}^2
+ =\operatorname{tr}({\Pi_{\rm sc}}^*\rho(x){\Pi_{\rm sc}})\le2b^{-4}d_X.
+\]
+两个良型投影可交换。由对其中一个投影作正交分解可知，它们的乘积所遗漏的范数平方，至多为两个投影各自遗漏的范数平方之和。故 \(\|(1-Q){\Pi_{\rm sc}}\|_{\rm HS}^2\le4b^{-4}d_X\)。对任意子空间 \(Z\)，从式~\eqref{B:defect} 之后的下界估计中减去此量，便得式~\eqref{B:near}。
+
+\paragraph{整体二阶矩}
+置 \(\beta(g)=\|q_g\|_{\rm HS}^2\)。这是非负的正型函数，因为它是第~\ref{B:one} 节中算子 \(C_g\) 的格拉姆相关函数。特别地，\(\beta(g)\le\beta(1)\le2d_X\)。
+
+下面用有限群论证从局部主项导出整体界。在 \(p_0\) 上方的一个选定素位处，标架向量是标架张成空间中的一个非零向量，在共轭素位处则取对偶空间中的非零向量。对此类素位的一个集合 \(T\)，令 \(K_T\subset G\) 在每处都固定一个指定标架向量，并令 \(s_T=\sum_{g\in K_T}\beta(g)\)。定义 \(D_{\rm fix}=b^{6k}\)、\(C_T=D_{\rm fix}^{-|T|}I_*\) 及 \(x=b^{-4}\)。如果在 \(p_0\) 上方某个选定素位处，标架配对矩阵的所有相关顺序主子式均非零，则称该约化为开的。开联结估计 F6 表明，将归一化联结矩限制到 \(K_T\) 与开约化的交集上，所得上界为 \((1+x)C_T\)。由式~\(b^{11kf}I_0\le I_*\) 可知 \(I_0\le C_T\)，而开约化避开标量陪集，故式~\eqref{B:rootbound} 给出
+\[
+ \sum_{g\in K_T,\,g\text{ 开}}\beta(g)
+ \le (\sqrt{1+x}+b^{-15})^2 C_T\le(1+4x)C_T.
+\]
+对于同时固定全部 \(f\) 个素位所选向量的子群，标量陪集的计数至多为 \(M^f|R|\)，每项至多为 \(2d_X\)。由尺度界有 \(8M^f I_0\le C_T\)，这里用到 \(M\le b^{23}\)、\(8\le b\) 和 \(23f+1\le5kf\)。在标量陪集之外，\(z\ge p_0^f\ge b^{10f}\)，联结界至多为 \(b^{-2kf}C_T\le C_T/8\)，且 \(b^{-30}I_0\le C_T/8\)。将 \((u+v)^2\le2(u^2+v^2)\) 用于式~\eqref{B:rootbound}，非标量部分的贡献至多为 \(C_T/2\)，标量部分的贡献至多为 \(C_T/2\)。因此当所有素位均被固定时，有 \(s_T\le C_T\)。
+
+对其余固定子群，需要一个有限域估计。设 \(\Gamma\) 为有限群，\(\beta:\Gamma\to\mathbb R_{\ge0}\) 为正型函数，\(q\) 为剩余域大小，并设 \(\pi\) 是 \(\Gamma\) 在 \(\mathrm{GL}_r(\mathbb F_q)\) 中的一个表示。设对两个单射标架映射 \(A_0,A_1:\mathbb F_q^j\to\mathbb F_q^r\) 的每个非零列向量，其稳定子的 \(\beta\) 质量至多为 \(Y_0\)（在第二个标架上取对偶作用）。则
+\begin{equation}
+\label{B:minor}
+ q\sum_{\det(A_1^t\pi(g)A_0)=0}\beta(g)
+ \le 2\sum_{\Gamma}\beta(g)+q^{j+r/2}Y_0 .
+\end{equation}
+为了验证这一点，取实现正型性的向量 \(u_g\)，满足 \(\langle u_a,u_b\rangle=\beta(a^{-1}b)\)，并取 \(\ell^2(\mathbb F_q^r)\) 的点质量标准正交基及 Fourier 标准正交基。\(\sum_a\delta_{\pi(a)z}\otimes u_a\) 的范数平方为 \(|\Gamma|\) 乘以 \(z\) 的稳定子质量。在 \(\pi(a)^{-t}v\) 处的 Fourier 基中，对偶稳定子满足同一恒等式。当适当选择 \namedresult{fourier}{傅里叶变换（Fourier transform）}的符号时，交叉内积为 \(|\Gamma|q^{-r/2}\sum_g\psi(v^t\pi(g)z)\beta(g)\)，其中 \(\psi\) 为非平凡加法特征标。由 \namedresult{cauchy-schwarz}{柯西–施瓦茨不等式（Cauchy–Schwarz inequality）}可控制其实部。因此对均非零的两个参数向量 \(v=A_1 y,z=A_0 x'\)，带权特征标和的实部至多为 \(q^{r/2}Y_0\)。对 \(Z_g=A_1^t\pi(g)A_0\)，由加法特征标正交性得到 \(\sum_{y\in\mathbb F_q^j}\mathbb E_{x'\in\mathbb F_q^j}
+  \psi(y^t Z_g x')=|\ker Z_g^t|\)，当 \(Z_g\) 为奇异矩阵时，这个值至少为 \(q\)。由于 \(\beta(g)\ge0\)，可将逐点下界乘以 \(\beta(g)\) 后求和。坐标轴 \(y=0\) 和 \(x'=0\) 的贡献合计至多为总质量的两倍，其余各对的贡献至多为 \(q^{j+r/2}Y_0\)。由此得证式~\eqref{B:minor}。应用中的权为 希尔伯特–施密特范数的平方，所以满足逐点符号条件。
+
+在一般断言中，符号条件确有必要。令 \(S_3\) 通过置换前三个坐标作用于 \(\mathbb F_2^4\)，取其符号特征标为 \(\beta\)。这个一维特征标为正型。每个向量或余向量的稳定子都包含一个对换，因为其前三个坐标中有两个相同。因此这些稳定子的带符号质量均为零。置 \(j=2\)，选取 \(\operatorname{im} A_0=V=\langle e_1,e_2+e_4\rangle\) 和 \(A_1\)，使得 \(\ker A_1^t=(12)V\)。相应子式奇异当且仅当 \(gV\cap(12)V\ne0\)。分别比较两个平面上的三个非零向量可得 \(g=1,(12),(123),(132)\)。它们的符号之和为二，而带符号的总质量为零。取 \(Y_0=0\)，若省去符号条件，所声称的不等式就成了 \(4\le0\)。
+
+在有限多种选择中，选取使 \(D_{\rm fix}^{|T|}s_T\) 最大的素位集及其标架向量。对 \(T\) 之外的一个素位，由极大性可知，在当前固定子群内，再加任一向量或余向量稳定条件后的质量至多为 \(s_T/D_{\rm fix}\)。若 \(T\) 包含全部素位，则前面关于全部素位的界已足够。否则，在这样的素位处将式~\eqref{B:minor} 用于每个顺序主子式，相应的标架映射为单射。对有关子式大小 \(1\le j\le\varrho+1\)，尺度不等式 \(p_0^{j+r/2}\le D_{\rm fix}\) 成立，且 \(p_0\ge b^{10}\)。因而每个奇异子式对应的质量至多为 \(3s_T/b^{10}\)。若约化非开，则该处有一个相关子式为零。由 \(\varrho+1\le b\)，所有非开约化的质量至多为 \(xs_T\)。与开约化的估计合并，得
+\[
+ s_T\le(1+4x)C_T+xs_T\quad\Longrightarrow\quad
+ s_T\le(1+9x)C_T
+\]
+这是因为 \(0\le x\le1/10\) 且 \((1-x)(1+9x)-(1+4x)=x(4-9x)\ge0\)。空的素位集也是极值问题的容许候选，故
+\begin{equation}
+\label{B:global}
+ \sum_{g\in G}\|q_g\|_{\rm HS}^2
+ \le D_{\rm fix}^{|T|}s_T\le(1+9b^{-4})I_* .
+\end{equation}
+
+\paragraph{目标空间的维数}
+由 F7，\(Y_0\) 上的良型形式与终端的定型比较空间 \(W_m\) 上的良型形式具有相同维数。准确的前提是两种内形式在 Harish--Chandra 参数相匹配时的尖点迹比较（下文的 F7）。秩至少为二，无穷处的个数为偶数，且参数满足所需的间距。附录~\ref{sec:trace} 对所有许可的 赫克算子（Hecke operator）给出了相应的归约，将其化为迹比较及其局部前提。取该处的恒等算子，并对良型求和，即得此维数等式。于是 \(d_T\) 至多为定空间 \(W_m\) 上全部主同余层形式的维数。该层为自由层：每个有理稳定子元素在适当共轭后在每处均整，且在 \(p_0\) 上方的选定素位模约化为单位元。其迹与 \(r\) 之差的范数至多为 \((2r)^{2f}<p_0^f\)。由其可被所有选定素数整除可知，迹为 \(r\)，再由阿基米德处的酉性可知该元素为单位元。该层在极大层中的指数为 \(|G|\)，故类质量公式给出 \(|G|\mu\) 个类（也可按稳定子权计算双陪集映射的自由纤维）。每个类贡献权表示的维数。由 Weyl 次数公式\cite[第~24 讲]{fultonharris} 和容许 Bessel 系统中的参数匹配，此维数为 \(\delta\)。事实上，对最高权为 \(\lambda\) 的秩 \(r\) 的定酉群表示，其局部次数为 \(\prod_{i<j}(\lambda_i-\lambda_j+j-i)/(j-i)\)。此处离散级数的形式次数在每一处都有相同的参数乘积。因此 \(d_T\le |G|\delta\mu\)。将式~\eqref{B:global} 乘以这个上界，便消去式~\(I_*\) 中的分母 \(\delta\mu\)，从而证得式~\eqref{B:moment}。
+
+
+\subsection{截断误差与近对和}
+\label{B:cutoff} 下述计算在 F0 的适配 Bessel 控制函数下，将解析截断误差和绝对收敛性归约到一个几何分离估计。记 \(h=\varrho+1\)、\(i=r^3f\) 和 \(d_0=2hrf\)。对阿基米德元组 \(y\)，置 \(u(y)=\prod_v\max(1,\ell(y_v)/b^{6h})\)，其中 \(\ell(y_v)\) 为 \(1+\|s y_v\|\) 在 贝塞尔子群上的下确界。固定类 \(c\)、约化 \(g\) 和点 \(y\)。对导向类 \(c'\) 的一项赋权 \(\beta_{c'}(z)\)、\(z=\gamma^{-1}y\)。若 \(u(z)\le R\)、\(R\ge1\)，则截断支集中的各标架位于其坐标构成的 \(d_0\) 维实空间中一个半径为 \(\rho=b^{37h}R\) 的球内。盒性质和刚性前提 F4 指出，此球内不同有理标架的坐标距离至少为 \((N\rho)^{-1}\)。每个给定标架的总权至多为一，因为具有同一标架和约化的两项在同一个类内相差一个有理幺幂稳定子元素，而截断函数的各相应平移之和为一。将一个标架移到原点，比较半径为 \((2N\rho)^{-1}\) 的互不相交的小球与半径为 \(2\rho+(2N\rho)^{-1}\) 的球，得到带权计数
+\[
+ C(R)\le(1+4N\rho^2)^{d_0}
+     \le (b^{6h^2}R^2)^{d_0}.
+\]
+事实上 \(N\le b^{60h}\)、\(h\ge23\)，且 \(134h+1\le6h^2\)。由 \(4d_0<i\)，对水平层积分可得
+\[
+ \sum_{c',\gamma}\beta_{c'}(z)u(z)^{-i}
+   =i\int_1^\infty C(R)R^{-i-1}\,dR
+   \le 2b^{12h^3rf}.
+\]
+对局部完整函数和截断函数，适配控制估计给出 \(\|W_v^{\rm side}(x)\|u_v(x)^{3i}\le w_v(x)\le a_v\) 和 \(a_v\int_{U_{\rm Bes}\backslash G_\infty(v)}w_v\le
+ b^{400r^2}\dim V_v\)。每个 \(w_v\) 都具有幺幂不变性。在两个核不同的区域上，\(u(y)u(z)\ge b\)，这是因为某个局部截断在长度 \(>b^{6h+2}/2\) 起作用。对两个核中的任一个，在每个自变量处使用其富余幂次中的 \(2i\) 次，再在 \(z\) 处多用 \(i\) 次。由三角不等式，它们的差至多为
+\[
+ 2 b^{-2i}\prod_v w_v(y_v)a_v\ u(z)^{-i}.
+\]
+乘以 \(\beta_c(y)\beta_{c'}(z)\)、求和并积分。对 \(c',\gamma\) 的求和至多引入因子 \(2b^{12h^3rf}\)，而对 \(\beta_c\prod_v w_v\) 积分则展开幺幂变量，产生因子 \(\nu\)。各差的范数的行和至多为
+\[
+ 4\nu b^{-2r^3 f+12h^3rf+400r^2 f}\prod_v\dim V_v
+   \le \tfrac12\nu b^{-k^3f}.
+\]
+事实上 \(\prod_v\dim V_v\le b^{2kf}\)、\(8\le b\)，且
+\[
+ 12h^3rf+1+400r^2f+2kf+k^3f\le 2r^3f.
+\]
+最后一个估计中用到 \(12h^3+500\le k<r\)，因为除 \(k^3f\) 外各项至多为 \(402r^2f\le r^3f\)。若不限制在核发生变化的区域，则同一控制函数去掉因子 \(2b^{-2i}\) 后同时控制完整核与截断核，从而证明这些积分绝对可和。最后，每行的范数平方和不超过该行的范数之和的平方，类的个数至多为 \(I_0\)，且 \(|G|b^{40}\le4b^{2k^3f}\)。最后一个估计来自 \(|G|\le M^{r^2 f}\)、\(M\le b^{23}\) 和 \(23r^2f+40\le2k^3f\)。逐行求和并除以 \(\nu^2\)，便得到式~\eqref{B:rootbound} 中使用的误差 \(b^{-40}I_0\)。
+
+\paragraph{联结相同和不同的项对}\label{B:pairs} 每个分块的范数平方不超过项的有序对所给出的相应总和。同一非零判别式联结中的一对项，由其第一个代表既可确定约化又可确定联结，故对所有联结的平方求和不会增加重数。对其余各项，先分成判别式非零的联结块及一个判别式为零的块，然后展开平方。保留前者的平方项，用各项大小的乘积控制其余乘积，其中也包括整个零判别式块的平方。在两种情形下，两个振幅控制函数给出的因子均为 \(\nu^2\)。
+
+对算术计数，以 \(d\) 表示项对的判别式，记 \(j=k-\dim_E(\mathrm{common\ link})\)、\(\tau=b^{kf/4}\)，并以 \(C_p>0\) 表示填充的项对计数尺度。由几何方面的前提，项的大小之积不超过
+\[
+ \frac{B}{\tau^{j+2}C_p d^k}
+ \quad\text{若}\quad
+ (d\eta)^2\le G_\gamma G_{\gamma'},\quad
+ D'\ge\max(H_\gamma,H_{\gamma'}),\quad
+ \tau^{j+6}D'/\eta^k\le B .
+\]
+这里 \(G_\gamma\) 为层的规范量，\(H_\gamma\) 为胞腔秩矩，二者均对应于指定的近代表。判别式倒数的计数为 \(\sum_{\text{余秩为指定值的项对 }j}d^{-k}\le\tau^{j+2}C_p\)。余秩至多有 \(h^3+1\le\tau\) 种，故求和得到 \(\tau B\)。对相同联结，有 \(j\le1,\ \eta=z,\ D'=I_*\)，从而得到 \(\tau^8 I_*/z^k=(b^{2f}/z)^k I_*\)。对其他项对，所需的余量界为 \(B=I_0/\tau^{10}\)，由此得到 \(\tau B\le b^{-kf}I_0\)。第~\ref{app:pair-count} 节证明了带权格点计数，并将项对计数归约到给定格上的单项重数。还需对单项的大小给出规范量和胞腔秩的界。
+
+\paragraph{开胞腔估计中的系数}
+\label{B:openenergy} 固定 \(T\) 中各素位上的向量，任取有限多个非零开联结块。源端的开胞腔参数化为每个块指定末项 \(t'\)、其所在底层群中的一个代表 \(\sigma\)（这是幺幂双陪集参数化所用的子群），以及具有指定固定子群的整位置。它要求每个无穷处均满足 \(|t'|_v^2>N^2\)。让前 \(\varrho\) 个位置遍历有限项集，则该块等于以 \(w(p,t')\sigma\) 为代表的双陪集的截断振幅之和，其中 \(w(p,t')\) 为该项列对应的 Weyl 代表。类对、约化和 \(\sigma\) 决定该块，因为 \(\sigma\) 决定联结。因此，对各块范数平方求和时不会因标号而引入重数。
+
+以 \(S_{\rm bl}\) 表示各分块范数平方之和，以 \(R_{k-1}>0\) 表示填充在前一秩的归一化常数。按 \(t'\) 对分块分组后，\namedresult{siegel-open-cell}{西格尔估计（Siegel estimate）}为
+\[
+ R_{k-1}^2 S_{\rm bl}\le(1+b^{-6})C_{\rm S} Z.
+\]
+此处 \(C_{\rm S}\) 为缩放后的 Siegel 常数。\(Z\) 是对不同末项及各首部之对求和，其中被加项为阿基米德带限核乘积的实部乘以局部末项密度，再除以中间群的质量比。对固定的 \(t'\)，格拉姆恒等式给出该估计所用的核。对实现向量固定条件的中间群，需要如下筛估计
+\[
+ Z\le\left(\prod_{j=0}^{\varrho}C_{{\rm Pois},j}\right)
+ \left[
+  \left(\prod_{v}\frac{1+b^{-10}}{\deg_v}\right)
+  \frac{1+b^{-6}}{b^{6k|T|}}+
+  b^{2403(\varrho+1)^9 f}C_{\rm dec}
+ \right],
+\]
+其中 \(C_{{\rm Pois},j}\) 是各阶段的 Poisson 常数，\(\deg_v\) 是各局部 Bessel 次数，\(C_{\rm dec}\) 为填充的衰减常数。特别地，对整个固定子群的素位集 \(T\)，筛法只贡献一个 \(1+b^{-6}\) 因子，\(T=\varnothing\) 的情形也包括在内。在第~\ref{spread:normalization} 节的测度与层的识别下，该节的标量计算表明，上式右端乘以 \((1+b^{-6})C_{\rm S}\) 后至多为 \(R_{k-1}^2(1+b^{-4})b^{-6k|T|}I_*\nu^2\)。除以 \(R_{k-1}^2\)，再对非负被加项的所有有限子集取上确界，即得 F6。第~\ref{moment:open} 节给出有理参数化。第~\ref{moment:full} 至~\ref{moment:sieve} 节仍需适配的格拉姆／\namedresult{siegel-open-cell}{西格尔估计（Siegel estimate）}、其余的局部变换估计及测度识别。当 \(T=\varnothing\) 时，\srcline{New/Spanning/MainTerm/EnergyEstimate}{631}{形式化的开胞腔界}的首项系数为 \(1+b^{-4}\)。对 \(T\ne\varnothing\)，还多一个因子 \(b^{-6k|T|}\)。维数结论取决于该首项系数。例如，让平凡群作用于一个从 \(d\) 维空间到 \(2d\) 维空间的等距嵌入。它的每个平移都有相同的像。若将迹以 \(2d\) 归一化，则像空间投影的二阶矩与其一阶矩平方之比为 \((1/2)/(1/2)^2=2\)。具有这个常数的矩估计仍允许这些平移只填满目标空间的一半。
+
+\subsection{分散的算术假设}
+\label{B:frontier} 在各自的证明给出之前，下列各项在本文重构中列作假设。所有关于填充的断言都针对与 \(D\) 相联系的特定容许填充，并采用所规定的局部测度、秩、层和 Bessel 数据。截断函数也须按此选取。附录~\ref{sz:register} 记录了在所构造尺度上已经导出的各条结论。
+\begin{enumerate}
+\item[F0.] 构造容许填充，包括适配的 Bessel 系统、其有限维源坐标（指标集非空）、上述形式次数与尺度不等式。特别地，源端酉群的秩为 \(k\)，涉及 \(I_0,I_*\) 的比值属于填充的容许性条件，需要单独的算术前提。
+\item[F1.] 在适配层上，将周期表示为级数的恒等式、归一化的单位 Bessel 分块，以及带酉坐标矩阵的有理 Bessel 项所满足的分块变量代换。它们给出第~\ref{B:arithmetic} 节中的等变性和迹计算。第~\ref{B:cutoff} 节说明，分块积分的绝对收敛性由 F0 与 F4 推出。
+\item[F2.] 对任意 \(\Omega\) 和正整数 \(z\)，若在 \(\Omega\) 上处处有 \(z\le\operatorname{meetNorm}(g)\)，则 \(\mathcal E(\Omega)\le \nu^2(b^{2f}/z)^k I_*\)。这是针对本源空间的近对格点估计，其成立需利用源空间的特殊结构。
+\item[F3.] 按联结展开。若 \(\mathcal E(\Omega)\le C\nu^2\)，则剩余各项的归一化截断矩至多为 \(C+b^{-kf}I_0\)。还需证明不同联结之间的近对大小之和满足估计（包括零判别式项），并在避开标量陪集的集合上完成分类。
+\item[F4.] 对 \(u(z)\le R\)，截断的支集落在半径为 \(\rho=b^{37h}R\) 的标架盒内。在该支集上，两个不同的有理标架至少相距 \((N\rho)^{-1}\)。具有固定标架和约化的各项在同一个幺幂轨道中出现，所对应截断权之和至多为一，详见第~\ref{B:cutoff} 节。第~\ref{moment:rigidity} 节给出适配模型中的整坐标、分离性和轨道论证。在所构造的尺度上，该节还对所规定的层与尺度构造了约化截断并证明其单位分解恒等式。由此在适配模型中可推出 F4。
+\item[F5.] 对指定的约化幺幂特征标，要求共轭平均满足式~\eqref{B:charmean}。关于同余子群 \(K(M)\) 的局部质量命题为
+\[\int_K\left|\int_K\chi_M(yzy^{-1})\,dy\right|^2dz
+\le2\operatorname{vol}(K)^2\operatorname{vol}(K(M)).\]
+此函数在约化陪集上为常数。在这些不交的陪集上作积分，再约去其正体积，便得到式~\eqref{B:charmean}。附录~\ref{sz:shells} 从显式的深层向量标架估计和壳层估计导出此积分界。该附录中列出的本原局部标架估计仍作为前提使用。
+\item[F6.] 对任意固定子群 \(K_T\) 中的开约化，要求 \(\mathcal E(K_T\cap\mathrm{open})\le
+ (1+b^{-4})b^{-6k|T|}I_*\nu^2\)。第~\ref{B:openenergy} 节将这一首项的精确界归结为上述 \namedresult{siegel-open-cell}{西格尔估计（Siegel estimate）}与筛估计。后面的维数论证要求二阶矩接近最优，因此因子 \(1+b^{-4}\) 的具体取值不能以未指明的常数代替。
+\item[F7.] 在恒等算子处使用第~\ref{sec:trace} 节关于两个内形式的迹比较，并使用适配 Bessel 形式次数与紧群 Weyl 次数的相等性。它们共同给出 \(d_T\) 的界。引理~\ref{lem:fitted-primary-character} 提供了第~\ref{B:arithmetic} 节中非良型权所需的有限特征标归一化。
+\end{enumerate}
+
+
+\subsection{选取单一带指标族}
+\label{B:selection} 由定理~\ref{A:main}，\(\mathcal S\subset\mathcal I\) 张成 \(S\)。固定上面选出的平移集 \(t\)。由线性性有
+\[
+ F_t=\sum_{g\in t}P_g(S)
+ =\operatorname{span}_{\mathbb C}\bigcup_{g\in t}P_g(\mathcal S).
+\]
+每次从这个并集中选取一个不在已选元素张成空间内的元素，直到张成空间等于 \(F_t\)。由于其维数有限，这一过程必定终止。对所得的每个基向量，保留一个原像和相应的平移：
+\begin{equation}
+\label{B:witnesses}
+ y_i=P_{g_i}\phi_i,\quad g_i\in t,\quad \phi_i\in\mathcal S,\quad
+ 1\le i\le n,\qquad (1-4/b^2)d_T\le n=\dim F_t\le d_T .
+\end{equation}
+由 \(1-4/b^2\ge 1/2\) 和 \(d_T>0\)，此构造给出 \(n>0\) 和 \(d_T\le2n\)。每个选出的原像都属于整格，并对每个平移及每个共轭都满足短性界。因此，同一组选取的元素使族 \(y\) 同时满足定理~\ref{A:main} 的两项要求。

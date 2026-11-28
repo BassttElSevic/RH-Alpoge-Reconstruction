@@ -1,0 +1,34 @@
+\section{算术比较所需的构造假设}\label{sz:register}
+固定一组容许数据后，定理~\ref{sz:conclusion} 从 A、B、C 推出带符号的不等式。以下更精细的结论适用于所构造的族，其中许可参数和尺度指数固定，而 $x$ 趋于无穷。
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.18\linewidth}@{\hspace{.04\linewidth}}p{.77\linewidth}@{}}
+\toprule 步骤 & 已有推导及仍需满足的条件\\\midrule\endhead
+\namedresult{local-taylor-estimates}{局部泰勒系数界（local Taylor coefficient bound）} &
+第~\ref{sec:unitrow-frame} 至~\ref{sec:other-witnesses} 节在分裂、惰性和分歧素数处构造标架与系数。还需分别使用局部 CM 恒等式、周期的归一化以及整测试形式对这些数据的实现。\\[4pt]
+分散 &
+第~\ref{app:local-frame-recovery} 节给出紧位置下的标架界，第~\ref{spread:normalization} 节计算 F6 中的标量。第~\ref{moment:rigidity} 至~\ref{moment:sieve} 节导出标架分离性、带权配对计数、主特征标公式，以及局部误差向两个矩的传递。实际的填充仍需单项重数、局部核的界、轨道积分的比较和相容的测度。命题~\ref{prop:weakerprecision} 给出另一种充分的精度条件。\\[4pt]
+内形式 &
+第~\ref{tr:parabolic-descent} 节在互素分解上证明了局部消失性。整体预迹展开及第~\ref{tr:geometry} 节中椭圆项的匹配仍须作为前提。\\[4pt]
+扭曲后的长度 &
+第~\ref{sec:selmer-polynomial-descent} 至~\ref{sec:terminal-selmer} 节为指定数据构造多项式。第~\ref{sec:odd-cocycles-reduction} 节处理共同的上同调整数。第~\ref{moment:line} 节验证了显式主直线上的秩一 塞尔默条件（Selmer condition），并计算其分裂真空因子。R 中仍需给出实际对应的表示、确定局部条件，并证明一阶同余式。\\[4pt]
+辅助形式 &
+第~\ref{pathmath:dual} 节计算整配对的修正项。第~\ref{pathmath:denom} 节的分母计算需要所述的核恒等式和周期恒等式。辅助形式所需的张成性质及大小估计仍属于 Aux。\\\bottomrule
+\end{longtable}
+
+\paragraph{所构造尺度上的各组假设}
+原清单中，$\mathsf A_{\rm loc}$ 含四组，F0--F7 含八组，I、R、G、F、K、Aux 含六组。在充分大的截断点上进行构造时，第~\ref{moment:rigidity} 节从适配模型和自由的主同余层推出 F4。因此，对所选的那一组数据，尚有十七组条件需要验证。各组有共同使用的前提，详见下文。其中多组已包含相当多的书面推导。特别地，F7 中有限特征标的识别已由引理~\ref{lem:fitted-primary-character} 给出，仍需比较内形式并确定形式次数。推论~\ref{cor:construction-grh} 要求所有分支同时使用同一组数据。
+
+\subsection*{书面证明尚依赖构造估计的环节}
+\paragraph{短性与整性}
+阿基米德处的链需要归一化的真空与周期恒等式、相应的增长和展开估计，以及整分支数据。在小的不分裂素数处，附录~\ref{sec:jets} 从所述 CM 恒等式和真空恒等式导出整除性估计。在标记素位及层素数处，还需 $\mathsf A_{\rm loc}$ 中指定的转移、边和成对提升条件。这些条件既给出由 $c_B$ 除去的增益，也给出该增益成立的子模的余长度。
+
+\paragraph{分散}
+限制到分歧形式时要用到在源空间上已建立的损失界 $f d_X/(N-1)$。对整个源空间的矩，仍需适配填充和 Bessel 块的归一化、同一链环及不同链环的配对估计、附录~\ref{sz:shells} 其余的本原标架估计，以及\namedresult{siegel-open-cell}{开胞腔的西格尔估计（Siegel estimate for the open-cell block sum）}与筛估计。维数界使用 F6 中接近最优的系数。在所构造的尺度上，第~\ref{moment:rigidity} 节在适配的自由层模型中导出 F4 关于盒、分离和轨道的断言。向良好目标空间的转移使用 F7 中的次数匹配、引理~\ref{lem:fitted-primary-character} 的有限特征标公式以及附录~\ref{sec:trace}。
+
+\paragraph{行列式高度}
+正则扭曲使用 R 中关于 伽罗瓦表示（Galois representation）、塞尔默群（Selmer group）和一阶同余的断言。在所述算术前提下，附录~\ref{sec:finite} 给出同时特化、容许量的显式素数和以及向测试形式的过渡。单次提升算子的压缩仍需要 G 中归一化的周期粘合与交换。项 $-A_0$ 使用平坦值公式、给出锐界见证所需的局部曲线假设，以及 F 中由测试形式对该见证的实现。K 给出解析范数公式与三角交换。Aux 给出归一化路径周期、其满射性和网格形式的分母与大小。这些前提共同用于估计单次提升的高度、将该高度沿 $m$ 次提升作望远镜求和，以及在可控代价下扩充给定的族。
+
+\paragraph{各分支共同依赖的三项论证}
+短基论证用于两个不同的层次。A 中的源端构造和 Aux 中的网格具有不同的盒计数，各自需要导子和范数估计。B 在单位元处的内形式比较传递的是维数。C 中行列式的转移还需要 赫克算子（Hecke operator）的迹。附录~\ref{sec:trace} 列出共有的几何假设以及对行列式所需的额外步骤。最后，A 中对短形式喷射的赋值所给出的普适下界，并不能为 C 找到一个确实取得小赋值的系数。附录~\ref{sec:jets} 说明了所需的额外见证及其依赖的算术情形。
+
+本稿尚待完成的数学工作位于导出式~\eqref{sz:signed} 之前。定理~\ref{sz:conclusion} 对每组数据分别适用。要得到关于狄利克雷零点的结论，推论~\ref{cor:construction-grh} 要求对每组固定的 $(q_0,d,\eta)$ 及每个充分大的整数长度，所列前提在该长度处构造的同一组数据上同时成立。

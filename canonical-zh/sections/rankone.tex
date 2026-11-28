@@ -1,0 +1,31 @@
+\subsection{主临界对所对应的 Galois 直线}
+\label{rankone:main} 取 $(\nu,z)$ 为 \S 11中的一个主临界对，其源群为 $U(1)$，目标群为 $U(2z)$，而 $\nu$ 在 $E$ 的复处 $v$ 的权为 $-c_v$。源端常数系统的 伽罗瓦特征标（Galois character）为 $1$，在每个选定处的惯性多项式为 $X-1$，Hodge--泰特权（Tate weight）为零。归一化后需要另一个特征标，以下将其显式写出。采用将素元映至非分歧商中的几何 Frobenius 的 Artin 映射，并约定分圆特征标 $\epsilon_\ell$ 的 Hodge--泰特权为 $-1$。
+
+对包含无穷分量的伊代尔 $x$，用 $|x|_{\mathbb A_E}$ 表示各处归一化绝对值之积（在复处取模的平方）。令
+\[
+ \Theta(x)=\nu(x/\bar x)^{-1}|x|_{\mathbb A_E}^{1-z}.
+\]
+由乘积公式和 $\nu$ 的自守性，它在 $E^\times$ 上平凡。令 $\sigma$ 遍历嵌入 $E\hookrightarrow\mathbb C$。在选定的 CM 型上取 $s_\sigma=+1$，在其共轭型上取 $-1$。无穷分量为 $\prod_\sigma\sigma(x_\infty)^{a_\sigma}$，其中
+\[
+ a_\sigma=1-z+s_\sigma c_v,\qquad v=\{\sigma,\bar\sigma\}.
+\]
+事实上，$\nu^{-1}$ 在 $x_v/\bar x_v$ 上取值时指数为 $c_v$，而 $|x_v|_v^{1-z}$ 对两个指数都贡献 $1-z$。半秩平移量为 $(1-(2z-1))/2=1-z$。
+
+固定 $\iota:\overline{\mathbb Q}\hookrightarrow\overline{\mathbb Q}_\ell$，用一个固定的阿基米德嵌入认同 $\mathbb C$ 中的代数值。对有限伊代尔 $x$，令
+\[
+ t_\ell(x)=\iota(\Theta_f(x))
+        \prod_{\sigma} (\iota\sigma)(x_{w(\iota\sigma)})^{a_\sigma},
+\]
+其中 $w(\iota\sigma)$ 是由 $\iota\sigma$ 诱导的 $\ell$ 上方的处。在局部分量上，用该映射表示它的连续延拓。光滑有限部分的值落在某个固定数域中。为说明这一点，取一个模，使相应单位子群上的特征标平凡，再取射线类群的有限个代表元，将每个代表元提升到其所在类的阶次幂。于是其有限特征标值的某一幂等于域中某个元素的共轭之积。这有限多个代数值与有限的单位像及 $E$ 的正规闭包就已足够。因此 $t_\ell$ 的值落在 $\mathbb Q_\ell$ 的一个有限扩张中。它是连续的。在对角元素 $u\in E^\times$ 上，由于 $\Theta_f(u)=\prod_\sigma\sigma(u)^{-a_\sigma}$，两个因子抵消。整体类域论给出特征标 $T_\ell:G_E\to\overline{\mathbb Q}_\ell^\times$，其拉回为 $t_\ell$。具体地说，有限伊代尔群模去 $E^\times$ 的闭包所得的商是紧的，因为理想类群有限，而有限处局部单位的乘积是紧群。在全虚域上，该商就是整体互反映射所得的商。由紧性，$T_\ell$ 的赋值恒为零，故其系数域的整数环给出一个稳定的秩一格。
+
+在 $w\nmid\ell$ 处，互反律给出的局部特征标为 $\iota\Theta_{f,w}$，其中也包含单位群上的温和特征标。在非分歧处有 $T_\ell(\operatorname{Frob}^{\rm geom}_w)=\iota\Theta_{f,w}(\varpi_w)$。在 $w\mid\ell$ 处，其对局部单位群的限制为有限特征标 $\iota\Theta_{f,w}$ 与 $\prod_{\sigma\mid w}(\iota\sigma)^{a_\sigma}$ 之积。在足够小的开子群上，有限因子平凡。由秩一局部特征标定理（Tate--Lubin--Tate），相应标记嵌入的 Hodge--泰特权为
+\[
+   -a_\sigma=z-1-s_\sigma c_v .
+\]
+按几何互反律，对单位群的拉回为恒等嵌入的特征标，就是该嵌入处的 Lubin--泰特特征标（Tate character）。它在此嵌入处的权为 $-1$，在其余嵌入处的权为零。由此确定了符号。局部特征标是潜在晶体的，当其有限因子非分歧时为晶体。关于单位判据与带标记的权，可参见 B.~Conrad 的 \emph{Lifting global representations with local properties}，附录 B，尤其是命题 B.4。此外，
+\[
+ T_\ell^c T_\ell=\epsilon_\ell^{2(1-z)}.
+\]
+事实上，复共轭将 $\nu$ 因子取逆，而伊代尔范数的 $\ell$ 进实现为 $\epsilon_\ell$，这可在非分歧几何 弗罗贝尼乌斯元（Frobenius element）组成的稠密集上验证。用 $U(1)$ 上有限阶特征标 $\eta$ 扭曲时，$T_\ell$ 乘上 $x\mapsto\eta(x/\bar x)^{-1}$ 的 $\ell$ 进实现，故所有带标记的权保持不变。
+
+因此，在为提升形式构造表示之前，就已得到这条直线、它的归一化和局部不变量。要在该表示中辨认这条直线，仍需要\namedresult{hecke-unramified-theta}{非分歧 θ 提升的赫克公式（Hecke formula for the unramified theta lift）}，以及与目标系统相伴的表示。具体来说，如果在几乎所有处，目标端在几何 Frobenius 处的归一化迹等于扭曲直线的迹加上对 $0\le i<2z-1$ 的 $\epsilon_\ell^{-i}$ 之和，那么由 \namedresult{chebotarev}{切博塔廖夫密度定理（Chebotarev density theorem）}及连续性，此等式可推广到 $G_E$。在零特征下，迹相同即可认同半单化。R 中的同余估计还涉及组分间的整扩张类，上述推导无法确定这些类。

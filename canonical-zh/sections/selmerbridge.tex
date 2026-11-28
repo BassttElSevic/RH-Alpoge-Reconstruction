@@ -1,0 +1,20 @@
+\paragraph{由表示数据得到的数值界}
+记 $f=r_2(E)$，用 $G_0$ 表示行列式数据中各有限一般线性群之积的阶。设 $S$ 由 $\ell p_0p_1$ 上方的各处组成。对每个 $w\in S$，若它不在 $\ell$ 上方，则假设存在惯性元素 $u_w$ 满足 $v(\det(\rho(u_w)-1))\le n v_\ell(G_0)$。对于剩余特征不同于 $\ell$ 的处，\namedresult{euler-char}{局部欧拉示性数公式（local Euler characteristic formula）}与 \namedresult{tate-duality}{泰特对偶定理（Tate duality）}~\cite[Part~I]{milneADT}给出
+\[
+ \lambda_O Z^1(E_w,W)-\lambda_O W=\lambda_O H^0(E_w,W^*).
+\]
+事实上，$\lambda H^1=\lambda H^0+\lambda H^2$ 且 $\lambda B^1=\lambda W-\lambda H^0$。对偶不变量群被 $\rho^*(u_w)-1$ 零化。由于此处惯性群固定所有 $\ell$ 幂次单位根，由对偶性和 Smith 标准形可知，其核的长度至多为 $v_\pi(\det(\rho(u_w)-1))$。这也给出了受限上闭链的界。这样的处至多有 $4f$ 个。对 $g_0,g_0^{-c}$ 的两个元素均假设有相同的行列式界，第一个素数便另贡献两项。
+
+对整体项，设有 $g\in G$ 通过标量单位 $\alpha$ 作用，而 $g^{-c}$ 通过另一个标量单位 $\alpha'$ 作用。每个等变映射 $W\to W^{*c}$ 的像均被 $\delta=\alpha-\chi_{\rm cyc}(g)\alpha'$ 零化。作用所张成的是整个矩阵代数，因此映射在任一固定标准基向量处的值即可决定它。$W^*$ 的 $\delta$ 挠子模长度至多为 $n v_\pi(\delta)$，这也是此类映射空间的长度上界。特别地，若对某个 $h\in\{0,1\}$ 有 $\chi_{\rm cyc}(g)=p_h^n$ 且 $\alpha'=\chi_{\rm cyc}(g)^{t-1}\alpha$，其中 $t\ge1$，则归一化整体项至多为 $n v_\ell(p_h^{nt}-1)$。若 $nt$ 不超过 $p_h$ 处一般线性块的维数，则整数 $p_h^{nt}-1$ 整除其阶，因为其阶含有因子 $p_h^{d nt}-1$，其中 $d\ge1$ 是剩余次数。因此，归一化整体项、局部项和首个素数项之和至多为 $(4f+3)n v_\ell(G_0)$。此论证需要实际表示上的标量信息和惯性行列式信息，由 赫克特征系（Hecke eigensystem）构造相伴表示仍是另一项要求。
+
+对临界比值，取水平素数上方选定处 $w\nmid\ell$ 的指定温和惯性生成元 $g_0$。设其 Stickelberger 特征标 $z=\vartheta(g_0)$ 满足 $z\ne1$ 和 $z^{q_w-1}=1$，且其欧拉指数表至多有两项。于是赋值环中有 $(z-1)\mid(q_w-1)$，因为将 $0=1+z+\cdots+z^{q_w-2}$ 模 $z-1$ 约化即得此整除关系。特别地，$\beta'-v(\boldsymbol{1}(\Theta_\varnothing))
+\le4v_\ell(q_w-1)$。由于所选的一般线性块定义在大小为 $q_w$ 的域上，$q_w-1\mid G_0$。设论证中所用每个特征标 $\psi$ 的插值恒等式为
+\[
+ v(\psi(\Theta_J))=v(\boldsymbol{1}(\Theta_\varnothing))
+                        +d\,v(\iota(R_\psi)),\qquad d\in\{1,2\},
+\]
+其中 $R_\psi$ 是去掉所列欧拉因子后的临界比值。结合同时特化的误差 $2^{-\ell}$，可得 $d\,v(\iota(R_\psi))\le4v_\ell(G_0)+2^{-\ell}$。负赋值自动满足所需上界。若 $1\le n\le r$ 且 $f\ge1$，该估计及归一化的 Selmer 长度估计共同给出以下预算
+\[
+                     u_\ell=(4f+3)r v_\ell(G_0)+2^{-\ell}
+\]
+它适用于所有指定的幂。特别地，比值的范数的倒数至多为 $\ell^{u_\ell}$。在这一推导中，插值恒等式及特定的惯性和标量性质均为具体应用所需的输入。

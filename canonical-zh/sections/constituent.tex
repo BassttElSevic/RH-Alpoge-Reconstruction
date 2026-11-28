@@ -1,0 +1,56 @@
+\subsection{主临界直线的 Selmer 数据}\label{moment:line}
+
+固定第 $1\leq j\leq m$ 步的主临界对 $(\nu,z)$，令 $t_0=2z-1$。记两个不同的水平素数为 $p_0,p_1$，并记 $f=[E:\mathbb Q]/2$。在每个选定的处，$\nu$ 的温和特征标为指定的剩余特征标的第 $j$ 次幂，该剩余特征标的阶为 $q_2=(q_0d)^{s+6}$。每个 $p_h$ 上方的每对共轭处中各选一处，且 $p_h\equiv 1\pmod {q_2^2}$。这就是构造所要求的水平条件和主临界对条件。特别地，$p_h$ 在 $E$ 中完全分裂，而该域的导子整除 $q_1d\mid q_2$。在 $\ell$ 处扩大系数域，使之包含特征标的值及所有标记的嵌入。令 $\mathcal O$ 为其整数环，$\pi$ 为素元，$T$ 为  \S\ref{rankone:main} 中的稳定直线，其特征标记为 $\tau$。在一对复嵌入处，它的权为 $z-1-c_v$ 和 $z-1+c_v$，且 $\tau^c\tau=\epsilon_\ell^{1-t_0}$。该直线只可能在 $\ell p_0p_1$ 上方的处分歧。
+
+\paragraph{$\ell$ 处的局部秩}
+对 $v\mid\ell$，令 $Z_v$ 为取值于 $T$ 的连续上闭链，其中只取有理上同调类属于 Bloch--Kato 群 $H^1_f(E_v,V)$ 的上闭链，这里 $V=T[1/\ell]$。在每一级挠系数上施加对 $Z_v$ 成立的齐次取值关系，就给出了 G.2 的整性条件。上边缘属于 $Z_v$。这个模无挠且在 $\mathcal O$ 上有限生成，因为上边缘构成 $T$ 的一个像，而局部 伽罗瓦上同调（Galois cohomology）表明 $H^1(E_v,T)$ 有限生成。紧分解群上的有理上闭链有界，因此将 $Z_v$ 与系数域作张量积，可得所有上同调类满足有限局部条件的有理上闭链。该特征标潜在晶体，因而是 de Rham 的。Bloch--Kato 维数公式（\href{https://virtualmath1.stanford.edu/~conrad/BSDseminar/refs/BKTamagawa.pdf}{\emph{L-functions and Tamagawa numbers of motives}，推论 3.8.4}~\cite{bk}）给出 $\dim H^1_f=\dim H^0+\dim(D_{\rm dR}/\mathrm{Fil}^0)$。加上上边缘的维数 $1-\dim H^0$，得到
+\[
+  \operatorname{rank}_{\mathcal O} Z_v
+  =1+\#\{\sigma\mid v : \operatorname{HT}_{\sigma}(V)<0\}.
+\]
+一对共轭嵌入处的两个权之和为 $2z-2\geq0$，所以至多一个为负。求和即得 G.2 所要求的界 $\#\{v\mid\ell\}+f$。
+
+\paragraph{惯性标量与原有局部项}
+记 $Q=q_2$。在 $p_h$ 上方的选定处 $w\nmid\ell$，根据\namedresult{local-reciprocity}{局部互反律（local reciprocity）}下的秩一公式，$\tau$ 在温和惯性生成元上的值 $\xi$ 的阶是 $Q/\gcd(Q,j)$。将生成元或特征标取逆不改变这个阶。选取 $a\in\{2,5\}$，使之不同于 $\ell$。由于 $a\mid q_0$，在所构造的尺度上有 $a^s\mid Q$ 且 $a^s\ge 2^s=m^{22}>2m$。如果 $\xi$ 的剩余阶整除 $2$，那么对某个 $b$ 就有 $Q\mid 2j\ell^b$，进而 $a^s\mid 2j$。因此 $\xi^2-1$ 和 $\xi-1$ 都是单位。在 $w$ 处，惯性群的分圆特征标平凡，所以对所选的生成元 $\sigma$ 有 $\tau(\sigma^{-c})=\tau(\sigma)=\xi$，其中 $\sigma^{-c}=(c\sigma c^{-1})^{-1}$。这也处理了共轭处。$p_0,p_1$ 中至少一个不同于 $\ell$，因此总能找到这样的 $\sigma$。秩一情形下恒等元在像中，所以矩阵代数条件成立。
+
+对 $W=T/\pi^u T$，其局部 泰特对偶（Tate dual）在每个这样的 $w$ 处都没有非零不变量，因为一个惯性生成元在对偶上作用为 $\xi^{-1}$，而 $\xi-1$ 是单位。由局部对偶性和 $w\nmid\ell$ 处的欧拉示性数可得 $\operatorname{length} Z^1(E_w,W)=\operatorname{length}W$。所以 G.2 原有局部条件所限制的上闭链没有正的超额量。如果第一个辅助素数的 Frobenius 及其共轭的逆具有指定的剩余惯性值，那么放宽该素数处条件时的两项行列式损失也都消失。这是 G.2 中的一个开同余条件。
+
+\paragraph{整体项}
+$W$ 的共轭 泰特对偶的特征标是 $\epsilon_\ell(\tau^c)^{-1}=\tau\epsilon_\ell^{t_0}$。作为 $\mathcal O$ 模，泰特对偶在 $\mathcal O/\pi^u$ 上自由且秩为一，因为 $\mathcal O$ 的迹对偶分式理想是主理想。选取 $p_h\ne\ell$。在 $p_h$ 上方剩余次数为一的处，算术 弗罗贝尼乌斯提升（Frobenius lift）的分圆特征标值是 $p_h$。$T$ 在此处分歧也不影响上述特征标之商。因此从 $W$ 到其共轭 泰特对偶的每个等变映射的像都被 $p_h^{t_0}-1$ 零化。在一个基向量上的值就决定了这个映射。对所有 $u$，等变映射空间的长度除以 $v_\pi(\ell)$ 后统一以 $v_\ell(p_h^{t_0}-1)$ 为上界。群阶给出的预算可涵盖这个整数，因为当 $t=5r$ 时有 $t_0=2z-1\le 2r-1\le r t$，并且 $p_h^{t_0}-1$ 是所选 $\mathrm{GL}_{rt}(\mathbb F_{p_h})$ 的阶的一个因子。至此，对具有上述局部条件的显式未扭曲直线，G.2 的秩、标量和长度假设均已验证。在每个固定的挠层次上，可取系数域的非分歧扩张，以满足 G.1 对剩余域大小的条件，其分歧指数不变。
+
+\paragraph{常数函数的提升上的分裂 Hecke 作用}
+令 $N=2z$，选取分裂处 $w\nmid\ell$，避开水平和温和扭曲 $\eta$ 的导子。记 $q=\#k_w$。取局部真空向量为 $\mathbf1_{\mathcal O_w^{N\times1}}$ 的分裂 Schrödinger 模型。对秩为 $d$ 的分裂特征标 $a$，其 Frobenius 因子为
+\[
+ c_d(a)=q^{d/2}a(\varpi_w/\bar\varpi_w)\upsilon(\varpi_w)^{-d}
+\]
+这里 $\varpi_w$ 表示对应于局部素元的伊代尔，$\upsilon$ 是酉分裂 赫克特征标（Hecke character）。分别以 $\alpha=c_1(a_W)$ 和 $\beta=c_N(a_V)$ 表示这对空间的源端和目标端因子。源端局部变量的共轭对应于伴随 赫克作用（Hecke action）。
+
+对未取平均的双陪集和，将秩 $d$ 的 赫克多项式（Hecke polynomial）归一化为 $P_d(X)=\sum_i(-X)^i q^{\binom{i}{2}}T_i$。$T_i$ 中的陪集由 $i$ 维子空间 $U\subset k_w^d$ 编号。可取整代表元 $\gamma_U$，其初等因子在 $i$ 个坐标方向上为 $\varpi_w$，在其余方向上为 $1$，且约化后的核为 $U$。对宽度为 $d$ 的矩阵 $y$，$y\gamma_U^{-1}$ 为整当且仅当 $y$ 为整且 $\bar y$ 零化 $U$。事实上，在适配的整基下，逆矩阵在 $U$ 方向上将坐标除以 $\varpi_w$。若 $y\gamma_U^{-1}$ 为整，则乘以 $\gamma_U$ 就得到 $y$ 为整。
+
+因此，目标端真空向量上的转置陪集给出系数 $\alpha^i$ 乘以 $y\gamma_U^{-1}$ 为整的示性函数，这里 $y$ 为局部列向量的转置。在对偶源端的真空向量上，逆陪集给出同一表达式，只是 $y$ 为列向量，系数为 $\beta^i$。这正是分裂 Weil 模型的变量替换公式。行列式的赋值为 $i$，其非分歧分裂特征标的值是素元值的第 $i$ 次幂，而雅可比因子的平方根的倒数贡献 $q^{di/2}$，其中 $d$ 是另一空间的秩。于是对整矩阵 $y$，若其剩余秩为 $a$、宽度为 $d$，将特征标和雅可比因子合入 $Z$ 后，加权和为
+\[
+ \sum_{i=0}^{d-a}{d-a\brack i}_q(-Z)^i q^{\binom{i}{2}}
+ = (Z;q)_{d-a},\qquad (Z;q)_h=\prod_{i=0}^{h-1}(1-q^iZ).
+\]
+此处高斯二项式系数计数 $\ker\bar y$ 中的 $i$ 维子空间。展开乘积即得有限 $q$ 二项式恒等式。矩阵非整时各项全为零。列向量及其转置具有相同的秩 $a\in\{0,1\}$。因此
+\[
+ (Z;q)_{N-a}=(Z;q)_{t_0}(q^{t_0}Z;q)_{1-a}.
+\]
+在目标端取 $Z=\alpha X$，于是源端的多项式自变量为 $q^{t_0}\alpha X/\beta$。
+
+过渡到整体时，假设所选 θ 核截面在 $w$ 处的分量正是这个真空向量，且整体提升把源形式与核作配对时，对它们在有限处的平移是等变的。在通常的 θ 积分中，只要核和选定截面满足指定的变换律，这种等变性就来自不变测度下的积分换元。借此可以先将目标端的 Hecke 和移到真空向量上，再将源端的伴随和移到源形式上。$U(1)$ 上的常数函数的 赫克多项式为 $1-X$，因为唯一的秩一素元平移保持它不变。因此其提升的倒数 赫克多项式为
+\[
+ (\alpha X;q)_{t_0}\bigl(1-q^{t_0}\alpha\beta^{-1}X\bigr).
+\]
+如本文对特征标提升的归一化所规定，将整体提升乘以源端的水平指数后，该恒等式仍然成立。要从中读出特征值，还要求提升非零。
+
+在几何 Frobenius 处用 $\alpha^{-1}$ 对目标端作归一化扭曲后，一次项系数的相反数为 $q^{t_0}/\beta+\sum_{a=0}^{t_0-1}q^a$。为核对归一化，记 $u=\nu\eta$。偶数秩时的分裂约定为 $a_V=u\,\upsilon_{U(1)}^{z}$，其中 $\upsilon_{U(1)}(x/\bar x)=\upsilon(x)^2$。因此 $\beta=q^{z}u(\varpi_w/\bar\varpi_w)$。由此首项为 $q^{z-1}u(\varpi_w/\bar\varpi_w)^{-1}$，即 $u(x/\bar x)^{-1}|x|^{1-z}$ 在  \S\ref{rankone:main} 中的素元值。其余各项为 $\epsilon_\ell^{-a}$ 在几何 Frobenius 上的值。如果与目标端相伴的一个连续表示具有这些 赫克多项式，那么在 $E$ 的密度为一的非分歧一次素理想集上，可得归一化的迹
+\[
+ \eta^{-1}_{\ell}\tau+\sum_{a=0}^{2z-2}\epsilon_\ell^{-a},
+\]
+其中 $\eta_\ell$ 是 $x\mapsto\eta(x/\bar x)$ 的 $\ell$ 进实现。在分歧集以外，一次素理想在 $E^+$ 上分裂，其余绝对剩余次数至少为二的素理想的范数倒数之和收敛。由 \namedresult{chebotarev}{切博塔廖夫密度定理（Chebotarev density theorem）}~\cite[Theorem~8.31]{milneANT}及连续性，这一迹等式可推广到 $G_E$，再用零特征的特征标理论即可认同半单化。
+
+这一局部计算用到了上述分裂作用。要将它用于本文的提升，还须在这些归一化下辨认实际的非分歧截面与等变整体配对，并给出相伴的目标端表示。整扩张类与逐生成元的消分母算子还需要各自的一阶同余。对较高秩的分支，还需要分歧标记的相容性，以及主直和项中某个格上的整矩阵由相应算子张成。
+
+\paragraph{与源代码的对应}
+在版本 \texttt{72fead1} 中，可将上述计算与以下形式化声明对照：\ifdefined\href\href{https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Congruences/Selmer/MainSummands.lean\#L294}{主直和项的 Selmer 数据}\else 主直和项的 塞尔默数据（Selmer datum）\fi、\ifdefined\href\href{https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Lib/Weil/Unramified/HeckeTransfer.lean\#L413}{分裂真空向量的 Hecke 计算}\else 分裂真空向量的 Hecke 计算\fi、\ifdefined\href\href{https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/OneLift/HeckeValues/CharacterLiftNorm.lean\#L215}{对常数函数提升的特化}\else 对常数函数提升的特化\fi、\ifdefined\href\href{https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean\#L340}{归一化 Frobenius 迹恒等式}\else 归一化 Frobenius 迹恒等式\fi。

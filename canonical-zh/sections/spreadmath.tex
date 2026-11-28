@@ -1,0 +1,77 @@
+\subsection{开胞腔估计中的数值系数}
+\label{spread:normalization}
+我们根据 \S\ref{B:openenergy} 的 \namedresult{siegel-open-cell}{西格尔估计（Siegel estimate）}与筛法估计计算标量之间的比较。记 \(F=E^+\)、\(f=[F:\mathbb Q]\)、\(u=\varrho\)、\(n=u+1\)、\(r=k+2u+1\) 和 \(D_E=|\operatorname{disc}E|\)。以 \(m_j\) 表示标准定号厄米特格 \(\mathcal O_E^j\) 的属的质量，每个类的权重取其酉自同构群阶数的倒数。
+
+\paragraph{相邻秩的质量}
+二次扩张 \(E/F\) 在每个有限处都不分歧。事实上，复共轭在 \(\mathbb Q(\zeta_{q_1})\) 和 \(\mathbb Q(\sqrt{-d})\) 上的作用都非平凡，二者的导子互素。每个有理素数至少在这两个域之一中不分歧，惯性群逐点固定该域。因此 \(E/\mathbb Q\) 中的惯性子群与 \(\operatorname{Gal}(E/F)\) 的交平凡。特别地，\(a_0:=D_E^{1/(2f)}=|\operatorname{disc}F|^{1/f}\)。设 \(\chi\) 为 \(E/F\) 的二次 赫克特征标（Hecke character），则对 \(j\ge1\) 有
+\[
+ \frac{m_{j+1}}{m_j}
+ =\left(a_0^{j+1/2}\frac{j!}{(2\pi)^{j+1}}\right)^f
+   L_F(j+1,\chi^{j+1}).
+\]
+事实上，标准格在每个有限处均自对偶，故在那里是极大整格。在非分裂有限处，扩张不分歧，每个单位都是范数，标准形式的带符号行列式也包含在内。故质量公式中的所有局部修正因子均为一。W.~T. Gan、J.~P. Hanke 与 J.-K. Yu 的 \emph{On an exact mass formula of Shimura}，Duke Math. J. \textbf{ 107} (2001)，103--133~\cite{ghy} 的命题 4.4、4.5 和式 (4.2)--(4.3) 给出 \(m_l=2^{1-fl}\prod_{h=1}^{l}|L_F(1-h,\chi^h)|\)。取比后只剩 \(2^{-f}|L_F(-j,\chi^{j+1})|\)。完备 Hecke 函数方程~\cite{tate} 的有限导子为一，各实处的伽马因子为 \(\Gamma_{\mathbb R}(s+e)=\pi^{-(s+e)/2}\Gamma((s+e)/2)\)，其中 \(e\equiv j+1\pmod 2\)、\(e\in\{0,1\}\)。由反射公式和倍元公式，\(j+1\) 与 \(-j\) 处伽马因子绝对值之商为 \(2j!/(2\pi)^{j+1}\)。所断言的比值由此得证。
+
+如拟合测度所要求，选取差理想的生成元 \(\omega\)，在每个复处置 \(w_v=|\omega|_v\)（每对共轭嵌入取一个通常的模）。于是 \(\prod_v w_v=a_0^f\)。秩 \(i+1\) 的单位球面所赋的质量为 \(s_{i+1,v}=(2\pi)^{i+1}/(w_v^{i+1/2}i!)\)。置 \(P=N^{kf}\prod_{i=k}^{r-1}\prod_v s_{i+1,v}\)。刚证得的质量比给出精确恒等式
+\[
+ \frac{P m_r}{N^{kf}m_k}
+   =\prod_{i=k}^{r-1} L_F(i+1,\chi^{i+1}).
+\]
+对实数 \(s\ge3\)，由 Euler 乘积得到 \( |\log L_F(s,\chi^l)|\le f\log\zeta(s)\le 2f\,2^{-s}\)。最后一个不等式由 \(2^{-s}\) 之后各项用 \(\int_2^\infty t^{-s}dt\) 控制得到。因此所列乘积的对数的绝对值至多为 \(2f\,2^{-k}\)。在构造的尺度上，最终有 \(2f\,2^{-k}+2f/N\le \log(1+b^{-9})\)，因为 \(f\) 是 \(x\) 的多项式，且 \(k\asymp x^5\)、\(\log b\le x^\eta+1\) 和 \(\log N\ge m\log b\)，其中 \(m\ge\sqrt{x}\)。利用 \(-\log(1-N^{-k})\le 2/N\)，得
+\begin{equation}\label{spread:frame}
+ Pm_r\le (1+b^{-9})(N^k-1)^f m_k .
+\end{equation}
+
+\paragraph{比较中的各个因子}
+填充构造所需的归一化如下。以 \(h\) 表示其水平类数，以 \(e\) 表示张量积 贝塞尔坐标（Bessel coordinate）的个数，以 \(H\) 表示秩 \(k\) 部分上酉子群约化的阶数，并记 \(J=u(k+u)\)。约化幺幂群的阶数为 \(U=M^{f(2J+u)}\)，约化 贝塞尔群（Bessel group）的阶数为 \(HU\)，且 \(d_X=he\)。水平类的公式为 \(h=H(N^k-1)^f m_k\)。为从拟合水平得到它，注意在 \(f\) 个分裂水平处中的每一处，行同余条件的指数为 \(N^k-1\)，因为 \(\mathrm{GL}_k(\mathbb F_N)\) 在非零行上传递作用。由约化，余下主水平的指数为 \(H\)。由轨道与稳定子公式，质量乘以水平指数。在精细水平，稳定子平凡。这里用到了水平的指定等同，以及到相应约化群的满射性。
+
+记 \(V=(2/a_0)^f\)、\(c_j=2\pi^j/(j-1)!\)、\(v_j=\prod_{l=1}^j c_l\)、\(c=c_k v_k/v_r\) 和 \(\Theta=\pi^{(2u+1)k}v_k/v_r\)。置
+\[
+ g_v=Mw_v/(2\pi),\quad t_{vi}=g_v^{2(u-i)}/N,\quad
+ \Lambda=\prod_{v,i} t_{vi}^{k+2(u-i)},\qquad 0\le i\le u.
+\]
+在填充构造所用的测度下，各标量取值为
+\[
+\begin{aligned}
+ C_{{\rm Pois},i}&= V/\prod_v t_{vi}^2,&
+ R_{k-1}&=c^{f/2}e^{-1}\prod_{v,i}t_{vi}^{k-1+2(u-i)},\\
+ c_S&=\left(\frac{\pi^k}{(k-1)!N^k}\right)^f D_E^{1/4}V^k,&
+ C_{\rm S}&=(HU)Uh\,c_S,\\
+ \nu&=U N^{-kf} V^{-J} D_E^{u/4}/\Lambda,&
+ C_{\rm dec}&=\prod_v\Theta
+  \left(\frac{g_v^{2u+1}}{MN}\right)^{k-n^7}.
+\end{aligned}
+\]
+在上式中，\(e^{-1}=1/e\) 表示坐标数的倒数。置 \(W=V^n(e/\Lambda)^2/c^f\)。约去一个 \(t_{vi}\) 因子，得 \(\prod_i C_{{\rm Pois},i}=R_{k-1}^2 W\)。秩 \(k\) 的球面与标架之间有关系式
+\[
+ P c^f D_E^{u/2}=c_S N^{2kf}V^{n+2J}.
+\]
+事实上，\(s_{i+1,v}=c_{i+1}2^i/w_v^{i+1/2}\)。对 \(i=k,\ldots,r-1\) 取乘积后，\(v_k/v_r\) 抵消，其中 \(\sum_{i=k}^{r-1}i=(2u+1)(k+u)\)。代入 \(\prod_v w_v=a_0^f\) 即证此关系式。由此推出
+\[
+ \frac{C_{\rm S}W}{\delta I_*\nu^2}
+ = \frac{H P m_r}{h}\le 1+b^{-9},
+\]
+其中 \(I_*=(he)^2/(\delta m_r)\)，不等式即 \eqref{spread:frame}。特别地，消去所有标架尺度后，首项常数保留下来。
+
+\paragraph{筛法的加性误差}
+记 \(s=\sqrt{a_0}\)、\(Q=Ms^2/(2\pi)\) 和 \(X=Q^{2u+1}/(MN)\)。除以 \(I_0=HUhe\) 并代入上面的常数，得
+\[
+ \frac{C_{\rm S}W C_{\rm dec}}{e I_0\nu^2}
+ =\left[
+  (2/s^2)^{n+2u^2}
+  \frac{s^{1-2u}}{2 M^{u(2u+1)}} X^{-n^7}
+ \right]^f .
+\]
+为看清化简过程，化简前的商为 \(c_S V^{n+2J} N^{2kf} C_{\rm dec}/(U c^f D_E^{u/2})\)。利用 \(\Theta/c=\pi^{(2u+1)k}/c_k\) 和 \(C_{\rm dec}=\Theta^f X^{f(k-n^7)}\)。因子 \(X^{fk}\) 约去剩余的阶乘以及含 \(k\) 的幂。此处 \(Q\ge1\)，因为每个拟合的 \(g_v\ge1\)，且 \(X^{-1}\le MN\le b^{23+60n}\)。由 \(s\ge1\)、\(u\ge1\) 及对 \(n\ge10^5\) 成立的 \(n+2u^2+(23+60n)n^7\le n^9\) 知，该商至多为 \(b^{n^9 f}\)。因此由尺度界 \(e\le b^{2kf}\)、\(b^{11kf}I_0\le I_*\) 和 \(512000n^9\le k\)，对 \(t=|T|\le f\) 有
+\[
+ C_{\rm S}W b^{2403n^9 f} C_{\rm dec}
+    \le b^{2404n^9 f+2kf-11kf}I_*\nu^2
+    \le b^{-10-6kt}I_*\nu^2 .
+\]
+这些大小界包括在拟合估计之中。特别地，最后一个不等式用到了 \(2404n^9f+10\le 3kf\)。
+
+最终还有 \(f\le b/1000\)，故 \((1+b^{-10})^f\le\exp(b^{-9}/1000)\le 1+b^{-9}\)。除以 \(R_{k-1}^2 b^{-6kt} I_*\nu^2\) 后，\S\ref{B:openenergy} 的两个分块界现在给出的上界为
+\[
+ (1+z^6)\{(1+z^9)^2(1+z^6)+z^{10}\}\le 1+z^4,
+ \qquad z=b^{-1}\le10^{-3}.
+\]
+为验证最后一个不等式，置 \(y=z^4/100\)，将 \(z^6,z^9,z^{10}\) 中的每一项换为 \(y\)，并对 \(0\le y\le1\) 使用 \((1+y)^4+y(1+y)\le1+17y\)。对空固定集同样可作这一比较。由所列填充归一化，标量估计得证。经过 \S\ref{moment:open} 的参数化后，实际应用中仍假设分块和满足 \namedresult{siegel-open-cell}{西格尔估计（Siegel estimate）}，有限处及阿基米德处的核满足导出筛法界的估计，而且拟合测度和水平与上述测度和水平一致。

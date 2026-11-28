@@ -1,0 +1,39 @@
+\subsection{水平投影算子中的准素 Hall 因子}
+
+令 $k=\mathbb F_q$。本小节中，$P$ 是 $k$ 上次数为 $d\ge1$、满足 $P(0)\ne0$ 的首一不可约多项式。固定单射特征标 $T:\overline{k}^{\times}\to\mathbb C^{\times}$ 及 $P$ 在 $k_d=\mathbb F_{q^d}$ 中的一个根 $\alpha$。记 $T(\alpha)=\exp(2\pi i a/(q^d-1))$ 并置 $\eta=T^a$。在 $k_d^\times$ 上，结果只依赖于 $a\bmod (q^d-1)$。对应 $\alpha\mapsto\eta|_{k_d^\times}$ 是从循环群到其对偶的同构，并与取 $q$ 次幂的映射交换。因此 $\eta|_{k_d^\times}$ 正则，即其 弗罗贝尼乌斯轨道（Frobenius orbit）大小为 $d$。
+
+定义\namedresult{hall-primary}{准素因子的霍尔公式（Hall formula for the primary factor）}如下。对 $g\in\operatorname{GL}_d(k)$，令 $V=k^d$ 为以 $X$ 作用如 $g$ 的 $k[X]$ 模。记 $\mu(0,W)$ 为其子模格的 M\"obius 函数。若 $\beta_\eta(h)$ 在 $h$ 的各特征值上按代数重数求 $\eta$ 之和，则
+\[
+ \tau_P(g)=(-1)^d\sum_{W\subseteq V\,\text{子模}}
+       \beta_\eta(g|_W)\mu(0,W).
+\]
+事实上，与常值函数一作 Hall 乘积等于对不变子空间求和，而由定义中的递推关系，其 Hall 逆在模上的取值给出 M\"obius 函数。这就是投影算子中使用的 \lineSrc{Lib/LocalGL/Green/HallAlgebra}{549}{特征值之和与 Hall 乘积} 和 \lineSrc{Lib/LocalGL/Green/TauFunctions}{133}{秩与符号约定}。
+
+\begin{lemma}\label{lem:fitted-primary-character}
+$\operatorname{GL}_d(k)$ 上的函数 $\tau_P$ 是对应于 $\eta|_{k_d^\times}$ 的轨道的尖点特征标。其在单位元的值为 $\prod_{j=1}^{d-1}(q^j-1)$。
+\end{lemma}
+\begin{proof}
+只有半单 $W$ 有贡献。事实上，对非半单模 $W$，其基座，即所有单子模之和，是非零真子模。对长度归纳，可得每个非半单真子模的贡献均为零。在其他真子模上 M\"obius 值之和等于对基座的整个子模格求和，故为零。由 M\"obius 递推公式得 $\mu(0,W)=0$。
+
+对特征多项式的每个不同的首一不可约因子 $H$，记 $s_H=\deg H$、$Q_H=q^{s_H}$，以 $m_H$ 表示 $k[X]/(H)$ 在 $V$ 的基座中的重数。每个非零半单子模均由 $\mathbb F_{Q_H}^{m_H}$ 的若干子空间指定。以 $n_H$ 表示它们的维数，并记 $B_H=\sum_{H(z)=0}\eta(z)$，其中对不同的根求和。于是 $\beta_\eta(g|_W)=\sum_H n_H B_H$。对 $\mathbb F_Q$ 上维数为 $n$ 的向量空间，其 M\"obius 值为 $(-1)^n Q^{\binom n2}$。这由 M\"obius 递推公式和有限 $q$ 二项式恒等式得到：
+\[
+ \sum_{n=0}^{m}{m\brack n}_Q(-1)^n Q^{\binom n2}u^n
+       =\prod_{j=0}^{m-1}(1-Q^j u),
+\]
+其中高斯系数计数 $n$ 维子空间。M\"obius 值在格的直积上相乘。因此在乘以 $(-1)^d$ 以前，不带符号的 Hall 和为
+\[
+ \left.
+ \left(\sum_H B_H u_H\frac{\partial}{\partial u_H}\right)
+ \prod_H\prod_{j=0}^{m_H-1}(1-Q_H^j u_H)
+ \right|_{u_H=1\ \mathrm{for\ all}\ H}.
+\]
+若有至少两个不同因子，各项均消失。若只有一个因子 $H$，则 $\tau_P(g)$ 的值为
+\[
+       (-1)^{d-1}
+       \left(\sum_{H(z)=0}\eta(z)\right)
+              \prod_{j=1}^{m_H-1}(1-q^{s_H j}).
+\]
+此时 $s_H\mid d$，故求和中出现的根均位于 $k_d$。再者，延拓标量后有 $m_H=\dim_{k_d}\ker(g-z)$，这在每个循环准素直和项上即可看出。所有共轭类上的这些值都与正则特征标 $\eta|_{k_d^\times}$ 的 \namedresult{green-cuspidal-character}{格林的尖点特征标公式（Green's cuspidal character formula）}一致，所用形式见 D.~Prasad，\emph{The space of degenerate Whittaker models for general linear groups over a finite field}，Int. Math. Res. Not. (2000)，第~ 11 期，\href{https://repository.ias.ac.in/36158/1/36158.pdf}{定理 2，第~ 581--582 页}~\cite{prasad}。在 $g=1$ 处取 $H=X-1$、$m_H=d$ 及 $B_H=1$，两个 $(-1)^{d-1}$ 因子抵消。
+\end{proof}
+
+对无平方因子标号，拟合特征标按定义是这些准素因子的 Hall 乘积，即它们的抛物诱导。互异的不可约多项式给出不同的尖点标号，因为其次数不同，或其 弗罗贝尼乌斯轨道不同。因此 \S 10.4 的无平方因子标号论证及旗计数可直接用于取正号的拟合特征标。F7 中有限准素特征标的辨认由此完成。F7 中内形式的比较和无穷处形式次数的匹配涉及另外的对象。

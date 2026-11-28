@@ -1,0 +1,31 @@
+\subsection{带单位行的整标架的构造}
+\label{sec:unitrow-frame}
+
+设 $Q=q_1$、$f=\varphi(Q)$、$\zeta=\zeta_Q$、$C(X)=\Phi_Q(X)$、$\Delta=C'(\zeta)$ 及 $\beta=(1+\sqrt{-d})/2$。$E=K(\zeta)$ 的整数环是 $\mathcal O_K[\zeta]$，因为分圆导子 $d$ 与 $Q$ 互素（等价地，$K$ 与 $\mathbb Q(\zeta)$ 的判别式互素）。由幂基的导数公式，相对不同理想为 $(\Delta)$。在 $\zeta$ 处对 $X^Q-1=C(X)D(X)$ 求导得 $\Delta\mid Q$。取分式理想 $\mathfrak a$，使其在 $v\mid\beta$ 处的局部因子为 $\Delta^{-1}\mathcal O_{E,v}$，在其余处为 $\mathcal O_{E,v}$。这用有限处的归一化描述了真空所对应的格。该格在 $G=\mathrm{Gal}(E/K)$ 下稳定。这里 $G$ 中的嵌入均延拓 $K$ 的选定嵌入。$Q$ 的每个素因子都整除 $\beta\bar\beta=(d+1)/4$。对奇素数，这由 $d\equiv q_0/2-1\pmod{q_0}$ 得出，而对 $2$ 则由 $8\mid d+1$ 得出。由于 $\beta+\bar\beta=1$，理想 $(\beta),(\bar\beta)$ 互素。特别地，$\mathfrak a\bar{\mathfrak a}$ 为逆不同理想。因此，对 $v\in\mathfrak a$，数 $N_v=\sum_{\tau\in G}|\tau v|^2=\operatorname{Tr}_{E/K}(v\bar v)$ 在 $K$ 中为整。它为实数，故为非负整数。
+
+\paragraph{标架的另一种长度}
+若由格向量组成的带指标族 $v$ 满足 $\sum_i\sigma(v_i)\overline{\tau(v_i)}=H\delta_{\sigma\tau}$，则称其为长度 $H$ 的紧标架。由等比求和，$\zeta$（或 $\zeta^{-1}$）的 $Q$ 个幂构成长度 $Q$ 的紧标架。对任意 $v\in\mathfrak a$，其带指标族 $\zeta^j\omega(v)$（$0\le j<Q$，$\omega\in G$）构成长度 $QN_v$ 的紧标架。这是因为对 $j$ 求和消去非对角元，对 $\omega$ 求和则使各对角元相等。
+
+取 $u=\lceil\log_2 Q\rceil$，并由下式定义 $b_i,e_i$
+\[
+ C(X)/(X-\zeta)=\sum_{i=0}^{f-1} b_i X^i,\qquad
+ e_i=\bar\beta^u b_i/\Delta .
+\]
+各 $b_i$ 均为整。在不位于 $\beta$ 上方的素位，商 $\bar\beta^u/\Delta$ 为整，因为素理想分解给出 $Q\mid(\beta\bar\beta)^u$，且 $\Delta\mid Q$，$\beta$ 为局部单位。在 $\beta$ 上方的素位，因子 $\Delta$ 消去分母。因此所有 $e_i$ 都属于 $\mathfrak a$。由 Lagrange 插值，对每个 $\sigma,\tau\in G$，有
+\[
+ \sum_{i=0}^{f-1}\sigma(e_i)\,\overline{\tau(\zeta^{-i})}
+   =\bar\beta^u\delta_{\sigma\tau}.
+\]
+事实上，此式就是把多项式 $\sigma(C(X)/(X-\zeta))/\sigma(\Delta)$ 在 $X=\tau(\zeta)$ 处求值，再乘以 $\bar\beta^u$。
+
+从各幂 $\zeta^{-j}$ 以及每个 $i$ 所对应的整个带指标族 $\zeta^j\omega(e_i)$ 出发。对 $0\le i<f$，使用 $e_i$ 中 $j=0$、$\omega=1$ 所标记的那份拷贝，将带指标的一对 $\zeta^{-i}, e_i$ 替换为两者之和。格拉姆矩阵的变化由插值恒等式中的两个交叉项给出。新标架的长度为
+\[
+ H=Q\left(1+\sum_{i<f}N_{e_i}\right)+\beta^u+\bar\beta^u .
+\]
+模 $Q$ 的因子上方任一素理想，$\beta,\bar\beta$ 中一个等于零，另一个等于一，因此在那里有 $H\equiv1$。表达式 $H$ 为有理整数，且其格拉姆矩阵半正定。因此 $H>0$，且 $(H,Q)=1$。带指标的成员 $y_*=\zeta e_{f-1}=\zeta\bar\beta^u/\Delta$ 在替换后仍被保留。
+
+\paragraph{阿基米德大小与指定长度的填充}
+固定 $q_0,d$ 时，$H$ 随 $Q$ 至多按多项式增长。事实上，$Q=q_0 A$ 与 $q_0$ 具有相同的素因子，因此 $C(X)=\Phi_{q_0}(X^A)$（比较本原根及其次数即可）。其系数的界仅依赖 $q_0$，因此在 $\zeta$ 的每个共轭处作综合除法可得 $|\tau(b_i)|\ll_{q_0}Q$。求导给出 $|\tau(\Delta)|=A|\Phi_{q_0}'(\tau(\zeta)^A)|\gg_{q_0}A$。再由 $|\beta|^u\ll_d Q^{O_d(1)}$，即得断言。在所构造的尺度上，$Q$ 关于 $x$ 至多按多项式增长，且 $\log b>x^\eta$。因此最终有 $H,Q,f\le b$。置 $R=\lceil6fb\rceil$。当 $x$ 充分大时，层 $M\ge b^{20}$ 满足 $M-R(H+Q)\ge QH$。选取 $j$ 使得 $0\le j<Q$ 且 $jH\equiv M-R(H+Q)\pmod Q$。写成 $M-R(H+Q)=jH+iQ$，即得 $i\ge0$。将长度 $H$ 的族重复 $j+R$ 次，并将长度 $Q$ 的幂族重复 $i+R$ 次。所得标架的长度恰为 $M$，每个重数至少为 $6fb$，且它同时包含 $1$ 与 $y_*$。
+
+\paragraph{单位行}
+在标架形式 $L_y(z)=s_{\rm per}\sum_\tau\overline{\tau(y)}z_\tau$ 中，以 $s_{\rm per}$ 记周期乘子。其局部归一化如下。对嵌入 $\phi_\tau(y)=\iota(\overline{\tau(y)})$ 及其素位 $v_\tau$，若 $v_\tau\mid\beta$ 则 $|\iota(s_{\rm per})|=|\phi_\tau(\Delta)|$，否则 $|\iota(s_{\rm per})|=1$。周期乘子的这些有限绝对值由真空的归一化给出。所有 $v_\tau$ 限制到 $K$ 后都是同一素位。当它们不在 $\beta$ 上方时，取 $y=1$。否则，由于 $\bar\beta$ 在这些素位是单位，对每个 $\tau$ 都有 $|\phi_\tau(y_*)|=|\phi_\tau(\Delta)|^{-1}$。因此，对每个有限素数和每个嵌入，均可得到一行，其所有系数均为单位。格条件保证其余各行也为整。在惰性素数处，由于层素数分裂，有 $p\nmid Q M$，所以所有标架向量及其共轭在那里都是整的。由紧标架恒等式有 $\sum_i c_i\tau(v_i)L_{v_i}(z)=M s_{\rm per} z_\tau$，且右端的标量为单位。这给出处理大惰性素数时所用的整分解。再以 $\bar\pi_M$ 除此标架，其中 $\pi_M\bar\pi_M=M$，便可在单位缩放下得到归一化惰性耦合计算所需的单位分解。

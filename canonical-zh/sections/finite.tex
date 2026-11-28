@@ -1,0 +1,120 @@
+\section{有限处的同时特化与分母余量}
+\label{sec:finite}\label{c4:finite-repairs}
+
+在给定的识别 \(\iota\) 下，第~\ref{c3:twists} 节的正则扭曲须对从 \(1\) 到 \(m\) 的每个幂都适用。我们证明特化结论时，在选择辅助素数及其多项式\emph{之前}就给出单位根的阶的上界。我们还计算晶体性损失的显式容许量在各素数处的总和。将它用于晶体上同调类另需一项算术假设，具体如下。
+
+\subsection{所有多项式的共同取值点}
+\label{c4:root-spec} 固定素数 \(\ell\)。令 \(v\) 为 \(\overline{\mathbb Q}_\ell\) 上通常的加法赋值，归一化为 \(v(\ell)=1\)、\(v(0)=+\infty\)，记其赋值环为 \(\mathcal O\)。固定变量个数的上界 \(s_0\)、正有理数 \(u\)、非负实数 \(\beta\) 及 \(\epsilon>0\)。存在整数 \(h_0\)，使下述断言成立。任取 \(\mathcal O\) 上具有 \(s\le s_0\) 个变量的有限族多项式 \(P_i\)，并设 \(x_i\in\mathcal O^s\) 满足
+\[
+ v(x_{ij})\ge u,\qquad \sum_i v(P_i(x_i))\le\beta.
+\]
+存在供所有 \(i\) 共用的 \(\ell^{h_0}\) 次单位根 \(\zeta_j\)，使得 \(v(\zeta_j-1)\le u\)，且
+\[
+ v\bigl(P_i((\zeta_j-1)_j)\bigr)\le v(P_i(x_i))+\epsilon
+ \quad\text{对每个 }i .
+\]
+对 \(P_i\) 的次数没有限制。
+
+对于非零的 \(g=\sum a_k Y^k\in\mathcal O[Y]\)，置 \(v_w(g)=\min_k(v(a_k)+kw)\)。当 \(w\ge0\) 时，它将乘积变为和。事实上，对每个因子取达到最小值的最小下标，再考察乘积中下标为其和的项，只有这几项的乘积能在该下标处达到最小值。在 \(\overline{\mathbb Q}_\ell\) 上将 \(g\) 分解为一次因子，便得到
+\[
+ v_w(g)=v_0(g)+\sum_{v(\alpha)\ge0}\min(w,v(\alpha)),
+\]
+其中各根按重数计。事实上，每个非整根在 \(w=0\) 和 \(w\ge0\) 时的贡献均为 \(v(\alpha)\)。若 \(v(y)=w\)，则除满足 \(v(\alpha)=w\) 的因子外，其余因子均满足 \(v(y-\alpha)=\min(w,v(\alpha))\)。
+
+记 \(\rho_h=1/\varphi(\ell^h)\)，其中 \(h\ge1\)。每个本原 \(\ell^h\) 次单位根均满足 \(v(\zeta-1)=\rho_h\)，因为相应各共轭的赋值相同，且它们的乘积在相差一个符号的意义下为 \(\Phi_{\ell^h}(1)=\ell\)。固定 \(0<\delta<1\)、\(B\ge0\)。选择充分大的 \(h_0\)，使得
+\[
+ B<\delta\sum_{h\in\mathcal H}\frac1{h+1},\qquad
+ \mathcal H=\{1\le h\le h_0:\rho_h\le u\}.
+\]
+由调和级数发散可知这样的选择存在。若 \(v_u(g)\le B\)，并以 \(R_h\) 表示赋值为 \(\rho_h\) 的根组成的多重集，则由各 \(\rho_h\) 两两不同及因子分解公式，有 \(\sum_{h\in\mathcal H}|R_h|\rho_h\le v_u(g)\)。因此存在 \(h\) 使得 \(|R_h|\rho_h(h+1)\le\delta\)。
+
+对 \(\alpha\in R_h\)，将同一因子分解公式用于 \(F(Y)=(Y+1+\alpha)^{\ell^h}-1\)。对每个本原 \(\ell^h\) 次单位根 \(\zeta\)，其根中包含 \(\zeta-1-\alpha\)。由于 \(1+\alpha\) 为单位，\(Y\) 的系数的赋值为 \(h\)。因而
+\[
+ \sum_{\zeta\ \mathrm{primitive}}\min\{1,v(\zeta-1-\alpha)\}
+ \le v_1(F)\le h+1.
+\]
+对 \(1/\rho_h\) 个本原单位根取平均，可得某个 \(\zeta\)，使相应的对 \(\alpha\in R_h\) 的和至多为 \(|R_h|\rho_h(h+1)\le\delta<1\)。最后这个和中各截断赋值均等于其未截断值。回到 \(g\) 的各因子，得
+\[
+ v(g(\zeta-1))\le v_{\rho_h}(g)+\delta.
+\]
+
+取 \(\delta=\min(1,\epsilon)/(s_0+2)\)，并在选择 \(h_0\) 时使用 \(B=\beta+1\)。每次移动一个坐标。对于尚待移动的某个坐标，把 \(P_i\) 中其他坐标固定在当前值，所得多项式记为 \(g_i(Y)\)。旧坐标值的赋值至少为 \(u\)。对 \(g=\prod_i g_i\) 应用单变量结论，其 \(v_u\) 至多为旧赋值之和。各超额量 \(v(g_i(\zeta-1))-v_{\rho_h}(g_i)\) 非负，总和至多为 \(\delta\)。由于每个 \(v_{\rho_h}(g_i)\) 均不超过原来取值的赋值，在这一步中，各赋值及其和的增量均至多为 \(\delta\)。因此每一步的总和始终低于 \(\beta+1\)。至多 \(s_0\) 步后，每次求值对应的总增量至多为 \(\epsilon\)。选出的 \(h_0\) 只依赖于预先给定的界。
+
+\paragraph{同一特征标的各次幂}
+现在改设 \(v(P_i(x_i))\le\beta_i<\infty\)，并固定 \(m\ge1\)。将上述论证应用于以下多项式
+\[
+ P_{i,j}(Y)=P_i\bigl(((1+Y_a)^j-1)_a\bigr),\qquad 1\le j\le m .
+\]
+对每个原坐标 \(x\)，首一多项式 \((1+Y)^j-(1+x)\) 有 \(j\) 个整根，其乘积为 \(\pm x\)。其中至少一个根的赋值 \(\ge u/j\ge u/m\)。取此前像作为 \(P_{i,j}\) 的起点，半径取 \(u/m\)，上界取 \(m\sum_i\beta_i\)。于是同一组单位根对每个 \(1\le j\le m\) 均满足
+\[
+ v(\zeta_a-1)\le u/m,\qquad
+ v\bigl(P_i((\zeta_a^j-1)_a)\bigr)\le v(P_i(x_i))+\epsilon .
+\]
+若 \(u<1\)，则由此选出的阶为 \(\ell^h\) 的根，其阶不能整除 \(j\)，否则会有 \(v(\zeta_a-1)=1/\varphi(\ell^h)\ge1/j>u/m\)。因此 \(v(\zeta_a^j-1)=\ell^{v(j)}v(\zeta_a-1)\le j\,u/m\le u\)，其中 \(v(j)=v_\ell(j)\)。这就对所要求的每个幂给出了非平凡的惯性作用。
+
+\subsection{特化之前所需的算术断言}
+\label{c4:twist-polynomials} 下述环节正是 Selmer 构造的用处。取一个 CM 域 \(E\)、一个包含 \(\ell\) 上方素位的有限集 \(S_0\)、一个位于 \(S_0\) 上方且不在 \(\ell\) 处的惯性元素 \(g_0\)，以及第~\ref{c3:twists} 节中的有限族 塞尔默数据（Selmer datum）与 Stickelberger 系统。对于系数离散赋值环 \(\mathcal O'\)，按 \(\operatorname{length}(\mathcal O'/\ell)=1\) 归一化模的长度。记各组数据与各系统的数值容许量为 \(\beta_i\)。设系数离散赋值环和扭点层次 \(M_0\) 已选定，每组 塞尔默数据均满足 \(M_0>\beta_i+1\)，且剩余域大小超过 \(2\operatorname{rank}(T_i)
+\operatorname{length}_{\rm unscaled}(\mathcal O'/\ell^{M_0})+1\)。需要如下多项式存在性断言。存在 \(s_0\ge1\)，使得对于每个满足 \(s_0u<1\) 的有理数 \(u>0\) 和一切充分大的 \(N\)，都存在以下对象。
+\begin{itemize}
+\item 辅助集合 \(Q\)，由至多 \(s_0/2\) 个一次素理想组成，且满足如下不交条件 \(Q,\bar Q,S_0\)，即 \(Q\cup\bar Q\) 避开 \(S_0\) 和 \(Q\cap\bar Q=\varnothing\)。
+\item \(\operatorname{Gal}(\bar E/E)\) 的特征标 \(\lambda_a\)，取值于 \(\mathbb Z/\ell^N\)，由 \(z\mapsto z/\bar z\) 从层 \(a\) 的驯特征标诱导，在 \(\ell\) 上方平凡，在 \(a\) 的惯性群上满射。
+\item 整多项式 \(P_i\) 以及这些变量的取值点 \(x_i\)，其坐标赋值至少为 \(u\)，且 \(v(P_i(x_i))\le\beta_i+s_0u\)。
+\end{itemize}
+对 \(\zeta_a^{\ell^N}=1\)，置 \(\psi=\prod_{a\in Q}\zeta_a^{\lambda_a}\)。对每个系统，\(P_i((\zeta_a-1)_a)\) 是其扭曲群环在 \(\psi\) 的取值。对每组使该取值的赋值满足 \(<\beta_i+1\) 的数据，此赋值控制其取可除系数并经 \(\psi\) 扭曲的 塞尔默群（Selmer group）的归一化长度。第~\ref{sec:selmer-polynomial-descent} 节与第~\ref{sec:terminal-selmer} 节为抽象的 Selmer 和 Stickelberger 数据给出多项式构造，并明确规定了局部条件、标量惯性作用及欧拉因子须满足的假设。应用于临界对时，其实际表示与取值也须满足这些假设。
+
+为导出一般的扭曲断言，只需取 \(0<\epsilon<1\)，必要时缩小预设容差。先选 \(s_0u\le\epsilon/2\)，再对精度 \(\epsilon/2\)、幂 \(1,\ldots,m\) 和界 \(\beta_i+1\) 选 \(h_0\)。此时才选择 \(N\ge h_0\) 以及相应的 \(Q\) 和多项式。在 \(\psi^j\) 处，各特化值的赋值均 \(\le\beta_i+\epsilon<\beta_i+1\)。在 \(a\) 处，除 \(\lambda_a\) 外的特征标均不分歧，驯惯性群的一个生成元的 \(\lambda_a\) 值与 \(\ell\) 互素，故其在 \(\psi^j\) 下的像的阶等于 \(\zeta_a^j\) 的阶。由反分圆性，共轭素理想处的阶亦相同。因此，将这些惯性值各减一后取赋值，所得之和至多为 \(2|Q|u\le\epsilon/2\)。在多项式存在性断言成立的条件下，所需的同时特化由此得证。要将其应用于提升，还需相应的 伽罗瓦表示（Galois representation）、局部条件，以及将临界比值与 Stickelberger 系统对应起来。
+
+\subsection{秩一直线上的中心平均}
+\label{c4:central-average} 固定一组秩一提升数据，令 \(\phi\) 为常值源形式的提升。置 \(P=P_{\mathbb C\phi}\)。\(\phi=0\) 的情形显然。测试形式条件要求形式在 \(\ell\) 上方每个素位处整，并与位于归一化下降之核中的伪提升正交。作用在 \(\mathbb C\phi\) 上的清分母算子适用于同 \((\mathbb C\phi)^\perp\) 中的伪提升正交的形式。这两个条件可通过一个类和联系起来。
+
+让 \(s_c\) 遍历 \(U(1)\) 上所选层的 \(N_0\) 个类的代表，这些代表在 \(\ell\) 上方为整。为保证整性，把代表按下文写成 \(a/\bar a\)，并利用 \(E\) 中的弱逼近，乘以来自 \(E^\times\) 的有理伊代尔，使 \(a\) 在 \(\ell\) 上方所有素位均为单位。以 \(T(z)\) 表示目标上的中心平移乘以酉下降特征标在 \(z\) 的值，并有 \(T(z)^*=T(z^{-1})\)。提升核 \(K(g)\) 上的中心作用为 \(T(z^{-1})K(g)=K(gz)\)。这用到了 Weil 表示中的对角标量作用（有关该表示见~\cite{weil}）。它在定义块上的特征标是平移所乘因子的逆。这里使用所指定的 Weil 模型及其标量作用。由于稳定子平凡，有 \(\phi=\sum_c K(s_c)\)，且同时平移所有代表会置换各类。因此 \(T(z)\phi=\phi\)，且对每个 \(g\) 都有 \(\sum_c T(s_c^{-1})K(g)=\phi\)。
+
+记 \(S=\sum_c T(s_c)\)。若 \(z\perp\phi\)，则 \(Sz\) 的下降为零，因为按归一化下降通常的核实现，其在 \(g\) 处的值为 \(\langle K(g),Sz\rangle=\langle\phi,z\rangle=0\)。中心平移与每个有限 赫克算子（Hecke operator）及剩余类型幂等元可交换，因为后二者均为平移之和。因此，在固定素位，\(S\) 把 \((\mathbb C\phi)^\perp\) 中的伪提升送到同一素位处下降之核中的伪提升。若 \(\Xi'\) 是测试形式，则 \(S^*\Xi'\) 与前一类伪提升正交。它在 \(\iota\) 处也为整，因为各代表及其逆在 \(\ell\) 上方为整，标量平移保持局部 外尔格（Weyl lattice），且归一化特征标在那里是 \(\ell\) 进单位（其有限阶部分是单位根，而代数权因子是局部单位）。最后，由 \(S\phi=N_0\phi\) 得 \(PS^*\Xi'=N_0P\Xi'\)。
+
+设指数为 \(\gamma\) 的秩一清分母估计已建立。它在该直线上的算子为标量 \(\mu\)，满足 \(|\iota\mu|\ge e^{-\gamma}\)。由估计中的配对条件，对每个在 \(\ell\) 上方所有素位均整的形式 \(\Xi\) 有 \(|\iota\langle \Xi,\mu P S^*\Xi'\rangle|\le1\)。由于 \(\langle P\Xi,P\Xi'\rangle=\langle\Xi,P\Xi'\rangle\)，
+\[
+ |\iota\langle P\Xi,P\Xi'\rangle|
+ \le e^\gamma\,|\iota N_0|^{-1}
+ =\exp\bigl(\gamma+v_\ell(N_0)\log\ell\bigr).
+\]
+这里只出现一个清分母标量。若分别施加两个投影，就会损失这一系数。
+
+\subsection{显式损失的求和}
+\label{c4:defect-sum} 记 \(h=r^8\)、\(M=p_0p_1\)，并令 \(\Pi\) 为 \((b-30h^3,b+30h^3]\) 中所有正整数的乘积（将 \(b\) 与其整数值等同）。晶体性缺陷的局部容许量为
+\[
+ \lambda_\ell=4\cdot10^6 f(m/k)
+     \left[bv_\ell(M)+v_\ell\bigl((2b)!\,\Pi^{h^3}\bigr)\right].
+\]
+对每个正整数 \(A\) 和每个有限素数集 \(F\)，由唯一分解有 \(\sum_{\ell\in F}v_\ell(A)\log\ell\le\log A\)。区间内至多有 \(60h^3\) 个成员。因此
+\begin{align*}
+ \sum_{\ell\in F}\lambda_\ell\log\ell
+ &\le 4\cdot10^6 f(m/k)
+   \bigl[b\log M+2b\log(2b)+60h^6\log(b+30h^3)\bigr]\\
+ &\le 4\cdot10^6 e^{180} f(m/k)bL .
+\end{align*}
+事实上，由 \(p_i\le b^{11}\)、\(r\le3x^5\le x^6\) 和 \(b\ge x^{10^{12}}\)，得 \(60h^6\le b\)、\(30h^3\le b\) 和 \(\log(2b)\le2L\)。方括号中的量本身已至多为 \(28bL\)。由此算出了所提议的局部容许量之和。在对各生成元分别作同余估计时，还需将主直和项的晶体余循环与这些容许量相比较。
+
+\paragraph{域与类的计数}
+域大小的初等界可直接从参数化得到。设塔的指数为 \(s\ge1\)，则单位根的阶为 \(q_1=q_0\,3^{\lfloor\log_3s\rfloor+5}2^s\)，其中 \(2^s=m^{22}\)、\(s\le32\log x\)、\(m\le2\sqrt{x}\)、\(q_0,d\le\log x\)。因此 \(q_1\le 2^{36}x^{11}(\log x)^2\le x^{23/2}\)，后一个不等式来自 \(\log x\ge100\log L\) 和 \(\log L\ge64\cdot10^{12}\)。域 \(E=\mathbb Q(\sqrt{-d},\zeta_{q_1})\) 的次数为 \(n_E=2f\le2q_1\)，可嵌入导子为 \(C=q_1d\le x^{13}\) 的分圆域。由二次 Gauss 和（\(d\equiv3\bmod4\)），此处的二次域包含在第 \(d\) 分圆域中。分圆域的判别式公式给出根判别式至多为 \(C\)，相对判别式公式则把这个上界传递给子域 \(E\)。
+
+由 \namedresult{minkowski-class-bound}{闵可夫斯基理想类界（Minkowski's ideal class bound）}，每个理想类都有一个范数 \(k_0\le B=2^{n_E}|\operatorname{disc}E|\) 的整理想代表。范数为 \(k_0\) 的理想 \(I\) 包含 \((k_0)\)。由于 \(\mathcal O_E/(k_0)\) 是离散赋值环的商环的直积，其中的理想 \(I/(k_0)\) 是主理想。因此 \(I=(k_0,a)\)，且 \(a\bmod k_0\) 至多有 \(k_0^{n_E}\) 种选择。于是得到
+\[
+ \log h_E\le(n_E+1)n_E\log(2C)\le x^{28}.
+\]
+令 \(N_0\) 为 \(E/E^+\) 的秩一酉群在所选层上的类数。从 \(E\) 的有限伊代尔群到范数为一的有限伊代尔群的映射 \(z\mapsto z/\bar z\) 为满射。局部上，这是 \namedresult{hilbert-90}{希尔伯特定理 90（Hilbert's Theorem 90）}~\cite[II, Corollary~1.23]{milneCFT}（在分裂的素位对处，取 \((z,1)\)）。在不分歧而不分裂的素位处，可乘以底域一致化元的某个幂使一个原像成为单位，从而得到有限伊代尔。具体地，对范数为一的 \(y\ne-1\)，二次局部断言中可取原像 \(1+y\)。对 \(y=-1\) 则取一个迹为零的非零元素。\(E^\times\) 的像为有理点，与 \(1\) 模 \(M\mathcal O_E\) 同余的整单位伊代尔映入所选的层，因为它在 \(p_0,p_1\) 上方的每个所选素位均约化为 \(1\)。因此模 \(M\mathcal O_E\) 的射线类群满射到所述酉类商，其阶至多为 \(h_E|(\mathcal O_E/M)^\times|\le h_E M^{n_E}\)。特别地，
+\[
+ \log N_0\le x^{28}+22 n_E L\le x^{30}.
+\]
+最后，在所选素位处，定义 \(G_0\) 的群是若干剩余域上 \(\operatorname{GL}_{rt}\) 的直积，其中 \(t=5r\)。在 \(p_i\) 上方所有选定素位处，剩余次数之和至多为 \(n_E\)。对所有矩阵计数，并用 \(rt\le45x^{10}\)、\(n_E\le2x^{23/2}\) 和 \(L\le x^{1/100}\)，得 \(\log G_0\le (rt)^2 n_E\log M\le x^{32}\)。这些估计同样适用于这三个整数的素数赋值乘以对数权后得到的任意有限和。
+
+\paragraph{一致的上同调整数}
+一阶估计使用正整数 \(O_*\)。对于 \(0\le e<t\) 的各扭点层次，当系数离散赋值环包含 \(\exp((\mathbb Z/C\mathbb Z)^\times)\) 阶单位根时，该整数的归一化素数赋值控制奇次 泰特扭曲上同调类（Tate-twisted cohomology class），\(e=0\) 时则取不分歧类。所需的界为 \(O_*\le 2^{4(C+t+3)^{27}}h_E\)。第~\ref{sec:odd-cocycles-reduction} 节对指定的余循环群给出经典推导。由此界、\(C\le x^{13}\)、\(t\le15x^5\) 及前述类数估计，得 \(\log O_*\le x^{2000}\)。分母误差的赋值恰为
+\[
+ t v_\ell(O_*)+
+ \{8ft+2+(4t+1)h^{22}+h\}v_\ell(G_0).
+\]
+因 \(h\le x^{48}\)，花括号中的系数至多为 \(x^{1100}\)，故此误差以素数对数加权的和至多为 \(x^{4000}\)。由群阶估计与 \(\sum_{n\ge1} n2^{-n}=2\)，扭曲误差 \(u_\ell=(4f+3)r v_\ell(G_0)+2^{-\ell}\) 的加权和至多为 \(x^{999}\)。
+
+将缺陷容许量、\((1+2t)u_\ell\)、分母误差、\(v_\ell(G_0)\) 和 \(v_\ell(N_0)\) 相加，所得对数加权和至多为 \(B_0=fxbL^3/(mk)\)。事实上，由 \(m^2\le4x\)，缺陷项除以 \(B_0\) 至多为 \(16\cdot10^6e^{180}/L^2\le 1/2\)。其余各项之和至多为 \(x^{4002}\le B_0/2\)，因为 \(1\le f\)、\(k\le r+1\le4x^5\)、\(m\le2\sqrt{x}\) 且 \(b\ge x^{10^{12}}\)。这样，在所述算术前提下，局部分母所需的数值估计即已完成。
+
+\input{sections/cohomath}

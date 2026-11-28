@@ -1,0 +1,115 @@
+\subsection{奇次分圆余循环的一致整数}
+\label{sec:odd-cocycles-reduction} 记 $C=q_1d$、$Y=C+t+3$ 及 $G_F=\operatorname{Gal}(\overline{\mathbb Q}/F)$。设 $\chi_\ell$ 为分圆特征标，$c$ 为一个固定的复共轭。对 $\mathbb Q_\ell$ 的任一整数环为 $\mathcal O$ 的有限扩张，置 $A_n=\mathcal O/\ell^n\mathcal O$。采用整值赋值 $v_{\mathcal O}$，归一化为 $v_{\mathcal O}(\pi)=1$。模 $Z_e(E,n)$ 由系数为 $A_n(-e)$、在 $\ell$ 以外的惯性群上为零的连续余循环组成。当 $e>0$ 时，它们满足 $z(cgc^{-1})=-z(g)$，并在 $\ell$ 上方每个分解群中 $\chi_\ell$ 的核上为零。当 $e=0$ 时，它们也在 $\ell$ 上方的惯性群上为零，而无须满足奇偶性条件。这里考虑的是尚未对余边界取商的余循环。下面建立附录 D 中的一致界，在小素数处使用通常的分圆类群，在大素数处则使用精细化的 \namedresult{coates-sinnott}{科茨–辛诺特定理（Coates–Sinnott theorem）}。
+
+\paragraph{由 Bernoulli 多项式得到的共同整数}
+对 $1\le e<t$，记 $r=e+1$、$H=(\mathbb Z/C\mathbb Z)^\times$、$D_r=(r+2)!(r+1)$，并置
+\[
+ b(a)=D_r C^r B_r(a/C),\qquad 0\le a<C.
+\]
+这里 $B_j(X)$ 是满足 $B_1(0)=-1/2$ 的 Bernoulli 多项式。多项式 $P(X)=(r+2)!C^{r+1} B_{r+1}(X/C)$ 的系数均为整数。事实上，当 $j\ge1$ 时，对 Bernoulli 递推式 $(j+1)B_j(0)=-\sum_{i<j}{j+1\choose i}B_i(0)$ 使用归纳法可知 $(j+1)!B_j(0)$ 为整数。又有 $P'(a)=b(a)$ 和 $P(X+C)-P(X)=D_r C X^r$。逐项相消，并模 $(Cm)^2$ 应用整系数 \namedresult{taylor}{泰勒展开（Taylor expansion）}，便对每个 $m\ge1$ 得到
+\[
+ D_r\sum_{i=0}^{m-1}(a+iC)^r\equiv m b(a)\pmod{m^2}.
+\]
+若 $u\equiv1\bmod C$ 且与 $m$ 互素，则乘以 $u$ 置换模 $Cm$ 的剩余类，并保持每个模 $C$ 的特征标 $\psi$。在这一置换中用 $ua-Cm\lfloor ua/(Cm)\rfloor$ 替换 $ua$，模 $(Cm)^2$ 展开 $r$ 次幂，乘以 $D_r$，再逐个剩余类应用上一个同余式，可得
+\[
+ (u^r-1)\sum_{a\bmod C}\psi(a)b(a)
+ \equiv D_r r C u^{r-1}
+ \sum_{a=0}^{Cm-1}\Big\lfloor\frac{ua}{Cm}\Big\rfloor a^{r-1}\psi(a)
+ \pmod m .
+\]
+这里先在特征标的值环中得到模 $m^2$ 的同余式，然后才除以 $m$。
+
+对 $a\in H$，定义 $g(a)=2b(a)+(-1)^e{\bf1}_{a=1}+{\bf1}_{a=-1}$，并用最小非负代表定义 $T=(g(v/w))_{w,v\in H}$。其在特征标 $\psi$ 上的特征值为 $\lambda_\psi=2\sum_{a\in H}\psi(a)b(a)+(-1)^e+\psi(-1)$。利用恒等式 $\zeta(1-r,x)=-B_r(x)/r$，可将其中的和表示为 $-D_r C r L(-e,\psi)$。此值为零当且仅当 $\psi(-1)=(-1)^e$。事实上，对另一种奇偶性，诱导它的本原特征标的函数方程将不消失性归结为 $1+e>1$ 处的欧拉乘积，且附加的欧拉因子在 $-e$ 处非零。故 $\det T\ne0$。在特征标向量中与单位元对应的分量处计算伴随矩阵恒等式，可知在特征标的值环中 $\lambda_\psi\mid\det T$，对整除 $|H|$ 的素数也成立。
+
+置
+\[
+ X_e=|\det T|\prod_{u\in\{C+1,\,2C+1\}}
+              (u^e-1)(u^{e+1}-1).
+\]
+$u$ 的两个备选值互素。因此，对每个素数 $\ell$，可以选出一个与 $\ell$ 互素的取值，使这两个因子的乘积整除 $X_e$。若 $\psi(-1)=-(-1)^e$，则取满足 $X_e=v\lambda_\psi$ 的 $v$。对每个 $u\equiv1\bmod C$ 及与 $u$ 互素的每个 $m\ge1$，所得同余式为
+\[
+ (u^{e+1}-1) X_e\equiv
+ 2w\sum_{a=0}^{Cm-1}\Big\lfloor\frac{ua}{Cm}\Big\rfloor a^e\psi(a)
+ \pmod m,\qquad w=vD_r r C u^e .
+\]
+乘子 $w$ 与 $m$ 无关。
+
+这里 $1\le X_e\le 2^{Y^6}$。事实上，当 $r\ge2$ 时，$B_r$ 的 Fourier 级数在 $[0,1]$ 上给出 $|B_r(x)|\le 2r!\zeta(r)/(2\pi)^r\le r!$。由 $r+2\le Y$ 和 $C\le Y$，$T$ 各项的模至多为 $4Y^{3Y+1}$。由 \namedresult{leibniz}{莱布尼茨公式（Leibniz formula）}，其行列式的模以 $Y^Y(4Y^{3Y+1})^Y$ 为界。另四个因子合计至多贡献 $(2Y+1)^{4r}$。当 $Y\ge 8$ 时，乘积以 2 为底的对数小于 $Y^6$，而这里正满足此条件。
+
+\paragraph{经典 \namedresult{stickelberger-reciprocity}{施蒂克尔贝格互反律（Stickelberger reciprocity）}给出的零化}
+对每个 $\psi:H\to\mathcal O^\times$，将 $\psi$ 膨胀到 $G_{\mathbb Q}$，并记 $\alpha=\chi_\ell^e\psi$。令 $V_\psi$ 为 $G_{\mathbb Q}$ 上关于 $\alpha^{-1}$、取值于 $A_n$ 的连续余循环组成的群，要求这些余循环在 $c$ 处为零，并在以下 $G_{\mathbb Q(\mu_C)}$ 的元素上为零：它们属于 $\ell$ 以外的惯性群，或属于 $\ell$ 处的分解群且分圆特征标为一。设 $\alpha(c)=-1$。我们断言 $2X_e^2 V_\psi=0$。可设 $n\ge1$。置 $F=C\ell^n$、$K'=\mathbb Q(\mu_F)$，并取与 $\ell$ 互素的 $u\in\{1+C,1+2C\}$。若 $z\in V_\psi$，则限制 $z|_{G_{K'}}$ 为同态，因为 $\alpha$ 在 $G_{K'}$ 上模 $\ell^n$ 平凡。该限制在 $\ell$ 之外的惯性群上为零。在 $\ell$ 上方的一个素位，在局部惯性群中取满足 $\chi_\ell(\tau)=u$ 的 $\tau$。这是可行的，因为局部 $\ell$ 幂次分圆扩张为全分歧扩张，且群为整个 $\mathbb Z_\ell^\times$。惯性群固定阶与 $\ell$ 互素的单位根，且 $u\equiv1\bmod C$，因而 $\psi(\tau)=1$。若 $h$ 属于 $G_{K'}$ 的局部分解子群，则换位子 $\tau h\tau^{-1}h^{-1}$ 的分圆特征标为一，并固定 $\mu_C$。按所述局部条件，其 $z$ 值为零，而按余循环法则，此值在 $A_n$ 中为 $(u^{-e}-1)z(h)$。由此，根据\namedresult{global-reciprocity}{整体互反律（global reciprocity）}，$y=(u^e-1)z|_{G_{K'}}$ 经由通常的类群 $\operatorname{Cl}(K')$ 分解。因 $K'$ 为全虚域，此处不出现阿基米德模数。
+
+置 $\theta_F=\sum_{b\in(\mathbb Z/F)^\times}(b/F)\sigma_b^{-1}$，其中 $0<b<F$，且 $\sigma_b$ 将单位根映为其 $b$ 次幂。经典 \namedresult{stickelberger}{施蒂克尔贝格定理（Stickelberger's theorem）}表明，下述整群环元素零化 $\operatorname{Cl}(K')$：
+\[
+ (u-\sigma_u)\theta_F=\sum_{b\in(\mathbb Z/F)^\times}
+                 \lfloor ub/F\rfloor\,\sigma_b^{-1}
+\]
+（L.~C.~Washington，\emph{Introduction to Cyclotomic Fields}，第 2 版，定理 6.10~\cite{washington}）。该扩张在 $\mathbb Q$ 上为阿贝尔扩张，且 $(u,F)=1$，符合该定理的要求。在 $G_{K'}$ 上由 $\sigma_b^{-1}$ 的一个提升作共轭，使经 $y$ 得到的值在 $A_n$ 中乘以 $b^e\psi(b)$。这是因为余循环恒等式成立，且被共轭的元素作用平凡。互反映射对域自同构等变。因此 $U_n y=0$，其中 $U_n$ 表示 $\lfloor ub/F\rfloor b^e\psi(b)$ 对模 $F$ 的所有单位之和。
+
+以 $T_i$ 表示模 $C\ell^i$ 的完整取整函数和。可被 $\ell$ 整除的项给出 $\ell^e\psi(\ell)T_{n-1}$，与 $C$ 不互素的项均为零。故 $U_n=T_n-\ell^e\psi(\ell)T_{n-1}$。在 $m=\ell^n$ 和 $\ell^{n-1}$ 处对同一个 $w$ 应用 Bernoulli 同余式。由 $e\ge1$，得
+\[
+ 2wU_n\equiv(1-\ell^e\psi(\ell))(u^{e+1}-1)X_e\pmod{\ell^n}.
+\]
+右端第一个因子为单位。因而 $(u^{e+1}-1)X_e(u^e-1)z|_{G_{K'}}=0$。由于 $(u^{e+1}-1)(u^e-1)\mid X_e$，余循环 $X_e^2 z$ 在 $G_{K'}$ 上为零，于是下降到阿贝尔群 $\operatorname{Gal}(K'/\mathbb Q)$。比较其在 $gc$ 和 $cg$ 上的值，并用 $z(c)=0$ 和 $\alpha(c)=-1$，得 $2 X_e^2z=0$。
+
+\paragraph{整特征标下降}
+设 $\mathcal O$ 包含 $\exp H$ 阶单位根。对 $a\in H$ 选取满足 $\sigma_1=1$ 的提升 $\sigma_a\in G_{\mathbb Q}$，并置 $\delta(g)=cgc^{-1}g^{-1}$。$\delta(g)$ 的所有共轭均属于 $G_{\mathbb Q(\mu_C)}\subset G_E$，且分圆特征标平凡。对 $z\in Z_e(E,n)$ 置
+\[
+ z_\psi(g)=\sum_{a\in H}\alpha(\sigma_a)\,
+       z(\sigma_a\delta(g)\sigma_a^{-1}).
+\]
+被加项不依赖提升的选择。事实上，若以 $h\sigma_a$ 替代 $\sigma_a$，其中 $h\in G_{\mathbb Q(\mu_C)}$，则其 $z$ 值乘以 $\chi_\ell(h)^{-e}$，相应的标量乘以 $\chi_\ell(h)^e$。这里用到的是对系数模作用平凡的元素经共轭时的余循环恒等式。现有 $\delta(gg')=\delta(g)\,g\delta(g')g^{-1}$。右乘置换各提升所在的陪集，故 $z_\psi(gg')=z_\psi(g)+\alpha(g)^{-1}z_\psi(g')$。它在 $c$ 处为零。若 $g$ 属于 $G_{\mathbb Q(\mu_C)}$ 的某个指定局部集合，则它分别被 $\sigma_a$ 和 $\sigma_a c$ 共轭后的元素落在 $G_E$ 的相应局部集合中，二者之商的余循环值为零。故 $z_\psi\in V_\psi$。
+
+对 $h\in G_E$，由特征标正交性有
+\[
+ \sum_\psi z_\psi(h)=|H|z(\delta(h))
+              =|H|\{z(chc^{-1})-z(h)\}=-2|H|z(h).
+\]
+若所有奇分量均为零，则左端在 $h\mapsto chc^{-1}$ 下不变，因为每个偶分量在 $c$ 处为零，且满足 $\alpha(c)=1$。因此 $4|H|z=0$。将这一事实用于 $2X_e^2 z$，特别可知，对所有 $\ell$，$B_e=16|H|X_e^2$ 均零化 $Z_e(E,n)$，其中也包括 $\ell=2$。
+
+\paragraph{由整体对偶性得到大素数处的长度界}
+固定 $\ell>Y^2$、$e>0$，置 $j=e+1$、$\varepsilon=(-1)^j$。先取 $\mathcal O=\mathbb Z_\ell$。设 $S_0$ 由 $E$ 的 $\ell$ 进素位和阿基米德素位组成。记 $M_n=\mathbb Z/\ell^n(-e)$，并以 $M_n^D=\mathbb Z/\ell^n(j)$ 表示其 Cartier 对偶。取上同调得到单射
+\[
+ Z_e(E,n)\lhook\joinrel\longrightarrow
+ \ker\left[H^1(G_{E,S_0},M_n)\longrightarrow
+           \bigoplus_{v\mid\ell}H^1(E_v,M_n)\right]^{c=\varepsilon}.
+\]
+事实上，余边界在与 $g\mapsto cgc^{-1}$ 预合成后不变，而此处的余循环改变符号，且 $2$ 可逆。由于系数作用在 $\ell$ 之外不分歧，惯性条件使其可下降到 $G_{E,S_0}$。$c$ 在上同调上的自然作用包含其在系数上的作用 $(-1)^e$，这就给出上式中的奇偶性。在 $v\mid\ell$ 处，局部消失条件使余循环经由 $\chi_\ell$ 的像分解。该像为 $\mathbb Z_\ell^\times$，因为 $E_v$ 在 $\mathbb Q_\ell$ 上不分歧（$\ell>C$）。在此阿贝尔群上，选取使 $b^{-e}-1$ 为单位的元素 $b$，利用交换律即可证明每个余循环都是余边界：令 $z(bg)$ 与 $z(gb)$ 相等，便得到 $(b^{-e}-1)z(g)=(\chi_\ell(g)^{-e}-1)z(b)$。由于 $0<e<\ell-1$，这样的 $b$ 确实存在。复素位的贡献为零。
+
+有限模的 \namedresult{poitou-tate}{普瓦图–泰特对偶定理（Poitou–Tate duality theorem）}将这个局部化核与 $H^2(G_{E,S_0},M_n^D)$ 中的局部化核完全对偶配对。该配对与域自同构相容，因此对偶一侧出现相同的符号。特别地，
+\[
+ \operatorname{length}_{\mathbb Z_\ell}Z_e(E,n)
+ \le \operatorname{length}_{\mathbb Z_\ell}
+       H^2(G_{E,S_0},\mathbb Z_\ell(j))^{c=\varepsilon}.
+\]
+这里，整系数群满射到有限层的 $H^2$，因为在当前情形下，作用于有限模的群的 $\ell$ 上同调维数至多为二，而且逆系统中的有限上同调群满足 Mittag--Leffler 条件。应用符号幂等元保持满射性。
+
+设 $S$ 由 $\infty$ 以及 $\mathbb Q$ 中整除 $C$ 的素理想组成，记 $U=\operatorname{Spec}\mathcal O_{E,S}[1/\ell]$。刚才使用的整系数群嵌入 $H^2_{\mathrm{\acute et}}(U,\mathbb Z_\ell(j))$。事实上，允许在 $S_0$ 处分歧的 伽罗瓦上同调（Galois cohomology）计算的是 $\operatorname{Spec}\mathcal O_E[1/\ell]$ 对这些系数的上同调。由局部化序列及纯性，移去 $v\mid C$ 中的素位时左边出现的项为 $H^0(k_v,\mathbb Z_\ell(j-1))$。由 $|k_v|^{j-1}-1\ne0$，它们为零。这里用到有限模的通常 \namedresult{poitou-tate}{普瓦图–泰特对偶定理（Poitou–Tate duality theorem）}及算术曲线的局部化序列（见 J.~S.~Milne，\emph{Arithmetic Duality Theorems}，第 2 版，第一、二部分~\cite{milneADT}）。
+
+将 C.~Greither 与 C.~D.~Popescu 的精细化 \namedresult{coates-sinnott}{科茨–辛诺特定理（Coates–Sinnott theorem）}（\emph{An equivariant main conjecture in Iwasawa theory and applications}，J.~Algebraic Geom.，定理 6.11~\cite{gp}）用于 $E/\mathbb Q,S,\ell,j$。这是全实域 $\mathbb Q$ 的阿贝尔 CM 扩张，$j\ge2$，$S$ 包含每个分歧素数，且 $\ell$ 为奇数。由于 $E(\mu_\ell)$ 在 $\mathbb Q$ 上为阿贝尔扩张，所需的 $\mu$ 不变量由 \namedresult{ferrero-washington}{费雷罗–华盛顿定理（Ferrero–Washington theorem）}~\cite{fw} 为零。此外，由系数正合列，$H^1_{\mathrm{\acute et}}(U,\mathbb Z_\ell(j))$ 的 $\ell$ 挠子群为零。事实上，由于 $0<j<\ell-1$ 且局部惯性群满射到 $(\mathbb Z/\ell)^\times$，已经有 $H^0(E,\mathbb Z/\ell(j))=0$。因此，该定理把 $H^2$ 的 $\varepsilon$ 分量的第零 Fitting 理想等同于由 $\Theta_{E/\mathbb Q,S}(1-j)$ 在这一分量上生成的理想。事实上，此底域所对应的符号幂等元为 $(1+(-1)^jc)/2$。
+
+为求其长度，将标量扩张到 $\operatorname{Gal}(E/\mathbb Q)$ 在 $\mathbb Q_\ell$ 上的一个不分歧分裂域的整数环 $\mathcal R$。由于群阶整除 $\varphi(C)<\ell$，这样的域已足够。相应群环是若干个 $\mathcal R$ 的直积。基变换保持 Fitting 理想，且扩张后的模的归一化长度等于其原来的 $\mathbb Z_\ell$ 长度。在每个离散赋值环上，Fitting 生成元的赋值等于模长。因此，所求上界是对 $\operatorname{Gal}(E/\mathbb Q)$ 上符号为 $\varepsilon$ 的所有特征标，将 $L_S(-e,\psi^{-1})$ 的赋值求和所得的数。将这些特征标膨胀至 $H$，恰给出模 $C$ 的 $L$ 函数，因为 $S$ 去除了 $C$ 的每个素因子。对所考虑的奇偶性，这些函数值等于 $T$ 的特征值 $\lambda_{\psi^{-1}}$ 除以 $-2D_r C r$，后者为 $\ell$ 进单位。整矩阵 $T$ 的其余特征值均为 $\ell$ 进整数。因此
+\[
+ \operatorname{length}_{\mathbb Z_\ell}Z_e(E,n)
+ \le v_\ell(\det T)\le v_\ell(X_e).
+\]
+对一般的 $\mathcal O$，取 $\mathcal O$ 的一组 $\mathbb Z_\ell$ 基，余循环方程、局部条件与奇偶性条件均按坐标成立。因此 $Z_e(E,n;\mathcal O)$ 是 $Z_e(E,n;\mathbb Z_\ell)$ 的标量扩张，所得长度界为 $v_{\mathcal O}(X_e)$。这也适用于分歧的系数环。
+
+\paragraph{小素数处的长度}
+对 $\ell\le Y^2$，类域论给出一致的检测集。置 $M=C\ell^2$、$K=\mathbb Q(\mu_M)$、$d_K=[K:\mathbb Q]\le M$。$G_K$ 在 $\ell$ 之外不分歧的最大指数为 $\ell$ 的阿贝尔商，其 $\mathbb F_\ell$ 秩至多为
+\[
+ \log_2 h_K+\sum_{v\mid\ell}([K_v:\mathbb Q_\ell]+1)
+ \ \le\ \log_2 h_K+2M .
+\]
+事实上，\namedresult{global-reciprocity}{整体互反律（global reciprocity）}把模去各局部惯性群的像后所得的商识别为理想类群的一个商，\namedresult{local-reciprocity}{局部互反律（local reciprocity）}则将局部单位满射到阿贝尔化的惯性群。它们的亲 $\ell$ 因子的 $\mathbb Z_\ell$ 秩为 $[K_v:\mathbb Q_\ell]$，且挠子群为循环群，在 $\ell=2$ 时也成立。选取生成元的提升，再加入 $G_E/G_K$ 的代表，至多再添 $M$ 个点。对被 $\ell$ 零化的 $z$，由于 $K$ 包含 $\mu_\ell$，其在 $G_K$ 上的限制为同态。因此在这些点上为零便推出 $z=0$。对在这些点上为零的一般 $z$，按其指数归纳，先将归纳假设用于 $\ell z$，再用指数为 $\ell$ 的情形。对分歧的系数环同样适用，因为 $\ell z=0$ 使该扭曲在 $G_K$ 上的每个取值上平凡。
+
+为求完整，由 \namedresult{minkowski-class-bound}{闵可夫斯基理想类界（Minkowski's ideal class bound）}和 $|\operatorname{disc}K|\le M^{d_K}$ 可在每个理想类中取到范数 $j\le(2M)^{d_K}$ 的整代表。每个范数为 $j$ 的理想包含 $j\mathcal O_K$，且可由 $j$ 和另一个元素生成，因为模去 $j\mathcal O_K$ 所得商环是主局部环的直积。至多有 $j^{d_K}$ 种选择。因而 $\log_2 h_K\le
+d_K(d_K+1)\log_2(2M)$。由 $M\le Y^5$ 可知，点的总数至多为 $Y^{20}$（对 $M\ge2$ 与 $M\ge4$，使用 $\log_2(2M)\le M$）。这里所用类域论为\namedresult{idelic}{伊代尔互反定理（idelic reciprocity theorem）}与 \namedresult{hilbert-class}{希尔伯特类域定理（Hilbert class field theorem）}，见 J.~S.~Milne，\emph{Class Field Theory}，第五、八章~\cite{milneCFT}。
+
+因此，在小素数处，求值给出 $Z_e(E,n)$ 到至多 $Y^{20}$ 个 $A_n[B_e]$ 的直积中的单射。每个因子的长度至多为 $v_{\mathcal O}(B_e)$。在大素数处，之前较强的界 $v_{\mathcal O}(X_e)$ 至多为 $Y^{20}v_{\mathcal O}(B_e)$。对 $e=0$，类域论将 $Z_0(E,n)$ 与 $\operatorname{Hom}(\operatorname{Cl}(E),A_n)$ 等同。把类群分解为循环直和项，可知其长度至多为 $v_{\mathcal O}(h_E)$。因此
+\[
+ O_*=h_E\left(\prod_{1\le e<t}16\varphi(C)X_e^2\right)^{Y^{20}}
+ \quad\text{满足}\quad
+ \operatorname{length}_{\mathcal O} Z_e(E,n)\le v_{\mathcal O}(O_*)
+\]
+对含有所述单位根的每个系数环和每个扭点层次均成立。每个因子至多为 $2^{4Y^6}$，且至多有 $Y$ 个因子，故 $O_*\le h_E2^{4Y^{27}}$。除以 $v_{\mathcal O}(\ell)$ 即得到分母估计中所用的归一化赋值。这样得到的整数与 $\ell,\mathcal O,e,n$ 无关，且只计入一次因子 $h_E$。

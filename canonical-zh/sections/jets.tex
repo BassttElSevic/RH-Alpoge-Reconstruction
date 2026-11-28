@@ -1,0 +1,158 @@
+\section{Frobenius 耦合、改变方向的代价与锐喷射估计}\label{sec:jets}
+
+固定素数 $p$ 和域嵌入 $j:\mathbb C\hookrightarrow\mathbb C_p$，以计算喷射。这里 $\mathbb C_p$ 是 $\overline{\mathbb Q}_p$ 的完备化，$v(p)=1$，且 $\mathcal O$ 表示其赋值环。为在 $(p,\iota)$ 处将计算用于指数或高度，使用
+\[
+ j:\mathbb C\xrightarrow{\ \iota\ }\overline{\mathbb Q}_p
+       \lhook\joinrel\longrightarrow\mathbb C_p.
+\]
+最后一个箭头是等距的。因此对每个复系数 $x$ 均有 $|j(x)|=|\iota(x)|$，而格的系数环为 $j^{-1}(\mathcal O)\subset\mathbb C$。高度比较中的第二个检验形式使用作相同扭曲的 $j\circ\mathrm{conj}$。对非分裂情形的计算，置
+\[
+ (\pi,q,i_0)=
+ \begin{cases}
+ (p,p^2,p+1)&p\text{ 惰性于 } K,\\
+ (\sqrt{-d},p,2)&p=d,
+ \end{cases}
+ \qquad \rho=\frac{v(\pi)}{q-1},\quad
+ \gamma=\frac1{p-1}-\rho .
+\]
+这两个局部常数与\hyperref[A:main]{定理 A（Theorem A）} 中素数给出的总增益不同。记 $\tau_e=u(-p^e)\tau$，并规定 $I^\circ$ 在惰性素数处由奇数指数构成，在 $p=d$ 处由所有非负指数构成。
+
+\subsection{从 CM 曲线到变量矩阵}\label{jets:cm}
+令 $\theta(0)=1$ 为经平移的 CM θ 函数（theta function），并令 $g=-\log\theta$。关于该曲线的归一化，采用下列复乘输入。在局部级数环中，$T=z+\cdots$ 是一个生成元，其出现的次数为 $1\bmod(q-1)$。自同态 $T(\pi z)$ 是关于 $T$ 的整系数级数，其一次项为 $\pi T$，$T^q$ 次项的系数 $b_1$ 是单位，其余出现的次数为 $1\bmod(q-1)$。此外，
+\[
+ qg(z)-g(\pi z)\in\pi\mathcal O[[T]],\qquad
+ \exp\!\big(\zeta^{-(p+1)}g(\zeta z)-g(z)\big)\in\mathcal O[[T]]
+ \quad(\zeta^{q-1}=1).
+\]
+这些输入涉及整模型以及在所选二阶挠点处的 θ 函数。形式源稿的对照表中列有它们的陈述。
+
+选择 $\varpi^{q-1}=-\pi/b_1$ 并置 $Y(z)=T(\varpi z)/\varpi$。在自同态级数中，重标度后将 $1+j(q-1)$ 次项除以 $\pi\varpi$，所得项含有因子 $\varpi^{j(q-1)}/\pi$。对 $j\ge2$，该因子属于 $\pi\mathcal O$。因此
+\[
+ \pi^{-1}Y(\pi z)=Y-Y^q+\pi E(Y),\qquad E\in z^2\mathcal O[[z]] .
+\]
+对 $n\ge2$，通过比较 $n$ 次项系数，可由较低次系数除以单位 $1-\pi^{n-1}$ 决定 $[z^n]Y$。归纳可得整性。将恒等式约化得 $Y-Y^q=z$，再按次数递增迭代，得 $Y\equiv\sum_{j\ge0}z^{q^j}\pmod{\pi}$。
+
+令 $g^\flat$ 从 $g$ 中选出次数为 $p+1\bmod(q-1)$ 的项，并置 $s_0=\varpi^{p+1}/p$、$\Xi=-g^\flat(\varpi z)/s_0$。对 $\zeta^{q-1}=1$ 平均，将 $\exp(g^\flat-g)^{q-1}$ 表成上文各整指数级数的乘积。由于 $q-1$ 是单位，且常数项为一，逐次比较系数得 $\exp(g^\flat-g)\in\mathcal O[[T]]$。在 $z$ 中作重标度，将 $T$ 替换为 $\varpi Y$，故 $\theta(\varpi z)=W\exp(s_0\Xi)$，其中 $W$ 为整。
+
+将对数恒等式投影到次数 $i_0\bmod(q-1)$。含 $\mathcal O[[T]]$ 的项投影后为 $aT^{i_0}+T^{i_0+q-1}H(T)$，其中 $a,H$ 为整。重标度并除以 $-qs_0$ 后，$i_0$ 阶项乘以单位 $-\pi\varpi^{i_0}/(qs_0)$，而尾项多出因子 $\varpi^{q-1}$。因此存在 $\lambda\in\mathcal O$，使得
+\[
+ (1-\pi^n/q)[z^n]\Xi-\lambda[z^n]Y^{i_0}\in\pi\mathcal O
+ \quad(n\ge0).
+\]
+低于 $i_0$ 时，指数为零。对 $n>2$，有 $\pi^n/q\in\pi\mathcal O$。在 $p=d,n=2$ 处，乘子为 $2$，因为 $\pi^2=-p$。因此 $\Xi$ 为整，其剩余类在惰性情形为 $\lambda Y^{p+1}$，在分歧情形为 $\lambda(Y^2-z^2/2)$。这里 $p$ 为奇数。在惰性情形，模 $\pi$ 时 $Y^{p+1}$ 为 $\sum_{j\ {\rm even}}z^{p^j}$ 与 $\sum_{j\ {\rm odd}}z^{p^j}$ 的乘积。一个偶下标与一个奇下标之差 $e$ 为奇数，较小下标为 $j$。相应单项式为 $(z^{p^e}z)^{p^j}$。在分歧情形，将 $Y^2$ 中的两个下标排序。非对角项的系数为 $2\lambda$，对角项的系数为 $\lambda$，唯独二次项的系数为 $\lambda/2$。这便得到所述指数 $I^\circ$，包括 $p=d$ 处的 $e=0$。
+
+为得到锐性，还需使用 $\lambda$ 在惰性情形为单位这一点。其局部检验如下。按所选模型的归一化置 $x=\wp(z+t)-\wp(t)=z^2+\cdots$，并令 $p=2m_0+1$、$h_n=[z^{p-1}]x^n$。所选 \namedresult{weierstrass-equation}{魏尔斯特拉斯方程（Weierstrass equation）}给出 $(x')^2=4x^3+a_1^2x^2+4x$ 和 $x''=6x^2+a_1^2x+2$。$(x^n x')'$ 中 $z^{p-1}$ 的系数为 $p[z^p](x^n x')$。后一个系数在乘以 $p$ 前即为整，这源于在次数 $<q$ 上 CM 级数的整性界。展开导数得
+\[
+ (4n+6)h_{n+2}+(n+1)a_1^2h_{n+1}+(4n+2)h_n\equiv0
+ \pmod{\mathfrak m_{\mathcal O}}.
+\]
+现有 $h_0=0$、$h_{m_0}=1$，且在 $0\le n\le m_0-2$ 时 $4n+6$ 是单位。因此 $h_1$ 是单位。由恒等式 $g''=g''(0)+x$ 得 $[z^{p+1}]\Xi=-h_1/(p+1)$，从而 $\lambda$ 的剩余类为单位。
+
+对水平一的移动数据，还需要所选嵌入中的有限分解 $z=\sum_j m_j(u_j^\dagger z)u_j$，要求在 $p$ 上方为整，并需要 泰勒级数（Taylor series）分解为 $H\prod_j\theta(u_j^\dagger z)^{m_j}$。这里的 $H$ 是以上述形式为自变量的平移曲线参数的整表达式。形式源稿的构造先将整真空向量展开为某一向量的有限个 Heisenberg 平移之和。每个有理平移向量的分母均与 $p$ 互素，并可用该分母与标架分母的任何公倍数作所需分解。取有限多个分母之积就得到共同分解。在新向量中除去分母，并将其平方吸收到重数中，分解恒等式因而保持。此处以各平移因子的 theta 展开及整商为假设。
+
+记 $L_j=u_j^\dagger z$。当 $u$ 在 $p$ 上方为整时，Frobenius 在系数上的作用给出 $\overline{\tau(u)}^{p^e}\equiv\tau_e(u)\pmod\pi$。事实上，在共轭后，分圆生成元按取 $-p^e$ 次幂变换。在二次生成元上，当 $e$ 为奇数时，惰性 Frobenius 与共轭的作用相互抵消，而分歧生成元约化为零。由于 $p$ 与分圆导子及 $2$ 互素，这一检验局部延伸到整数环。于是对坐标下标 $a$，分解恒等式给出
+\[
+ \sum_j m_j L_j^{p^e} L_j
+ \equiv\sum_{\tau,a}z_{\tau a}^{p^e}z_{\tau_e a}
+ =:\Gamma_e\pmod{\pi}.
+\]
+在 $\mathcal O/\pi$ 中，Frobenius 的幂满足可加性。将曲线指数按重数求和，模 $\pi$ 得到整系数组合 $\sum_{e,j}\lambda_{ej}\Gamma_e^{p^j}$。每个次数上只有有限项。乘以 $s_0$ 后，指数的改变量没有常数项，系数赋值至少为 $v(s_0\pi)=1/(p-1)$。由阶乘公式，其指数级数为整。将该级数及重标度后的 $H$ 吸收入整因子。这就证明了第 ~\ref{A:jets} 节的多变量标准形。再作整标量重标度时，每个系数按对应齐次次数的幂变化。由于 $p$ 不整除导子，周期因子为 $p$ 单位。
+
+\subsection{带荷填充的行列式代价}\label{jets:count}
+令 $N$ 为目标行数，$B$ 为高度 $h<N$ 的各列中的方格数。固定带标记的各处及输出行 $r$ 的非负整数荷 $w_{\tau h r}$。对每个 $\tau$，以 $t_\tau$ 计数未标记的高度一列，以 $c_\tau$ 计数其余高度为 $2,\ldots,N-1$ 的列，以 $b_\tau$ 计数其中方格。固定一个指数 $e\in I^\circ$，记 $Q=p^e$、$\tau'=\tau_e$，并置
+\[
+ K_e(\tau)=\min(t_\tau/Q,t_{\tau'}+c_{\tau'})
+     +c_\tau/Q+\min(b_\tau/Q,b_{\tau'}).
+\]
+在 $(\tau,h)$ 处的 $h$ 个给定方向上构造矩阵，使配对 $\sum_a \beta_a^Q\beta'_a$ 被 $\pi$ 整除。当且仅当 $h=1$ 成立，且 $\tau$ 已标记或 $h'=1$ 成立且 $\tau'$ 已标记时，高度对 $(h,h')$ 可豁免。对每个豁免对和每个 $r$，假设有 $w_{\tau 1 r}>0$ 或 $w_{\tau' h'r}>0$。对图中未出现的高度，可将荷取为一。
+
+幂次侧的一个坐标条件的代价为 $v(\pi)/Q$，因为只需模 $\pi$ 的一个 $Q$ 次根施加条件。另一侧的一个坐标条件的代价是 $v(\pi)$。与幂次侧固定的第一方向作配对，在另一侧给出一个普通线性条件。对可变幂次侧及固定方向 $y'_0$，施加线性条件 $\sum_a\beta_a(y'_{0,a})^{1/Q}\equiv0\pmod{\pi^{1/Q}}$。所有根均可取自 $\mathcal O$。取 $Q$ 次幂即得模 $\pi$ 的所需配对同余式。
+
+对 $h\ne1$，在幂次侧施加与另一侧第一方向的配对条件。这涵盖 $h'=1$，且贡献为 $c_\tau/Q$。对 $h=1$，在两种方式中选代价较低者：在每个未标记的源列上施加一个坐标条件，或在每个不豁免的配对列上施加与第一源方向的配对条件。这涵盖所有满足 $h=1$ 的必要配对，代价为第一个最小值。最后对 $h,h'\ne1$，在代价较低的一侧施加所有行坐标条件，这些条件给出第二个最小值。
+
+这些条件可同时施加，即使某处与自身配对也一样。每个条件都要求变换矩阵的行系数与某个\emph{原始}方向或固定坐标满足线性关系。对一个线性形式，选取取值赋值最小的一行，从其他行减去该行的整倍数，使其取值为零，再将所选行乘以规定的模数。所得行列式的代价不超过模数的赋值。零形式无需变换。对每项条件，在当时的各行上重复此操作。取整线性组合保持之前的全部整除条件。在高度一的一侧，新方向只是原方向的倍数，故所施加的第一方向配对成立。按多线性，每个相应高度的列对变换行列式贡献一次。由于 $\Gamma_e$ 的阶至少为 $p^e+1$，可限制到 $e\le\lfloor\log_p\max(B,1)\rfloor$。由此证得
+\[
+ \sum_{\tau,h<N}\kappa(\tau,h)v(\det g_{\tau h})
+ \le v(\pi)\sum_{e\ \mathrm{retained}}\sum_\tau K_e(\tau).
+\]
+
+引入变量 $s_{\tau h k r}$，其中 $k<h$，且 $r$ 为输出行。在标准形中代入 $z_{\tau r a}=\sum_{h,k}p^{w_{\tau h r}}
+\beta_{\tau h k a}s_{\tau h k r}$。每个相关耦合都被 $\pi$ 整除。对不豁免的配对，这是由各行的同余条件及 Frobenius 模 $\pi$ 的可加性得到的。对豁免对，荷贡献因子 $p$。于是由 $v(s_0\pi)=1/(p-1)$，$F(\varpi z(s))$ 直到次数 $B$ 均为整。在 $s$ 变量中，各列行列式的乘积定义了次数为 $B$、系数为整的齐次微分算子 $Q_B(\partial)$。将其作用于次数多重指标为 $\alpha$ 的单项式，在零点的值用到 $\prod_i\alpha_i!$。变量至多有 $fN^3$ 个，故由 \namedresult{legendre}{勒让德公式（Legendre's formula）}得
+\[
+ v\big(Q_B(\partial)F(\varpi z(s))|_{s=0}\big)
+ \ge \frac{B}{p-1}-fN^3(1+\log_p\max(B,1)).
+\]
+由链式法则及 $h$ 各方向上的交替性，得到因子 $\varpi^B$，每列贡献一个行列式，并得到 $p^{w(i')}$，其中 $w(i')$ 是填充 $i'$ 上的荷之和。相除后，原子式的导数 $D_{i',y}F$ 因此满足
+\[
+ v(D_{i',y}F)+w(i')\ge
+ \gamma B-v(\pi)\sum_{e\ \mathrm{retained},\tau}K_e(\tau)
+       -fN^3(1+\log_p\max(B,1)).
+\]
+每项代价都非负，故可在右边纳入全部 $e\in I^\circ$。若 $B^\circ=\sum_\tau(t_\tau+b_\tau)$ 计数未擦去的方格，由几何级数得 $\gamma=v(\pi)\sum_{e\in I^\circ,e>0}p^{-e}$。逐项使用 $u-\min(u,v)=(u-v)_+$ 可得精确恒等式
+\begin{align*}
+ \gamma B-v(\pi)\sum_{e\in I^\circ,\tau}K_e(\tau)
+ &=\gamma(B-B^\circ)-\mathbf1_{p=d}\tfrac12\sum_\tau K_0(\tau)\\
+ &\quad+v(\pi)\sum_{\substack{e\in I^\circ\\e>0}}\sum_\tau
+ \left[(t_\tau/p^e-t_{\tau_e}-c_{\tau_e})_+
+ +(b_\tau/p^e-b_{\tau_e})_+-c_\tau/p^e\right].
+\end{align*}
+单独减去的分歧项记录了 $e=0$ 处未经取幂的配对。这就是与素数和比较时使用的带荷子式界。
+
+对 Schur 分量，固定一个输出填充 $i'$，以 $a_i$ 表示该行各分量的喷射。在 $zy$ 上对列子式的乘积求值，由标准双表基中的作用得 $D_{i',y}F=\sum_i a_i b_i(y)$。这里每个 $b_i$ 是一个基子式乘积与一个共同的行列式幂的乘积。标准基定理~\cite[Proposition~4.1 and Theorem~4.11]{brunsvetter} 给出这些多项式在剩余域上的线性无关性，乘以同一个非零行列式多项式后仍线性无关。若存在 $a_i\ne0$，除以一个范数最大的系数，再约化。所得多项式在无限剩余域上非零，故存在整的 $y$ 使 $|D_{i',y}F|=\max_i|a_i|$ 成立。由此得该行每个分量均满足同一估计。各项全为零的情形显然。
+
+\subsection{锐性界的见证}\label{jets:sharp}
+前述估计固定填充，并适用于每个导数。\hyperref[c3:statement]{定理 C（Theorem C）} 的锐性步骤则构造一个赋值有\emph{上界}的系数。惰性情形的计算用到作任何非单位重标度之前曲线标准形的单位系数 $\lambda_{e0}$。还需输入十二个副本的最小赋值估计及其由整 θ 函数给出的实现。具体而言，取 $\ell_\tau$ 位于权与该权加 $x^{42}$ 之间，并置
+\[
+ h=\lceil6b/k\rceil,\qquad B_\tau=\prod_{i=1}^h ((\ell_\tau-h)_++i),
+ \quad S_p=\mathrm{localPrimeSumTotal}(p).
+\]
+对长度为 $M$、重数至少为 $6fb$ 且含有在给定素数处系数为单位的标架形式的紧标架，所需估计是：存在总和为 $\ell$ 的十二个系数多重指标以及十二个级数 $H\Theta$，使相应系数乘积的赋值满足
+\[
+ r_p\ \text{或更小},\qquad
+ r_p=S_p+2\sum_\tau v(B_\tau)-\sum_\tau v(\ell_\tau!).
+\]
+其中 $\Theta$ 为标架上的乘积，$H$ 属于由其平移后的曲线参数生成的环。
+\paragraph{惰性耦合如何产生小赋值}
+设 $p>2$ 为惰性素数，选定起点 $\tau\in\Phi_0$ 和奇指数 $e_\tau$。要求以下唯一性：在满足 $\sigma\in\Phi_0$、$a$ 为奇数、$a\le e_\tau$ 和 $\sigma_a=\tau_{e_\tau}$ 的所有配对 $(\sigma,a)$ 中，唯一的配对为 $(\tau,e_\tau)$。取此配对的 $j_\tau$ 个副本，置 $J_0=\sum j_\tau$，以 $\nu',\nu''$ 分别表示其幂次变量与未取幂变量的次数。因此 $|\nu''|=J_0$ 且 $|\nu'|=\sum p^{e_\tau}j_\tau$。使用未修改的标架 theta 乘积的标准形 $F(z)=\Theta(\varpi z)=W\exp(s_0\Omega)$，其中 $W(0)=1$ 且 $v(s_0)=1/(p-1)-1<0$。
+
+存在六个整标量 $\delta_c$，使 $\delta_0=1$ 且 $\sum\delta_c^2=0$。事实上，任一在 $\mathbb Z_p$ 中趋于 $-1$ 的正整数列，其各项都可表示为四个整数平方之和。由 $\mathbb Z_p^4$ 中的紧性，在极限得到 $-1$ 的四平方表示。再附上 $1$ 和 $0$。这里使用复乘乘积恒等式，即在此平方和条件下 $\prod_c\theta(\delta_c z)$ 属于整曲线级数环，其常数项为一。代入标架形式，按重数相乘并重标度，可知 $U(z)=\prod_c F(\delta_c z)$ 的系数为整且常数项为一。引入独立的变量块 $z',z''$，构造
+\[
+ G=F(z'+z'')\prod_{c\ne0}F(\delta_c z').
+\]
+只有第一个因子依赖 $z''$。对末端变量 $z''_{\tau_{e_\tau}}$ 求 $g_0G$ 的导数，其中 $g_0$ 为整，再将结果除以 $s_0G$。新的整因子在剩余域中约化为 $g_0\,\partial_{\tau_{e_\tau}}\Omega(z'+z'')$，因为 $g_0$ 的导数和 $W$ 的对数导数都含有正赋值的 $s_0^{-1}$。迭代 $J_0$ 次，再令 $z''=0$，得到 $s_0^{J_0}gU$，其中模极大理想，$g$ 为按规定重数取这些一阶导数的乘积。
+
+将 $\Phi_0$ 外的变量置零。在剩余特征 $p$ 下，对 $\Gamma_a^{p^j}$ 求导消去满足 $j>0$ 的项，而在 $a$ 为奇数时，对 $\Gamma_a$ 的幂次侧求导为零。根据唯一性假设，在一个末端处的导数有唯一最低总次数的单项式 $\lambda_{e_\tau,0}z_\tau^{p^{e_\tau}}$。由前面的惰性计算，其系数均为单位。故 $gU$ 中 $z'^{\nu'}$ 的系数为单位。限制到 $\Phi_0$ 时舍去的项不会对此多重指标有贡献。由此得
+\[
+ v\big([z'^{\nu'}z''^{\nu''}]G\big)
+ =J_0 v(s_0)-v(\nu''!),\qquad
+ v(\nu''!)=\sum_\tau v(\nu''_\tau!).
+\]
+撤销最初的 $\varpi$ 缩放会从赋值中减去 $\rho|\nu'+\nu''|$。由于所作代入均为整，超度量不等式保证原六副本乘积中有一个系数，其赋值至多为所得赋值。特别地，由 $|\nu'+\nu''|\ge(p+1)J_0$ 和 $\rho(p+1)=1/(p-1)$，该赋值至多为 $-J_0$。由 $v(\nu'!)\le |\nu'|/(p-1)$ 知它也至多为 $\gamma|\nu'+\nu''|-J_0-v(\nu'!)-v(\nu''!)$。对规定的次数向量 \(\ell\)，\srcline{New/Derivatives/Sharpness/Cases}{672}{十二副本估计} 使用紧标架，其中有一个成员在每个地方都有一个单位系数。在分裂素数处，局部素数和为零。前六个副本可取为零次，后六个副本的单位系数估计给出阶乘界。在非分裂素数 \(p>k\) 处，配对映射是置换。证明取指数一，并在每个源处用两个量限制重数：扣除标架损失后的可用次数除以 \(p\) 后向下取整，以及配对处的次数。剩余项由 \srcline{New/Derivatives/Sharpness/Cases}{346}{阶乘估计} 控制。
+
+在非分裂素数 \(p\le k\) 处，对每个容许的地方取一个邻近指数，令 \(\nu',\nu''\) 为起点及末端的次数。余下六个副本贡献 \(\mu=\ell-\nu'-\nu''\)。这三个向量所给的阶乘修正为
+\[
+ \sum_\tau v_p\!\left(\frac{\ell_\tau!}{\nu'_\tau!\nu''_\tau!\mu_\tau!}\right)
+ =\sum_\tau
+ \frac{s_p(\nu'_\tau)+s_p(\nu''_\tau)+s_p(\mu_\tau)-s_p(\ell_\tau)}{p-1},
+\]
+其中 \(s_p\) 为 \(p\) 进制数位和。即使某处同时出现在配对的首尾两侧，这个结论仍由 \namedresult{legendre}{勒让德公式（Legendre's formula）}得到。\srcline{New/Derivatives/Sharpness/Cases}{377}{进位界} 和 \srcline{New/Derivatives/Sharpness/Cases}{403}{数值比较} 支付这部分损失以及剩余次数的代价。在分歧素数 \(p=d\) 处，邻近配对集为空。此时前六个副本的次数为零。第 ~\ref{sec:unitrow-frame}--\ref{sec:other-witnesses} 小节在其给定的局部曲线及周期归一化下给出所构造尺度上的系数估计。
+
+\paragraph{从十二个系数到一个示性函数}
+展开 $H$ 并取其中范数最大的一项，可归结为这些参数的单项式。各单独次数都不超过 $|\ell|$，因为参数的常数项为零。在不相交变量块中，乘积的系数恰是所选系数的乘积。由不等式 $3|\ell|\le6fb$，每个局部因子 $y^a\theta^c=(y\theta^3)^a\theta^{c-3a}$ 的指数非负。将这些单项式截面实现为阿代尔向量，其有限处取值为整，并有模 $(\pi_M)$ 的带符号周期。
+
+固定十二维整真空向量的一个非零值 $c_0$。在该向量的有限 \namedresult{fourier-expansion}{傅里叶展开（Fourier expansion）}中，对 $(\pi_M)$ 的剩余类作反演会贡献因子 $M^{12f}$。将求值后的 \namedresult{fourier-identity}{傅里叶恒等式（Fourier identity）}乘以相应的真空值，即得范数至多为一的整系数，因为特征标的素进范数为一。应用超度量不等式，取达到最大值的剩余类 $y_0$，可得经真空值缩放后的示性函数级数中的某个系数，其赋值至多为 $r_p+v(M^{12f}c_0)$。因此单个非零标量
+\[
+ t=M^{12f}c_0\prod_\tau B_\tau^2
+\]
+对所有素数及等同均适用。将该系数乘以 $\prod_\tau\ell_\tau!/t$ 后，赋值至多为 $S_p$。所选多重指标及剩余类可依赖于素数、等同及模数。结合 $c_0$ 的各共轭的界和 $B_\tau\le(2b+h)^h$，得到
+\[
+ \log|\sigma t|\le12f\log M+2fh\log(2b+h)
+             +12\,\mathrm{constantBound}\,q_1^2\le fmb/k
+\]
+其中使用了源稿给出的容许界。
+
+以下各小节在定理 ~\ref{thm:p1-data} 的尺度上构造标架及十二个系数。应用于阿代尔形式时，还须使用 theta 实现及整 \namedresult{fourier-expansion}{傅里叶展开（Fourier expansion）}。仅有标准形尚不足以选出这十二个系数。特别地，带荷填充的计数不能用来证明\hyperref[c3:statement]{定理 C（Theorem C）} 的锐性假设。
+
+\input{sections/jetframe}
+
+\input{sections/jetmath}

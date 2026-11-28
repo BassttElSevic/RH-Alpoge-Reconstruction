@@ -1,0 +1,24 @@
+\subsection{补全行列式所用族需要的精度}\label{sec:precision} 补全行列式所用族的代价取决于每个新增列的范数平方。在第~\ref{c3:auxiliary} 节中保留最后一次放宽之前的界，即可得到两个 \namedresult{hs-moment-estimates}{希尔伯特–施密特估计（Hilbert–Schmidt estimates）}所需精度的如下充分条件。
+
+\begin{proposition}\label{prop:weakerprecision} 固定允许的参数及 $0<\eta<1/100$。对充分大的整数 $x$，采用定理~\ref{thm:p1-data} 的尺度。设 $d_X>0$。保留\hyperref[A:main]{定理 A（Theorem A）} 关于短向量和指数的结论、限制映射的界 \eqref{B:codim}，以及\hyperref[c3:statement]{定理 C（Theorem C）} 所用的配对和链高度估计。假设第~\ref{c3:auxiliary} 节的辅助张成估计成立，包括其中投影后共轭范数平方的对数界 $x^{99}+x^{202}b^2$。令
+\[
+                      e=\frac{1}{32b x^{202}} .
+\]
+在 \eqref{B:near} 中将 $5b^{-4}$ 换为 $e$，又在 \eqref{B:moment} 中将 $9b^{-4}$ 换为 $e$。若两个不等式对同一归一化映射成立，则 $m\Tot_D\le fa(\log b)^5$。
+\end{proposition}
+\begin{proof}
+投影后的下界取 $Z=X$，便给出 $d_T>0$。若 $F$ 是好目标空间的子空间且 $\alpha=\dim F/d_T$，则第~\ref{B:one} 节的迹平均表明，有一个平移的投影迹至多为 $d_X\sqrt{\alpha(1+e)}\le d_X(1+\alpha+e)/2$。对 $F$ 的原像应用下界，损失至多为 $ed_X$，故 \eqref{B:spread} 对 $\epsilon=e$ 成立。第~\ref{B:greedy} 节的贪心过程在余维数不超过 $16e d_T$ 时终止，所用的集合 $t$ 满足
+\[
+ |t|d_X\le \tfrac52\bigl(1+\log(1/(16e))\bigr)d_T
+          \le5\log(1+2b^2)d_T .
+\]
+事实上，由于 $\log b>x^\eta$，最终有 $x^{202}\le b$。由 \eqref{B:codim}，限制到 $S$ 至多再损失 $5b^{-8}\log(1+2b^2)d_T$ 个维数。由于 $x^{202}\le b$，当 $b$ 充分大时这项损失至多为 $d_T/(2b x^{202})$。因此，从短向量中抽取基可得大小为 $n$ 的线性无关族，且 $n'=d_T-n\le d_T/(b x^{202})$。
+
+对此族应用第~\ref{c3:compare} 节的分块行列式论证，先保留最后一次秩估计之前的界。原有列贡献 $c+2\Delta$。第~\ref{c3:auxiliary} 节说明每个新增列在无穷处的代价至多为 $x^{99}+x^{202}b^2$，由 \eqref{c3:gammaheight} 可知其在有限处的代价至多为 $b$。结合 \eqref{c3:chainheight}，高度不等式写成
+\[
+ 0\le c+2\Delta+n'(x^{99}+x^{202}b^2+b)+d_T(b+V-H).
+\]
+由于 $V=f x b(\log b)^4$，新增列的代价除以 $d_T$ 后最终至多为 $b+x^{-103}/b+x^{-202}\le V$。又有 $b\le V$，故 $d_T(H-3V)\le c+2\Delta$。$t$ 的基数界给出指数预算 \eqref{sz:budget}，且 $n\ge d_T/2$。代入 \eqref{sz:upper} 并利用符号条件 $H\ge0$，由 \eqref{sz:signed} 即证 \eqref{eq:det}。
+\end{proof}
+
+固定 $\eta$ 时，界 $\log b>x^\eta$ 和 $x_1=\lfloor\exp(x^{\eta/6})\rfloor$ 给出 $x^{202}=o(x_1^2)$。因此精度 $(32b x_1^2)^{-1}$ 也已足够。更一般地，置 $L=\log b$。对任意 $A>202/\eta$，两个估计各自的归一化误差为 $O(b^{-1}L^{-A})$ 即已足够，因为 $x^{202}<L^{202/\eta}$。特别地，对每个固定的 $\delta>0$，$O(b^{-1-\delta})$ 足够。上述推论中的常数可依赖于固定的参数与指数，但在 $x$ 变化时，所选数据共用同一上界。

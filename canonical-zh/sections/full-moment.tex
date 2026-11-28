@@ -1,0 +1,53 @@
+\subsection{开块的有理参数化}\label{moment:open}
+
+在一组 Witt 基下，将厄米特空间写成 $X\oplus H\oplus X^*$，其中 $X$ 具有有序基 $e_1,\ldots,e_u$，$X^*$ 具有与其对偶的迷向基，而 $H=X_0\perp Ez$，其中 $X_0$ 为标准正定空间且 $h(z,z)=-N$。约定 $h$ 对第二个变量线性。令 $U$ 为 $X$ 中完全旗的稳定子的幺幂根基。对 $g$，以 $D_j$ 表示 $(e_1,\ldots,e_u,z)$ 与其在 $g$ 下的像之间的配对矩阵的 $j$ 阶顺序主子式，并记 $D_0=1$。
+
+\paragraph{有理标准形}
+若对 $1\le j\le u$ 有 $D_j\ne0$，则有唯一表达式 $g=v w_p\sigma v'^{-1}$，其中 $v,v'\in U(E)$、$p_i\in E^\times$，而 $\sigma$ 固定各双曲对并在 $H$ 上作等距变换。此处 $w_p e_i=p_i e_i^*$、$w_p e_i^*=\bar p_i^{-1}e_i$，且 $w_p$ 在 $H$ 上为恒等。事实上，在第一个双曲对中置 $p=h(e_1,g e_1)$。相应正交分解下，迷向列 $g e_1/p$ 可写为 $e_1^*+y+c e_1$，其中 $c+\bar c=-h(y,y)$。存在固定 $e_1$ 的幺幂等距变换 $v_1$，将 $e_1^*$ 送到此列，并将中间向量 $h_0$ 送到 $h_0-h(y,h_0)e_1$。因此 $(v_1 w_1(p))^{-1}g$ 固定 $e_1$。每个固定 $e_1$ 的等距变换都可分解为其在 $e_1^\perp/E e_1$ 上所诱导等距变换的延拓乘以同样形式的幺幂元。去掉诱导等距变换后，$e_1^*$ 的像确定 $y,c$，配对的不变性确定其余各列。在商上迭代。左右两侧旗的幺幂元均保持各顺序主子式，因为在前 $j$ 个标架向量上作用为单位上三角运算，末向量为 $z$ 时亦如此。故逐次主元为 $p_i=D_i/D_{i-1}$，可以完成递推。现在证明唯一性。两个表达式的主元相同，中间等距变换也已确定。事实上，$X^\perp/X$ 上由满足 $a\in X^\perp\cap g X^\perp$ 的 $a,g^{-1}a$ 的类对构成的关系在两个幺幂元下不变，而对 $w_p\sigma$，此关系是以第二坐标为输入的 $\sigma|_H$ 的图。最后，$w_p\sigma$ 将 $U$ 共轭到相反旗的幺幂子群。由次序相反的分块三角性，两者之交平凡。因此两个幺幂元都被确定。
+
+\paragraph{最后一个分量与各块}
+对 $t=h(z,\sigma z)$，写成 $\sigma z=\omega-(t/N)z$，其中 $\omega\in X_0$。由长度不变性得
+\[
+        t\bar t-N^2=N h(\omega,\omega).
+\]
+$w_p\sigma$ 的标架行列式和倒数第二个顺序主子式分别为 $t\prod p_i$ 和 $\prod p_i$。因此，判别式非零的条件强制 $\omega\ne0$，并在每个阿基米德处给出 $|t|_v^2>N^2$（取通常的复绝对值）。还可得 $t=D_{u+1}/D_u$。
+
+对截断后有贡献的项，两个无穷处变量的 Bessel 长度均至多为 $b^{6n+2}$，其中 $n=u+1$。利用 \S\ref{moment:rigidity} 的类同余幺幂元，将二者独立地移入各自的约化盒。现在每个标架列的范数至多为 $b^{37n}$。将两个标架的配对按其尺度换回后，因 $N\le b^{60n}$，其模至多为 $Nb^{74n}\le b^{134n}$。由类基的计算，相应的有理配对均为代数整数。两个单位上三角标架运算保持这些配对的顺序主子式。对 $j\le n\le b$，展开一个 $j$ 行 $j$ 列的行列式，得到它在每个嵌入下的模平方不超过 $n^{2n}b^{268n^2}\le b^{270n^2}$。满足此界的代数整数只有有限多个。以 $A$ 为此有限集的非零元素之间所有比值构成的集合。于是各 $p_i$ 和 $t$ 均属于 $A$。固定类 $c,c'$、约化 $s$ 和连接 $\Lambda$ 后，由上述图的描述知，每个有贡献项都有相同的 $\sigma$。假设各截断振幅绝对可和，先对 $U(E)\times U(E)$ 求和，再对有限多个首部 $p\in A^u$ 求和，同时对每一项施加原来的类及约化限制，便恰好得到截断的块。有理标准形证明此参数化的单射性，绝对可和性保证重排合法。对不同块，$(c,c',s,\sigma)$ 确定 $\Lambda$，从而确定块。因此将这些块之和的平方相加不会产生重数。只须对任意有限子集证明一致的界，再取上确界。
+
+对移动标架中的整代表元，在一个对共轭稳定的有限集合之外同样可以消元。该集合包含各主元、其逆、水平及标架分母的支集。每一步只除以其主元或共轭，并使用整厄米特配对。$X_0$ 上的类变换固定双曲对和 $z$，故消元后的中间因子就是作类平移后的中间等距变换。这解释了有限处求和中各层群因子的整性条件。绝对收敛及所得轨道积分的界仍需分别给出。
+
+上述有理消元及连接的辨认分别对应于 \lineSrc{Lib/DiscreteSeries/Bruhat/BigCell}{289}{有理消元}、\lineSrc{Lib/DiscreteSeries/Bruhat/BigCell}{374}{唯一性} 和 \lineSrc{New/Spanning/Unfolding/Link}{309}{中间等距变换的图}。块的重新编号见 \lineSrc{New/Spanning/MainTerm/GlobalToLocal}{383}{首部求和}。
+
+\subsection{从开胞腔能量到完整矩}\label{moment:full}
+
+以下传递过程显式给出首要开胞腔误差的影响，也给出了一个可替代 F6 的充分条件，同时保留原稿的其余误差项。在拟合源空间的标准正交坐标下令 $P=(\operatorname{vol}(J)\nu)^{-1/2}P_{\mathrm{raw}}$，其中 $J$ 为主水平，$\nu$ 为幺幂群的余体积。对酉剩余群作用 $\rho$ 置
+\[
+ \beta(s)=\|P^*\rho(s)P\|_{\mathrm{HS}}^2,\qquad
+ I_*=d_X^2/(\deg_{\mathrm{Bess}}\,m_r).
+\]
+这里 $m_r$ 为定号格的属的质量。对该 $P$，周期与级数的等同表明，其平移后的 格拉姆块（Gram block）就是完整振幅和除以 $\nu$，复共轭依所选的约定处理。因此以下各和都关于同一个 $P$。设 $T$ 为第一个水平素数上方若干选定处组成的集合，在 $T$ 的每一处各选一个非零标架向量。以 $K_T$ 表示同时固定这些向量的子群，置 $A_T=b^{-6k|T|}I_*$。记 $M_T=\sum_{s\in K_T}\beta(s)$。对 $T$ 取最大值时亦遍历所有向量的选择。由下式可得正定型性质：
+\[
+  \beta(s^{-1}t)=\langle \rho(s)PP^*\rho(s)^*,\rho(t)PP^*\rho(t)^*
+                    \rangle_{\mathrm{HS}},
+\]
+其中用到了迹的循环性。
+
+保留原来矩论证中的截断与不等连接误差、单位元矩界、全稳定子界和非开部分的估计。确切地说，假设对每个固定子群，整个开部分质量的平方根至多为非零判别式连接能量的平方根除以 $\nu$，再加 $b^{-15}\sqrt{I_0}$，其中 $I_0=|R|d_X\le A_T$ 是单位元矩的尺度。当全部地方已选定时，假设相应固定子群满足 $M_T\le A_T$。在达到 $b^{6k|T|}M_T$ 最大值的固定子群处，若仍有自由的地方，则假设非开质量至多为 $b^{-4}M_T$。原稿由有限域上的子式不等式证明了非开估计，因为最大性保证每个额外向量稳定子的质量至多为 $b^{-6k}M_T$。所有地方都选定时的界则另外使用标量陪集和邻近对估计。再假设对某个 $\delta\ge0$，每个固定子群处的开连接能量均不超过 $(1+\delta)\nu^2 A_T$。则
+\[
+    \sum_s\beta(s)\le
+    \frac{(\sqrt{1+\delta}+b^{-15})^2}{1-b^{-4}} I_*.
+\]
+事实上，若达到最大值的固定子群包含所有地方，与空固定条件作比较即可得到断言。否则由平方根估计，开质量至多为 $(\sqrt{1+\delta}+b^{-15})^2 A_T$，而 $M_T$ 不超过此量与 $b^{-4}M_T$ 的和。除以 $1-b^{-4}$，再与空固定条件比较即可。
+
+在构造的尺度上，由 $\log x=o(\log b)$ 可知 $e=(32 b x^{202})^{-1}$ 满足 $b^{-4}=o(e)$。因此最终只须 $\delta\le e/2$，因为从所列因子减一得到 $(\delta+2b^{-15}\sqrt{1+\delta}+b^{-30}+b^{-4})/
+(1-b^{-4})$。特别地，在上述其他输入均成立时，对任意固定 $\epsilon>0$，只须有一致的开连接误差 $O(b^{-1-\epsilon})$。最后，$d_T\le |G|\deg_{\mathrm{Bess}} m_r$ 把结论转化为命题 ~\ref{prop:weakerprecision} 中两个归一化不等式的第二个。这就将放宽后的目标向前传递一层，并在所有固定子群上保留所需的 $b^{-6k|T|}$ 改进。开能量和投影矩仍须估计。
+
+在所固定版本的较强系数下，源稿中的推导依次经过 \lineSrc{New/Spanning/Unfolding/FillingAdmissible}{743}{实际填充的容许性}、\lineSrc{New/Spanning/SecondMoment/SpanningTheorem}{168}{拟合 Gram 块}、\lineSrc{New/Spanning/MainTerm/EnergyEstimate}{631}{开连接能量}、\lineSrc{New/Spanning/Unfolding/SquareExpansion}{559}{截断与交叉连接误差}、\lineSrc{New/Spanning/Unfolding/MomentBounds}{264}{开部分质量}、\lineSrc{New/Spanning/Unfolding/MomentBounds}{441}{达到最大值的固定子群} 和 \lineSrc{New/Spanning/SecondMoment/SpanningTheorem}{288}{目标维数比较}。源稿对连接能量得到 $1+b^{-4}$，对开质量得到 $1+4b^{-4}$，对总质量得到 $1+9b^{-4}$。投影估计的阈值仍须在 $P$ 上另行核实。
+
+\paragraph{实际填充构造中尚待证明的估计}
+对每个固定子群内如上所述的任一有限互异块集，令 $B_j$ 表示其截断双陪集振幅对各首部的和。至此尚待证明的解析断言为
+\[
+   \sum_j\|B_j\|^2
+       \le (1+e/2)b^{-6k|T|} I_*\nu^2.
+\]
+量词覆盖固定向量的每种容许选择。源稿中较强的论证按 $t$ 分组，再由重标度的无穷处轨道向量的 格拉姆矩阵（Gram matrix）及有限处末分量密度给出 $R_{k-1}^2\sum_j\|B_j\|^2$ 的界。下一个不等式则控制对末分量和首部对求和后的实部，其中密度除以中间群的质量比。参见 \lineSrc{New/Spanning/MainTerm/EnergyEstimate}{422}{阿基米德处的 Gram 矩阵辨认}、\lineSrc{New/Spanning/MainTerm/SiegelTopBound}{846}{固定尾部的西格尔估计（fixed-tail Siegel estimate）}、\lineSrc{New/Spanning/MainTerm/FiniteSieveSystem}{280}{中间群}、\lineSrc{New/Spanning/MainTerm/GlobalSieve}{1145}{全局筛法} 和 \lineSrc{New/Spanning/MainTerm/EnergyEstimate}{561}{给定固定子群时估计的汇总}。原稿附录 F.1 给出了在拟合测度及不等式假设下的数值比较。上述有理标准形及误差传递补上两段中间论证，而拟合轨道界与筛法界仍有待独立推导。

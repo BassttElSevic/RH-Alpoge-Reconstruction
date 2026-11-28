@@ -1,0 +1,49 @@
+\section{在所选族上进行比较}\label{sz:comparison}\label{sec:comparison}
+
+\paragraph{公共高度的符号}
+对 $0\le y\le a$，由于 $\kappa\ge a/x_1$，$S(y,\tau)$ 中的和项在 $\nu>x_1$ 时为零。其余各项均以 $2y\Lambda(\nu)/\nu$ 为上界。对每个正整数 $h$，当 $\nu\le h$ 时有 $h/\nu\le2\lfloor h/\nu\rfloor$。因此
+\[
+ \sum_{\nu\le h}\frac{\Lambda(\nu)}{\nu}
+ \le\frac{2}{h}\sum_{\nu\le h}\Lambda(\nu)\lfloor h/\nu\rfloor
+ =\frac{2}{h}\log(h!)\le 2\log h.
+\]
+此等式对不超过 $h$ 的每个整数的素数幂因子计数。于是 $0\le S(y,\tau)\le4y\log x_1\le yL$。以下直接给出足以进行抵消的阿基米德项下界。由 $\mathrm{rd}_E\ge1$ 及第一个尺度不等式，有 $\log\Omega\le\log(2\pi)+|c_K|\le 2+C_P\le L$。由于 $M\ge b^{20}$，故 $\log(M/\Omega)\ge19L$。对整数 $0\le y\le a$ 有 $j(y)\ge19yL$。取 $y=\kappa(\tau)$ 应用此式，再求和 \eqref{sz:height}。由秩与尺度界，$m$ 和 $k$ 都为正。特别地，
+\begin{equation}\label{sz:nonneg}
+ H\ge0,\qquad U>0,\quad V>0 .
+\end{equation}
+此证明无须判定 $\Tot_D$ 的符号。
+
+\begin{chatAtheorem}[带符号的行列式比较（Signed determinant comparison）]\label{sz:conclusion} 对一组容许数据 $D$，假设\hyperref[A:main]{定理 A（Theorem A）}、\hyperref[B:statement]{定理 B（Theorem B）}、\hyperref[c3:statement]{定理 C（Theorem C）} 的构造假设成立，分别见第~\ref{A:section}、\ref{B:frontier}、\ref{c3:frontier} 节。则这组数据的带符号的超额量满足 \eqref{eq:det}。
+\end{chatAtheorem}
+\begin{proof}
+取 \eqref{B:witnesses} 中的集合 $t$ 和实际构造的有序族。向量 $y_i=P_{g_i}\phi_i$ 满足 $g_i\in t$ 和 $\phi_i\in\mathcal S\subset\mathcal I$，其中 $\mathcal S$ 为定理~\ref{A:main} 的短向量集。记 $h=H-m\Tot_D+V$。固定 $\sigma$，\eqref{sz:covol} 中的矩阵就是通常的复欧氏空间中各列 $G_{\rm cl}^{1/2}v_\sigma(y_i)$ 的格拉姆矩阵。由 Gram--Schmidt 正交化，其行列式等于各列正交投影余量的长度平方之积，故不超过 $\prod_i N_\sigma(y_i)\le e^{nh}$。线性相关族的行列式为零，同样满足此不等式。此论证对每个 $\sigma$ 均成立，即便 $h<0$ 亦然。这便证明了 $\operatorname{CovolumeLe}(y,c)$，其中
+\begin{equation}\label{sz:upper}
+ c=n(H-m\Tot_D+V).
+\end{equation}
+再看指数。同样的 $\phi_i$ 均为整的，并采用同样的见证 $g_i\in t$。因此，指数估计 \eqref{eq:short-index} 给出预算 $2|t|d_SU$。将 \eqref{B:theorem} 中对 $|t|d_S$ 的界乘以 $2U>0$，得到
+\begin{equation}\label{sz:budget}
+ 2|t|d_SU\le d_TJ,\qquad J=10U\log(1+2b^2).
+\end{equation}
+放宽 \eqref{sz:index} 中的预算后，原来的局部矩阵仍然适用。因此 $\operatorname{IndexLe}(y,\Delta)$ 成立，其中 $\Delta=d_TJ$。
+
+这些向量线性无关，且 $(1-4/b^2)d_T\le n\le d_T$，恰好符合\hyperref[c3:statement]{定理 C（Theorem C）} 的秩假设。补全所得基的前 $n$ 列就是这些原始列。将 \eqref{sz:upper} 和 \eqref{sz:budget} 代入 \eqref{c3:theorem}，得到
+\[
+ d_T(H-3V)\le n(H-m\Tot_D+V)+2d_TJ.
+\]
+整理后 $H$ 的系数为 $n-d_T\le0$，故
+\begin{equation}\label{sz:signed}
+ nm\Tot_D\le(n-d_T)H+(n+3d_T)V+2d_TJ\le d_T(4V+2J).
+\end{equation}
+由容许性得 $L\ge128$ 与 $b\ge3$，因而 $4/b^2\le1/2$。\hyperref[B:statement]{定理 B（Theorem B）} 给出 $d_T>0$，故 $0<d_T/2\le n\le d_T\le2n$。由于 $4V+2J\ge0$，除以 $n$ 得到 $m\Tot_D$ 的上界 $2(4V+2J)$。最后，对 $b\ge3$ 有 $1+2b^2\le b^3$，故 $J\le30UL=30V$。于是
+\[
+ m\Tot_D\le2(4+60)V=128faL^4\le faL^5 .
+\]
+\end{proof}
+
+\begin{corollary}[从构造估计到狄利克雷零点（From the construction estimates to Dirichlet zeros）]\label{cor:construction-grh} 假设对每个允许的参数对 $(q_0,d)$ 及每个 $0<\eta<1/100$，定理~\ref{thm:p1-data} 在 $(q_0,d,\eta,x)$ 处的构造对每个充分大的整数 $x$ 都给出至少一组数据，使\hyperref[A:main]{定理 A（Theorem A）}、\hyperref[B:statement]{定理 B（Theorem B）}、\hyperref[c3:statement]{定理 C（Theorem C）} 的假设同时成立。则在 $\Re s>1/2$ 中，除主特征标在 $1$ 处的极点外，每个狄利克雷 $L$ 函数均非零，其在 $0<\Re s<1$ 中的零点均位于 $\Re s=1/2$ 上。特别地，$\zeta(s)$ 的每个非平凡零点的实部都是 $1/2$。
+\end{corollary}
+\begin{proof}
+固定 $(q_0,d)$ 和 $\eta$。对超过相应阈值的每个整数 $x$，选取一组这样的数据 $D$。定理~\ref{sz:conclusion} 对同一组数据给出 \eqref{eq:det}，其中带符号和由 \eqref{eq:total} 给出，尺度如 \eqref{eq:p1-data-scale} 所述。这就验证了假设~\ref{hyp:scale}。定理~\ref{thm:main} 给出所述的非消失性和关于零点的结论。
+\end{proof}
+
+对构造族以外的容许数据，只要它们满足相应的构造假设，逐点比较也同样适用。\input{sections/precision}

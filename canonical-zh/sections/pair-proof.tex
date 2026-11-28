@@ -1,0 +1,46 @@
+\subsection{水平素数处判别式倒数之和}
+\label{app:pair-count}
+记 $h=\varrho+1$、$H_0=b^{h^3 f}$ 及 $\tau=b^{kf/4}$。我们将 \S\ref{B:pairs} 中的格估计与每个格上可能出现邻近项的重数分别处理。令 $\Lambda$ 为 $\mathcal O_E$ 上秩 $k$ 的标准定号厄米特格的属中的任一格。它在各有限处自对偶。对其有理张成空间中的秩 $s$ 格 $A$，以 $A^\#$ 表示在该空间内的厄米特对偶，并在 $A$ 为整时记 $d(A)=[A^\#:A]^{1/2}$。这里使用按基数计算的指数。这一量是 格拉姆行列式（Gram determinant）有限指数的正平方根，也就是配对计数所用的判别式约定。特别地，对指数为 $i$ 的 $B\subset A$ 有 $d(B)=i\,d(A)$。
+
+\begin{lemma}\label{lem:pair-row-count}
+设 $s+j=k$。对水平素数处每个行陪集 $y$，令 $t_y$ 为其在 $\Lambda$ 上模理想 $\mathfrak n$ 的整行，该理想的范数为 $N^f$。假设各 $t_y$ 互异。对每个 $y$ 取满足 $t_y(B)=0$、$d(B)\le H_0$ 的所有秩 $s$ 子格 $B\subset\Lambda$。在填充构造的尺度上，它们的总权重满足
+\[
+ \sum_y\sum_B d(B)^{-k}
+ \le (N^f)^j H_0^{2\varrho+6}
+ (200fk\delta_E)^{f(k+1)j}\,2^k .
+\]
+这里 $\delta_E$ 为根判别式，$(\varrho+1)2f\le2^{2\varrho}$ 为填充构造的域次数界。
+\end{lemma}
+\begin{proof}
+置 $V=EB$、$A=\Lambda\cap V$、$d=d(A)$ 和 $i=[A:B]$。模 $\mathfrak n$ 且湮灭 $B$ 的行总数不超过 $i(N^f)^j$。事实上，在 $\mathfrak p^m\Vert\mathfrak n$ 处，将饱和直和项 $A_{\mathfrak p}$ 的基延拓为整个格的基，再将其中的 $B_{\mathfrak p}$ 对角化，所得初等因子指数记为 $a_1,\ldots,a_s$。对 $q=\operatorname{N}\mathfrak p$，行有 $q^{mj+\sum_a\min(a_a,m)}$ 种选择。对各素理想相乘即得结论，对用移动基表示的格也适用。实际各行陪集的行，是幺模格坐标下 $y^{-1}$ 的指定行。若相应逆矩阵的行同余，则 $y^{-1}y'$ 落入行稳定子，给出同一陪集。
+
+置 $\mu=2\varrho+4$。由 $di\le H_0$ 及 $i,d\ge1$，
+\[
+ i(di)^{-k}\le H_0^{\mu+2} d^{-(k+1)} i^{-(s+\mu)}.
+\]
+固定 $V$，其有限指数子格上的 $i^{-(s+\mu)}$ 之和至多为 $2^k$。在一个有限处，秩 $s$ 的自由模的子格级数为 $\prod_{a=0}^{s-1}(1-q^{a-z})^{-1}$，因为赋值环上的三角基在每个主元处给出一个对角指数，在主元上方给出剩余类。$z=s+\mu$ 处 Euler 乘积不超过 $\zeta_E(\mu)^s$。事实上，$\zeta_E(\mu)\le\zeta(\mu)^{2f}$，且由积分比较得 $\log\zeta(\mu)\le 2^{-\mu}(1+2/(\mu-1))$。上列域次数界给出 $2f\log\zeta(\mu)<\log 2$。
+
+具体而言，其余对子空间的求和满足
+\[
+ \sum_{\operatorname{codim} V=j} d(\Lambda\cap V)^{-(k+1)}
+ \le (200fk\delta_E)^{f(k+1)j}.
+\]
+$j=0$ 的情形由自对偶性得出。对 $j>0$ 令 $A'=\Lambda\cap V^\perp$。由饱和性和自对偶性，$A^\#/A$ 与 $(A')^\#/A'$ 的基数相同。事实上，由于 $A$ 局部是直和项，配对的限制局部将 $\Lambda$ 满射到 $A^\#$，其核为 $A'$。故两个商的基数均等于 $\Lambda/(A+A')$ 的基数。采用将 $f$ 个复处的长度平方相加的欧氏范数时，$A'$ 在其实张成空间内的余体积为 $(2^{-f}\sqrt{|D_E|})^j d(A)$。为说明归一化，取 $A'$ 的一组伪基。每个所选嵌入下其复 格拉姆矩阵（Gram matrix）的行列式均以一次幂出现在实余体积中，而系数理想贡献各自的绝对范数。对厄米特配对在局部取行列式可知，这些范数与 Gram 因子的乘积为 $[(A')^\#:A']^{1/2}$。其余因子是 $j$ 个 $\mathcal O_E$ 的 Minkowski 余体积。
+
+令 $m=2fj$，并以 $\lambda_a$ 表示 $A'$ 的欧氏逐次极小值。取单位球内边长为 $2/\sqrt m$ 的立方体，由 Minkowski 第二定理得 $\prod_{a=1}^m\lambda_a\le
+m^{m/2}\operatorname{covol}(A')$。可选取在 $E$ 上线性无关的向量 $X_1,\ldots,X_j$，对 $0\le a<j$ 满足 $\|X_{a+1}\|\le\lambda_{2fa+1}$，因为此前的 $E$ 张成空间的实维数为 $2fa$。因此
+\[
+ (\prod_a \|X_a\|)^{2f}\le (8fj\delta_E)^{fj}d(A).
+\]
+所选元组由正交性确定 $V$。每个非零 $x\in\Lambda$ 均满足 $\|x\|\ge1$，因为其厄米特范数从 $E^+$ 取迹得到正整数。因此点间距至少为 $1$。令 $D=2fk$ 和 $p=2f(k+1)$。利用半径 $1/2$ 的互不相交的球，对 $R\ge1$ 得到 $\#\{0<\|x\|\le R\}\le(1+2R)^D$。对 $pR^{-p-1}\,dR$ 积分，得 $\sum_{x\ne0}\|x\|^{-p}$ 不超过 $3^D p/(p-D)=3^D(k+1)\le5^p$（最后一个不等式来自 $k+1\le(5/3)^{2k}$）。对所有元组求和乘积界，代入 $j\le k$ 和 $8\cdot5^2=200$，即得子空间的和，再将此前各界相乘便得本引理。
+\end{proof}
+
+\paragraph{类与配对的重数}
+在自由的源水平，各类具有相同的商测度。假设其行商大小为 $Y\ge(N^k/b)^f$，且平移后的类格通过有理酉等距变换，与 $\Lambda$ 中相应的行模 $\mathfrak n$ 的核等同。在紧阿代尔商上用概率测度对引理 ~\ref{lem:pair-row-count} 的一致行界积分。右平移保持测度，故除以 $Y$ 即得各类的平均上界。在拟合尺度上，
+\[
+ b^f H_0^{2\varrho+6}2^k\le\tau,\qquad
+ N^f(200fk\delta_E)^{f(k+1)}\le\tau .
+\]
+第一次比较用 $k\le f$、$b\ge2$ 和 $2+h^3(2\varrho+6)\le k/4$，第二次用 $N\le b^{60h}$、$(200fk\delta_E)^{1000}\le b$ 和 $60h+(k+1)/1000\le k/4$。因此，对各类及其容许格求和 $d(B)^{-k}$，至多得 $\#\{c\}\tau^{j+1}/N^{kf}$。
+
+最后，假设每个邻近对都确定一个共同标号和一个包含于两项的格中的秩 $(k-j)$ 公共格，后者判别式至多为 $H_0$，且该对的判别式即为公共格的判别式。所需单项估计是，固定第一个类、标号及这样的格后，至多有 $b^{2000h^6(j+1)f}$ 种可能的项，此处将第二个类计作项的一部分。因此每个纤维中有序对的个数至多为该界的平方。对 $j\le h^3$ 和 $k\ge512000 h^9$，该平方至多为 $\tau$。对标号求和，再乘以上面的类和，得 $C_p\tau^{j+2}$，其中 $C_p=\#\{\text{标号}\}\#\{c\}/N^{kf}$。在指定拟合数据和单项重数下，这就证明了 \S\ref{B:pairs} 中的判别式倒数归约。要将该有界判别式计数用于所有邻近对，除 $j\le h^3$ 外还需要几何界 $d\le H_0$；形式源稿在 \lineSrc{New/Spanning/RemainingTerms/Sum}{90}{规范比较} 中将两者一并导出。控制单个配对权重的局部胞腔秩及规范估计还需另行给出。\lineSrc{New/Spanning/RemainingTerms/LatticesOfCorank}{373}{行计数}、\lineSrc{New/Spanning/RemainingTerms/SiegelLemma}{630}{子空间求和} 和 \lineSrc{New/Spanning/RemainingTerms/Count}{187}{配对估计} 指定了相同的归一化。

@@ -1,0 +1,417 @@
+\section{行列式所度量的超额量}\label{sec:excess}
+按假设~\ref{hyp:scale}，固定一对许可参数 $(q_0,d)$。于是 $q_0$ 是 $18480$ 的正整数倍，$d$ 是模 $q_0$ 同余于 $q_0/2-1$ 的素数。特别地，$d\equiv7\pmod 8$ 且 $(q_0,d)=1$。对与 $d$ 互素的模数 $q\ge1$，记 $\chi_d(n)=(n/d)$，并定义
+\begin{align}
+ \lambda_{d,q}(n)&=\mathbf 1_{n\equiv1\bmod q}\Lambda(n)(1-\chi_d(n)),\notag\\
+ R_{d,q}(y)&=\sum_{1\le n\le y}\lambda_{d,q}(n)(1/n-1/y)
+             -\frac{\log y}{\varphi(q)}-c_{d,q},\qquad y\ge1.\label{eq:R}
+\end{align}
+取 $c_{d,q}=G_{d,q}(1)$，其中 $G_{d,q}$ 是式~\eqref{eq:p1G} 中对数导数的平均。此值为实数，而且是使 $R_{d,q}(y)\to0$ 成立的唯一选择（引理~\ref{lem:pnt}）。对 $1\le z\le a$，置 $v_z(n)=(a/n-a/z)_+$。于是
+\begin{equation}
+ \sum_{n\le a}\lambda_{d,q}(n)v_z(n)
+ =a\left[R_{d,q}(z)+\frac{\log z}{\varphi(q)}+c_{d,q}\right].
+ \label{eq:scaled}
+\end{equation}
+这里 $w_+=\max(w,0)$，对 $n$ 的求和从 $1$ 开始。
+
+\subsection{确定中心化常数}
+设 $Q\ge1$，且 $d$ 是与 $Q$ 互素的奇素数。记 $L_\eta(s)=L(s,\eta)$，特征标在非单位上以零延拓，欧拉乘积取在所示的层上。由狄利克雷 $L$ 函数的经典延拓与不消失定理可知，在 $\Re s\ge1$ 内没有零点，唯一的奇点是主特征标在 $1$ 处的极点。为消去该极点，令
+\[
+ D_\eta(s)=
+ \begin{cases}
+ (s-1)L(s,\eta),&\eta\text{ 为主特征标},\\
+ L(s,\eta),&\eta\text{ 为非主特征标}.
+ \end{cases}
+\]
+每个 $D_\eta$ 都是整函数，并且 $D_\eta(1)\ne0$。层 $Qd$ 上的每个扭曲 $\eta\chi_d$ 都是非主特征标。事实上，由\namedresult{crt}{中国剩余定理（Chinese remainder theorem）}，可取一个模 $Q$ 同余于 $1$、模 $d$ 为二次非剩余的整数，扭曲在该整数上取值 $-1$。
+
+
+采用式~\eqref{eq:R} 的权，置
+\begin{equation}\label{eq:p1G}
+ G_{d,Q}(s)=\frac1{\varphi(Q)}\left[
+  \sum_{\eta\bmod Q}\left(\frac{D'_{\eta\chi_d}}{D_{\eta\chi_d}}
+                             -\frac{D'_\eta}{D_\eta}\right)(s)-1\right].
+\end{equation}
+当 $\Re s>1$ 时，由特征标正交性和对数导数展开的绝对收敛性，得
+\begin{align}
+ \sum_{n\ge1}\lambda_{d,Q}(n)n^{-s}
+ &=\frac1{\varphi(Q)}\sum_{\eta\bmod Q}
+       \left(\frac{L'_{\eta\chi_d}}{L_{\eta\chi_d}}-
+             \frac{L'_\eta}{L_\eta}\right)(s)\notag\\
+ &=G_{d,Q}(s)+\frac{s}{\varphi(Q)(s-1)}.\label{eq:p1Dir}
+\end{align}
+对主特征标有 $D'_1/D_1=L'_1/L_1+1/(s-1)$。式~\eqref{eq:p1G} 中的常数 $-1$ 补出了 $s/(s-1)$ 的余项。式~\eqref{eq:p1G} 中所有对数导数在 $1$ 处均正则，且式~\eqref{eq:p1Dir} 在 $(1,\infty)$ 上取实值。令变量趋于极限，得到 $c_{d,Q}=\Re G_{d,Q}(1)=G_{d,Q}(1)$。
+
+
+\subsection{素位计数}
+在一组容许数据中，CM 域为 $E=\QQ(\sqrt{-d},\zeta_{q_1})$，其中 $q_0\mid q_1$，且 $q_0,q_1$ 的素因子相同。选取延拓 $\QQ(\sqrt{-d})$ 的一个固定嵌入的代表，便可将 $E$ 的无穷处与 $\Phi=(\mathbb Z/q_1)^\times$ 对应起来。以 $\Phi_a$ 表示 $1\bmod q_0$ 的整个纤维，以 $\Phi_b$ 表示 $-1\bmod q_0$ 的纤维中指定的稀疏子集。记
+\[
+ A=|\Phi_a|,\quad B=|\Phi_b|,\quad f=|\Phi|=A\varphi(q_0),\quad
+ L=\log b,\quad A\le BL.
+\]
+设 $x\le x_1\le a=xb$。权 $\kappa(\tau)$ 在 $\Phi_b$ 上等于 $b=a/x$，在其余处等于 $a/x_1$。对整数 $t$，若它是模 $q_1$ 的单位，则令 $u(t)$ 为其剩余类，否则令其为 $\Phi$ 的单位元。对 $0\le y\le a$，置
+\begin{align}
+ S(y,\tau)&=\sum_{n\le a}\lambda_{d,1}(n)
+       \big(y/n-\kappa(u(-n)\tau)\big)_+,\notag\\
+ S_0&=a\left(\log a-\frac1f\sum_{\tau\in\Phi}\log\kappa(\tau)+c_{d,1}\right),
+ &\Tot_D&=\sum_{\tau\in\Phi_a}\big(S(a,\tau)-S_0\big).\label{eq:total}
+\end{align}
+
+\begin{proposition}[双截断点恒等式（Two-cutoff identity）]\label{prop:count}
+对每组容许数据，有
+\begin{equation}
+ \Tot_D=a\left\{B\big[R_{d,q_0}(x)-R_{d,q_0}(x_1)\big]+A R_{d,1}(x_1)\right\}.
+ \label{eq:count}
+\end{equation}
+\end{proposition}
+\begin{proof}
+固定 $n$。若 $n\equiv1\bmod q_0$，则它是模 $q_1$ 的单位，而乘以 $u(-n)$ 将 $\Phi_a$ 双射到 $-1$ 的纤维。恰有 $B$ 个像落在 $\Phi_b$ 内。若 $n$ 是其他剩余类中的单位，则像所在的纤维与 $\Phi_b$ 不交。若 $n$ 不是单位，则 $u(-n)=1$，且 $\Phi_a$ 与 $\Phi_b$ 不交。因此，将 $S(a,\tau)$ 对各素位求和，得到
+\[
+ \sum_{n\le a}\left[A\lambda_{d,1}(n)v_{x_1}(n)
+    +B\lambda_{d,q_0}(n)\big(v_x(n)-v_{x_1}(n)\big)\right].
+\]
+在两个截断点分别应用式~\eqref{eq:scaled}。两处的 $c_{d,q_0}$ 相消。其余主项之和为
+\[
+ a\left[A(\log x_1+c_{d,1})
+       +\frac{B}{\varphi(q_0)}\log(x/x_1)\right].
+\]
+由 $\sum_{\tau}\log\kappa(\tau)=f\log(a/x_1)-B\log(x/x_1)$ 和 $f=A\varphi(q_0)$，上式等于 $AS_0$。减去 $AS_0$ 即得式~\eqref{eq:count}。
+\end{proof}
+
+\begin{corollary}[单组数据的估计（One datum）]\label{cor:one}
+对满足逐点估计~\eqref{eq:det} 的每组容许数据 $D$，有
+\begin{equation}
+ R_{d,q_0}(x)\le\frac{\varphi(q_0)L^6}{m}
+               +|R_{d,q_0}(x_1)|+L|R_{d,1}(x_1)|.\label{eq:one}
+\end{equation}
+\end{corollary}
+\begin{proof}
+从式~\eqref{eq:count} 中解出 $R_{d,q_0}(x)$，得到 $\Tot_D/(aB)+R_{d,q_0}(x_1)-(A/B)R_{d,1}(x_1)$。由于 $aB>0$，式~\eqref{eq:det} 给出第一项的上界 $(A/B)\varphi(q_0)L^5/m$。再用 $A/B\le L$，并对次截断点的两个误差取绝对值即可。
+\end{proof}
+
+主截断点上得到的因子 $1/m$ 来自式~\eqref{eq:det}。第~\ref{sec:comparison} 节在算术假设下，通过比较同一族提升上的行列式导出式~\eqref{eq:det}。
+
+\section{每个充分大尺度上的容许数据}\label{sec:data-supply}
+
+固定能被 $18480$ 整除的 $q_0>0$，并固定素数 $d\equiv q_0/2-1\pmod {q_0}$。于是 $d\equiv7\pmod8$ 且 $(q_0,d)=1$。置 $K=\mathbb Q(\sqrt{-d})$。对每个给定的充分大长度 $x$，我们构造一组容许数据的秩、各素位的权及其层。
+
+\begin{theorem}\label{thm:p1-data}
+固定 $0<\eta<1/100$。对每个充分大的整数 $x$，都存在一组关于 $(q_0,d)$ 的容许数据以它为长度。记 $L=\log b$，则可取
+\begin{equation}\label{eq:p1-data-scale}
+ x_1=\lfloor\exp(x^{\eta/6})\rfloor,\qquad
+ x^\eta<L\le x^\eta+1,\qquad \sqrt{x}\le m<2\sqrt{x}.
+\end{equation}
+素位数满足 $f=A\varphi(q_0)$ 和 $0<A/B\le L$。特别地，当参数充分大时有 $\log x_1\ge x^{\eta/12}$。对 $x$ 的下限可依赖于 $q_0,d,\eta$。
+\end{theorem}
+
+\paragraph{秩、模数与权}
+记 $Y=\log x$、$W=x^{\eta/6}$。分别取 $m=2^u$ 和 $r=3^v$ 为不小于 $\sqrt{x}$ 和 $x^5$ 的最小相应幂。于是 $r<3x^5$。令
+\[
+ s=22u,\quad o=2^s=m^{22},\quad
+ \ell_0=3^{\lfloor\log_3s\rfloor+4},\quad
+ A=3\ell_0 o,\quad q_1=q_0 A,\quad q_2=(q_0d)^{s+6}.
+\]
+这里 $27s<\ell_0\le81s$，且当参数充分大时 $s<22+11Y/\log 2\le32Y$。因此，固定 $(q_0,d)$ 后，$o,q_1,q_2^2$ 都有关于 $x$ 的多项式上界。取 $E=K(\zeta_{q_1})$。用延拓 $K$ 的一个固定嵌入的嵌入代表其无穷处，这些无穷处由 $\Phi=(\mathbb Z/q_1)^\times$ 编号。事实上，$K$ 的导子是 $d$，且分圆导子 $d,q_1$ 互素。由于 $q_0$ 和 $q_1$ 具有相同的素因子，模 $q_0$ 的约化为满射，各纤维的大小均为 $A$。属于剩余类 $1\bmod q_0$ 的素位组成 $\Phi_a$，其大小为 $A$，而且 $f=|\Phi|=A\varphi(q_0)$。见\src{New/Reduction/Data/FieldsAndPlaces}{域塔及其无穷处}。
+
+对 $x_1=\lfloor e^W\rfloor$，令 $b$ 为严格大于 $e^{W^6}$ 的最小的 $q_1x_1$ 的倍数，并置 $a=xb$。由于 $\log(q_1x_1)\le W+O_{q_0,d}(\log x)$，当 $x$ 充分大时，取整的代价至多为 $e^{W^6}$。因此
+\[
+ W-1\le\log x_1\le W,\qquad W^6< L\le W^6+1.
+\]
+由这些界可得 $10^6Y\le\log x_1$、$10^6\log x_1\le L$、$(\log x_1)^6\le L$ 及 $100\log L\le Y$。最后一个不等式用到了 $100\eta<1$。此外，当参数充分大时，$\log L$ 超过 $10^{12}$ 与行列式数据中固定参数常数的乘积。赋予 $\Phi_b$ 中的素位权 $b$，其余素位权 $a/x_1$。两个权都是正整数，且对充分大的 $x$ 有 $a/x_1\le b$。
+
+\paragraph{纤维中的大稀疏子集}
+置 $k=r+1-m$、$t=5r$ 和 $D_*=kt$。行列式估计要求在 $-1\bmod q_0$ 的纤维中选出一个集合 $\Phi_b$，其中至少有 $A/L$ 个素位，且满足下述性质。对所有素数 $p\le D_*$ 和整数 $0<i<j<\ell_0$，不存在三个成员 $\sigma,\tau,\rho$，使得模 $q_1$ 中与 $p$ 互素的最大因子，同时有 $\tau/\sigma\equiv\pm p^i$ 和 $\rho/\sigma\equiv\pm p^j$。两个符号独立选取，三个素位允许重复。记 $B=|\Phi_b|$。
+
+这里 $D_*\ll x^{10}$、$o\ge x^{11}$，因而参数充分大时 $2\ell_0(D_*+1)<o$。选取整数 $n\ge1$，使之不随 $x$ 改变，并且足够大，从而最终有 $o,q_2^2,m\le W^n$。由于 $W$ 最终超过 $Y$ 的任意固定次幂，还有
+\[
+ W\le o,\qquad(2\ell_0)^n\le W,\qquad
+ 3\ell_0 n2^n\le W^3 .
+\]
+令 $H$ 为满足 $H^n\le o/W$ 的最大的 $2$ 的幂。则 $H\le W$、$o<W(2H)^n$，且 $(2\ell_0H)^n\le o$。
+
+以 $2\ell_0H$ 为基数，将 $\{0,\ldots,H-1\}^n$ 中的数字向量编码为整数（参见~\cite{behrend}）。至少有 $H^n/(nH^2)$ 个向量的欧氏范数平方相同。以 $S\subset[0,o)$ 表示相应的整数集。考虑系数为正整数 $c,c'$ 的如下同余式
+\[
+ (c+c')e_2\equiv ce_1+c'e_3\pmod o,\qquad
+ e_1,e_2,e_3\in S,\quad c,c'>0,\quad c+c'\le2\ell_0 ,
+\]
+其中两边的每一位均至多为 $(c+c')(H-1)<2\ell_0H$，从而无进位。两边都小于 $(2\ell_0H)^n\le o$，故每一位上实际相等。居中的向量是同一球面上另外两个向量的凸组合，两个系数均为正。由范数平方的严格凸性，只能有 $e_1=e_2=e_3$。
+
+置 $g=1+3\ell_0q_0$，并取 $\Phi_b=\{-g^e\bmod q_1:e\in S\}$。若 $v_2(q_0)=v$，则 $v\ge4$，且 $g$ 模 $2^{s+v}$ 的阶为 $2^s$，这是因为逐次平方使 $v_2(g^{2^i}-1)$ 从 $v$ 增至 $v+i$。故所得素位互不相同，并且都属于指定的纤维。此外，
+\[
+ A=3\ell_0o
+ <\frac{H^n}{nH^2}\,(3\ell_0 n2^n)WH^2
+ \le B W^6\le BL .
+\]
+对奇数 $p$，将两个被排除的比值平方以消去符号，再分别取 $j,i$ 次幂，便得到 $2j e_2\equiv2(j-i)e_1+2i e_3\pmod o$。由此所有指数相同。由于 $2^{s+v}$ 整除 $q_1$ 中与 $p$ 互素的部分，第一个比值平方后将给出 $p^{2i}\equiv1\bmod 2^{s+1}$。对奇数 $p$ 应用恒等式 $v_2(p^{2i}-1)=v_2(p-1)+v_2(p+1)+v_2(i)$ 得到 $2^s\le (p+1)2i$，与 $o$ 的选择矛盾。对 $p=2$，所有素位模 $3\ell_0$ 的余数相同，故第一个禁用比值将给出 $4^i\equiv1\bmod 3\ell_0$。然而 $4=1+3$ 在该模数下的阶为 $\ell_0$，而 $0<i<\ell_0$。稀疏性得证。以上是\src{New/Reduction/Data/Existence}{稀疏素位的构造}中关于数字向量球面及元素阶的计算在此处的应用。
+
+\paragraph{主同余层的两个素数}
+三个层素数都必须模 $q_2^2$ 同余于 $1$。这里用到经典 \namedresult{siegel-walfisz}{西格尔–瓦尔菲什定理（Siegel–Walfisz theorem）}的如下推论。对固定的 $C>0$ 和一切充分大的 $W$，若 $1\le Q\le W^C$ 且 $W\le V\le W^C$，则有素数 $p\equiv1\bmod Q$ 满足 $V\le\log p\le V+W$。为此，置 $Z=e^{V+W}$。此时 $Q\le(\log Z)^C$，带权素数计数 $\sum_{p\le Z,\ p\equiv1\,(Q)}\log p$ 的主项为 $Z/\varphi(Q)$，误差为 $O_C(Z e^{-c_C\sqrt{\log Z}})$。误差一致地为 $o(Z/\varphi(Q))$。因为 $V,Q$ 关于 $W$ 至多按多项式增长，剔除小于 $e^V$ 的素数至多损失 $Ve^V=o(Z/\varphi(Q))$。这里采用 Montgomery 与 Vaughan 的素数加权 \namedresult{siegel-walfisz}{西格尔–瓦尔菲什定理（Siegel–Walfisz theorem）}\cite[推论~11.21]{MV}，该书推论 11.19 给出 von Mangoldt 形式。可读版使用 $Q=(q_0d)^{2(s+6)}$。这些层上的实特征标均由固定模数 $(q_0d)^2$ 诱导。由无零点区域和 \namedresult{newman}{纽曼围道法（Newman's contour argument）}即可得到\src{Lib/Analytic/Primes}{受限的素数区间}。此处采用的经典估计允许下限常数是非有效的。
+
+设 $h$ 为 $K$ 的类数。对 $i=0,\dots,h$，在 $10L+2iW$ 处取宽为 $W$ 的对数区间。由于最终有 $(2h+1)W\le L$，这些区间互不相交且包含于 $[10L,11L]$。将前述估计用于 $Q=q_2^2$，可得 $h+1$ 个不同的素数。它们都模 $d$ 同余于 $1$，因而在 $K$ 中分裂。在每个素数上方各取一个素理想，其中有两个同属一个理想类。记这两个理想下方的素数为 $p_0,p_1$。第一个理想与第二个理想之共轭的乘积是主理想，其整理想生成元 $\alpha$ 满足 $\alpha\bar\alpha=M=p_0p_1$。特别地，$b^{20}\le M\le b^{22}$。
+
+\paragraph{与权相匹配的层}
+设 $\kappa_*=\exp(f^{-1}\sum_{\tau\in\Phi}\log\kappa(\tau))$，并令 $\delta_E$ 为根判别式。选定 $M$ 后，置
+\[
+ V_*=m\log\kappa_*+(m-1)\log(M\delta_E/(2\pi))
+                    -\tfrac{15}{2}L .
+\]
+利用 $V_*$ 来选取第三个层素数，此量现已计入所选素位的平均权。由于 $E\subseteq\mathbb Q(\zeta_{q_1d})$，由根判别式的域塔不等式和分圆域的判别式公式，对一切充分大的 $x$ 有 $1\le\delta_E\le q_1d\le b$。又有 $1\le\kappa_*\le b$，故最终有 $19L\le\log(M\delta_E/(2\pi))\le23L$，并且
+\[
+ mL\le V_*\le24mL
+\]
+这是因为 $m\ge2$。模数 $q_2^2$ 和 $24mL$ 均以 $W$ 的某个固定次幂为界，并且 $V_*\ge W$。再次应用素数区间估计，得到一个满足 $V_*\le\log N\le V_*+W\le V_*+\sqrt L$ 的素数 $N\equiv1\bmod q_2^2$。由于 $m\to\infty$，最终有 $\log N\ge mL>11L$，故 $N$ 不同于 $p_0$ 和 $p_1$。最后，由于 $N\equiv1\bmod4$，$N$ 可写为两个整数的平方和，并且 $\sqrt{-1}\in E$。因此有 $N=\beta\bar\beta$，其中 $\beta\in\mathcal O_E$。这给出了所需的层及范数生成元 $\alpha$ 和 $\beta$。对充分大的 $W$ 应用界 $\log x_1\ge W-1\ge\sqrt W=x^{\eta/12}$，定理~\ref{thm:p1-data} 即得证。可读版给出了\src{New/Reduction/Data/AdmissibleData}{容许性的定义及 $V_*$ 的界}，并证明了\src{New/Reduction/Data/Existence}{具有指定长度的数据最终存在}。
+
+\section{单侧素数定理}\label{sec:from-data}
+式~\eqref{eq:one} 中的两个次级余项都在 \(x_1\) 处求值，在 \(x\to\infty\) 时 \(q_0\) 与 \(d\) 保持固定。由于最终有 \(\log x_1\ge x^{\eta/12}\)，取 \(\log x_1\) 的足够高次负幂便可吸收这两个误差。
+
+\begin{lemma}[中心化与变差（Centering and variation）]\label{lem:pnt}
+固定奇素数 $d$ 以及与 $d$ 互素的正整数 $q$。对每个整数 $K\ge1$ 以及一切充分大的 $y$，有
+\begin{equation}
+ |R_{d,q}(y)|\le (\log y)^{-K}.\label{eq:PNT}
+\end{equation}
+对所有 $1\le u\le v$，有
+\begin{equation}
+ |R_{d,q}(v)-R_{d,q}(u)|\le 13(v-u)/u.\label{eq:variation}
+\end{equation}
+\end{lemma}
+\begin{proof}
+记 $A_{d,q}(t)=\sum_{n\le t}\lambda_{d,q}(n)$ 及 $e(t)=A_{d,q}(t)-t/\varphi(q)$。对阶梯函数求积分，得
+\begin{equation}
+ R_{d,q}(y)=\int_1^y\frac{e(t)}{t^2}\,dt-c_{d,q}.\label{eq:integralR}
+\end{equation}
+每个 \(n\le y\) 的贡献为 \(\lambda_{d,q}(n)\int_n^y t^{-2}\,dt\)。由式~\(0\le\lambda_{d,q}\le2\Lambda\) 和切比雪夫界 \(\sum_{n\le t}\Lambda(n)\le6t\) 可得 \(|e(t)|\le13t\)。在 \([u,v]\) 上积分，得到 \eqref{eq:variation}。
+
+对 \eqref{eq:PNT}，应用固定模数 \(qd\) 的\namedresult{pnt-ap}{算术级数中的素数定理（prime number theorem for arithmetic progressions）}\cite[推论~11.19]{MV}。在满足同余条件 \(1\bmod q\) 的既约剩余类中，由\namedresult{crt}{中国剩余定理（Chinese remainder theorem）}，权 \(1-\chi_d\) 之和为 \(\varphi(d)\)。在模 \(qd\) 的非单位中，只有 \(d\) 的幂可能有贡献，其总权为 \(O_d(\log(2t))\)。因此，对每个固定的 \(B>1\)，有
+\[
+ A_{d,q}(t)=\frac{t}{\varphi(q)}+O_{q,d,B}\big(t/(\log t)^B\big)\qquad(t\ge2).
+\]
+从而 \(e(t)t^{-2}\) 在无穷远处可积。对实数 \(s>1\)，由分部求和及式~\eqref{eq:p1Dir} 可得
+\[
+ s\int_1^\infty e(t)t^{-s-1}\,dt
+ =\sum_{n\ge1}\lambda_{d,q}(n)n^{-s}-\frac{s}{\varphi(q)(s-1)}
+ =G_{d,q}(s).
+\]
+令 \(s\downarrow1\)，由控制收敛定理得 \(\int_1^\infty e(t)t^{-2}\,dt=G_{d,q}(1)=c_{d,q}\)。因此 \(R_{d,q}(y)\) 等于尾积分的相反数。取 \(B=K+2\)，此量为 \(O_{q,d,K}((\log y)^{-K-1})\)，从而当 \(y\) 足够大时，得到系数为一的式~\eqref{eq:PNT}。
+\end{proof}
+形式化论证从正则化对数导数的\namedresult{tauberian}{定量陶伯定理（quantitative Tauberian theorem）}得到式~\eqref{eq:PNT}。此处所用的\namedresult{pnt-ap}{算术级数中的素数定理（prime number theorem for arithmetic progressions）}则可由 \(\Re s=1\) 附近的经典无零点估计推出。
+
+\begin{theorem}[所有实数截断点（All real cutoffs）]\label{thm:all-y}
+设假设~\ref{hyp:scale} 成立。对所有可被 $18480$ 整除且满足 $q_0>0$ 的 $q_0$、所有素数 $d\equiv q_0/2-1\pmod{q_0}$ 及一切 $\varepsilon>0$，均存在 $Y=Y(q_0,d,\varepsilon)$，使得
+\begin{equation}
+ R_{d,q_0}(y)\le y^{-1/2+\varepsilon}\qquad(y\ge Y).\label{eq:real}
+\end{equation}
+\end{theorem}
+\begin{proof}
+选取满足 \(7\eta\le\varepsilon\) 的 \(0<\eta<1/100\)，以及整数 \(K\ge24/\eta\)。对每个充分大的整数 \(x\)，由假设~\ref{hyp:scale} 可在 \(x\) 处取到定理~\ref{thm:p1-data} 的一组数据，使其满足式~\eqref{eq:det}。对此组数据，式~\eqref{eq:p1-data-scale} 给出 \(m\ge\sqrt{x}\)、\(L\le2x^\eta\) 及 \(\log x_1\ge x^{\eta/12}\)。当 \(q=q_0,1\) 时，式~\eqref{eq:PNT} 给出 \(|R_{d,q}(x_1)|\le x^{-2}\)。代入式~\eqref{eq:one} 得
+\begin{align*}
+ R_{d,q_0}(x)&\le64\varphi(q_0)x^{-1/2+6\eta}
+                 +(1+2x^\eta)x^{-2}\\
+              &\le C x^t,\qquad C=64\varphi(q_0)+3,\quad t=-1/2+6\eta .
+\end{align*}
+因子 \(x^{-1/2}\) 来自 \(m^{-1}\)。对实数 \(y\ge2\)，置 \(x=\lfloor y\rfloor\)。由于 \(x\ge y/2\) 且 \(-1\le t\le0\)，有 \(x^t\le2y^t\)。由式~\eqref{eq:variation}，增量至多为 \(26/y\)。故对充分大的 \(y\)，有
+\[
+ R_{d,q_0}(y)\le(2C+26)y^t\le y^{t+\eta}\le y^{-1/2+\varepsilon}.
+\]
+\end{proof}
+
+
+\section{变换及其在实轴上的留数}\label{sec:p1polar}
+设 \(d\) 为与 \(Q\) 互素的奇素数。我们使用式~\eqref{eq:p1G} 中的整函数 \(D_\eta\) 及其正则化对数导数的平均 \(G_{d,Q}\)。作代换 \(y=e^v\) 后，平滑余项的 \namedresult{mellin}{梅林变换（Mellin transform）}化为 \namedresult{laplace}{拉普拉斯变换（Laplace transform）}。
+\begin{proposition}[变换与留数（Transform and residues）]\label{prop:p1polar}
+置 $E(v)=R_{d,Q}(e^v)$，并先对 $\Re s>2$ 令
+\[
+ F(s)=\int_0^\infty E(v)e^{(1-s)v}\,dv.
+\]
+则有
+\begin{equation}\label{eq:p1F}
+ F(s)=\frac{G_{d,Q}(s)/s-c_{d,Q}}{s-1}.
+\end{equation}
+其亚纯延拓在 $\Re s>0$ 内至多有一阶极点，并在 $1$ 处正则。记
+\[
+ n_Q(z)=\sum_{\eta\bmod Q}\operatorname{ord}_z D_\eta,
+ \qquad n_{Q,d}(z)=\sum_{\eta\bmod Q}\operatorname{ord}_z D_{\eta\chi_d}.
+\]
+约定在正则点的留数为零，则对 $\Re z>0$、$z\ne1$ 有
+\begin{equation}\label{eq:p1res}
+ \operatorname{Res}_{s=z}F(s)
+     =\frac{n_Q(z)-n_{Q,d}(z)}{\varphi(Q) z(1-z)} .
+\end{equation}
+\end{proposition}
+\begin{proof}
+计算 $n$ 的贡献时，积分下限为 $\log n$。直接积分得
+\[
+ \int_{\log n}^\infty (n^{-1}-e^{-v})e^{(1-s)v}\,dv
+       =\frac{n^{-s}}{s(s-1)}.
+\]
+对 \(\Re s\) 作同样的积分，再以 \(\lambda_{d,Q}(n)\ge0\) 为权求和，可知绝对收敛。\(v/\varphi(Q)\) 和 \(c_{d,Q}\) 的变换分别为 \(1/[\varphi(Q)(s-1)^2]\) 和 \(c_{d,Q}/(s-1)\)。代入式~\eqref{eq:p1Dir}，二阶极点相消，便得到式~\eqref{eq:p1F}。由于 \(c_{d,Q}=G_{d,Q}(1)\)，\(1\) 处的奇点可去。在 \(\Re z>0\) 的其余点，每个对数导数贡献相应整函数的零点阶数。在式~\(G_{d,Q}\) 中，扭曲后的阶数取正号，扭曲前的取负号。除以 \(z(z-1)\) 即得式~\eqref{eq:p1res}。
+\end{proof}
+余项 \(E\) 为实值可测函数。由 \(0\le\lambda_{d,Q}(n)\le2\log n\)，与 \(\sum_{n\le y}2\log(n)/n\) 比较可知，在 \(y=e^v\) 时平滑和至多为 \(O(1+v^2)\)。因此当 \(v\ge0\) 时有 \(|E(v)|\ll_{d,Q}e^v\)。相应的形式化构造见\src{Lib/Analytic/EntireLFunction}{整 \(L\) 函数}和\src{New/Reduction/Zeros/PrimeError}{带极点的素数余项}。
+
+\subsection{朗道的实轴论证（Landau's real-axis argument）}
+为从 \(E\) 的上界推出全纯性，需知道可能出现在实轴边界上的极点的留数符号。下述形式的 \namedresult{landau-singularity}{朗道奇点定理（Landau's singularity theorem）}明确给出了所需符号\cite[引理~15.1]{MV}\cite[第 II 章，定理~5b]{widder}。
+
+\begin{lemma}[\namedresult{landau-one-sided}{单侧朗道判据（One-sided Landau criterion）}]\label{lem:p1landau}
+设 $E$ 是 $[0,\infty)$ 上的实值可测函数，满足 $|E(v)|\le Ce^v$。假设其按上文定义的变换 $F$ 可亚纯延拓到 $\Re s>0$，并且在其中至多有一阶极点。固定 $\beta>0$。若最终有 $E(v)\le e^{(\beta-1)v}$，且
+\[
+ \Re\operatorname{Res}_{s=u}F(s)\ge0
+ \quad\text{对每个实数 }u>\beta,
+\]
+则 $F$ 在 $\Re s>\beta$ 中全纯。
+\end{lemma}
+\begin{proof}
+由最终成立的上界和起始有界区间上的 \(|E(v)|\le Ce^v\)，可取常数 \(K\ge1\)，使得对每个 \(v\ge0\) 均有 \(E(v)e^v\le K e^{\beta v}\)。定义正测度
+\[
+ d\mu(v)=(K e^{\beta v}-E(v)e^v)\,dv
+ \qquad(v\ge0).
+\]
+它的 \namedresult{laplace}{拉普拉斯变换（Laplace transform）} $P(s)=\int e^{-sv}\,d\mu(v)$ 在 $\Re s>\max(2,\beta)$ 内收敛，且在该区域内有
+\[
+ P(s)=\frac K{s-\beta}-F(s).
+\]
+右端给出 \(P\) 到 \(\Re s>0\) 的亚纯延拓。设 \(\alpha\) 为此正积分的收敛横坐标，允许 \(\alpha=-\infty\)。由局部绝对收敛性，\(P\) 在 \(\Re s>\alpha\) 内全纯。
+
+假设 $\alpha>\beta$。$P$ 的延拓在 $\alpha$ 处至多有一阶极点。依假设，其留数的实部非正。另一方面，
+\[
+ \lim_{u\downarrow\alpha}(u-\alpha)P(u)
+\]
+为非负实数，因为其中的 $P(u)$ 是正积分。此极限等于留数，故留数为零，延拓在 $\alpha$ 处正则。
+
+选取 \(r>0\)，使得延拓在以 \(\alpha\) 为中心、半径为 \(3r\) 的圆盘内全纯，并置 \(u=\alpha+r/2\)。在收敛半平面内求导，得 \((-1)^kP^{(k)}(u)=\int v^k e^{-uv}\,d\mu(v)\)。在 \(u\) 处的 泰勒级数（Taylor series）在 \(u-r<\alpha\) 处收敛。由于该点的各项非负，由单调收敛定理得
+\[
+ \sum_{k\ge0}\frac{r^k}{k!}\int v^k e^{-uv}\,d\mu(v)
+   =\int e^{-(u-r)v}\,d\mu(v).
+\]
+这与 $\alpha$ 的定义矛盾。因而 $\alpha\le\beta$，由亚纯延拓的唯一性，在整个 $\Re s>\beta$ 内都有 $F=K/(s-\beta)-P$。右端两项在其中均全纯。
+\end{proof}
+因此，下一节选择的扭曲必须同时控制实轴上的留数和假定零点处的留数。
+
+\section{在给定矩形内无零点的二次扭曲}
+\label{sec:p1-good-twist}
+
+设 $Q$ 为 $8$ 的正整数倍，$a_0\bmod Q$ 为满足 $a_0\equiv7\pmod8$ 的可逆剩余类。对每个素数 $d\equiv a_0\pmod Q$，置 $\chi_d(n)=(n/d)$。先固定包含假定零点的矩形的高度 $H$ 与左边界 $\beta$，再选取 $d$。
+
+\begin{proposition}\label{prop:p1-good-twist}
+对 $H\ge0$ 和 $\beta>1/2$，存在素数 $d\equiv a_0\pmod Q$，使得
+\[
+ L(s,\xi\chi_d)\ne0
+ \qquad (\xi\bmod Q,\ \Re s\ge\beta,\ |\Im s|\le H).
+\]
+\end{proposition}
+
+只需处理 $1/2<\beta<1$ 的情形，因为取 $\beta=3/4$ 时的矩形包含每个高度相同且满足 $\beta\ge1$ 的矩形。置 $\delta=(\beta-1/2)/9$。一个零点的存在迫使某个 θ 积分足够大。对二次剩余符号取平均，便可控制例外素数的个数。
+
+\subsection{用截断的 \namedresult{mellin}{梅林变换（Mellin transform）}检测零点}
+对 $j=0,1$ 及模不超过一的序列 $c(n)$，置
+\[
+ w_j(y)=y^j e^{-\pi y^2},\qquad
+ \theta_{j,c}(u)=u^{1/2}\sum_{n\ge1}c(n)w_j(nu),\qquad
+ G_j(s)=\tfrac12\pi^{-(s+j)/2}\Gamma((s+j)/2).
+\]
+于是 $G_j$ 是 $w_j$ 的 \namedresult{mellin}{梅林变换（Mellin transform）}。设 $\chi$ 是导子为 $q$、奇偶性为 $j$ 的本原非主特征标。在 $\theta$ 中略去 $j$，以 $\mu$ 表示 Möbius 函数，并对 $T\ge\sqrt q$ 置
+\[
+ J(\chi,T)=\int_{1/T}^{\infty}
+       (|\theta_\chi(u)|+|\theta_{\mu\chi}(u)|)\frac{du}{u},\qquad
+ M_T(s)=\int_{1/T}^{\infty}\theta_{\mu\chi}(u)u^{s-1/2}\frac{du}{u}.
+\]
+\begin{lemma}\label{lem:p1-twist-detect}
+当 $T\ge\sqrt q$ 超过仅依赖于 $\delta,H$ 的下限时，若 $L(s,\chi)$ 在命题~\ref{prop:p1-good-twist} 的矩形中有零点 $s$，则 $J(\chi,T)>T^{2\delta}$。
+\end{lemma}
+\begin{proof}
+对 $\Re s>1$ 逐项积分，可得 $\theta_\chi$ 在 $s-1/2$ 处的 \namedresult{mellin}{梅林变换（Mellin transform）} $G_j(s)L(s,\chi)$。对该本原特征标应用 \namedresult{poisson}{泊松求和公式（Poisson summation formula）}，得 $|\theta_\chi(u)|=|\theta_{\bar\chi}(1/(qu))|$。由于权 $w_j$ 为实数，有 $|\theta_{\bar\chi}|=|\theta_\chi|$。因此无穷远处的高斯衰减给出在原点处的快速衰减，\namedresult{mellin-integral}{梅林积分（Mellin integral）}因而可延拓到每个 $s$。在 $q^{-1/2}$ 处分割积分，并在下半段作代换 $u\mapsto1/(qu)$，便在 $\Re s=1/2$ 上得到
+\[
+ |G_j(s)L(s,\chi)|\le 2\int_{q^{-1/2}}^\infty|\theta_\chi(u)|\frac{du}{u}
+ \le2J(\chi,T),\qquad |M_T(s)|\le J(\chi,T).
+\]
+在 $\Re s=2$ 上，由绝对收敛性，与 $\mu\chi$ 对应的完整 \namedresult{mellin}{梅林变换（Mellin transform）}等于 $G_j(s)/L(s,\chi)$。对 $0<u\le1$，高斯和给出 $|\theta_{\mu\chi}(u)|\ll u^{-1/2}$，因此在 $1/T$ 处截断的代价为 $O(T^{-1})$，且对 $\chi$ 和 $\Im s$ 一致。狄利克雷级数给出 $L(2+it,\chi)$ 的一致上界，而 $w_j$ 的 \namedresult{mellin-integral}{梅林积分（Mellin integral）}在整个 $1/2\le\Re s\le2$ 内给出 $G_j$ 的上界。由此，
+\[
+ F_T(s)=G_j(s)L(s,\chi)M_T(s)-G_j(s)^2
+\]
+在 $\Re s=2$ 上为 $O(T^{-1})$。若 $J(\chi,T)\le T^{2\delta}$，则由 $\Re s=1/2$ 的界可知，在该直线上有 $F_T(s)\ll T^{4\delta}$。固定 $\chi,T$ 时，\namedresult{mellin-integral}{梅林积分（Mellin integral）}给出带内的一个有界全纯函数，且在边界上连续。于是由\namedresult{three-lines}{阿达马三线定理（Hadamard three-lines theorem）}\cite[引理~4.6]{brown}，对 $\beta\le\Re s\le1$ 有
+\[
+ |F_T(s)|\ll T^{4\delta(1-\omega)-\omega}\le T^{-2\delta},\qquad
+ \omega=\frac{\Re s-1/2}{3/2}\ge6\delta .
+\]
+在 $L(s,\chi)$ 的零点处，$|G_j(s)|^2\ll T^{-2\delta}$。对 $j=0,1$，当 $1/2\le\Re s\le1$、$|\Im s|\le H$ 时，伽马因子的模具有正下界，这在 $T$ 充分大时导致矛盾。由欧拉乘积，在 $\Re s>1$ 时不存在零点。
+\end{proof}
+
+\subsection{对二次剩余符号取平均}
+对 $n\ge1$，令 $n^\circ$ 为其奇数部分，记 Jacobi 符号为 $b_v(n)=\bigl(\frac{-v}{n^\circ}\bigr)$。不论取何种奇偶性，对任意 $|\alpha(n)|\le1$ 和 $u\ge1/T$，均有
+\begin{equation}\label{eq:p1-twist-second}
+ \sum_{1\le v\le T^2}|\theta_{j,\alpha b_v}(u)|^2
+ \ll_{\delta} T^2u^{-2\delta}.
+\end{equation}
+固定 $u$ 时，由高斯衰减可逐项展开。对一对 $n,m$，特征标和为 $\sum_{v\le T^2}b_v(nm)$。当 $(nm)^\circ$ 是完全平方数时，其模至多为 $T^2$。取 $A=1/2+\delta$ 并应用 $|w_j(y)|\ll_A y^{-A}$，可知这对数的贡献至多为 $O_\delta(T^2u^{-2\delta}(nm)^{-1/2-\delta})$。写成 $n=2^h t k^2$ 和 $m=2^i t l^2$，其中 $t$ 为无平方因子的奇数，$k,l$ 为奇数。对 $h,i$ 求和，得到几何级数。$t,k,l$ 的指数均为 $-1-2\delta$，因此其余各和均收敛。
+
+当 $(nm)^\circ$ 不是完全平方数时，$b_v(nm)$ 等于一个固定符号乘以关于 $v$ 的模 $(nm)^\circ$ 非主特征标。由 \namedresult{polya-vinogradov}{波利亚–维诺格拉多夫不等式（Pólya–Vinogradov inequality）}\cite[定理~9.18]{MV}，区间和为 $\ll ((nm)^\circ)^{1/2}(1+\log((nm)^\circ))\ll_\delta(nm)^{1/2+\delta/2}$。取 $A=3/2+\delta$，得到每对数的贡献为 $O_\delta(u^{-2-2\delta}(nm)^{-1-\delta/2})$。对 $n,m$ 求和并用 $u^{-2}\le T^2$，即证式~\eqref{eq:p1-twist-second}。
+
+记 $J_j(c,T)$ 为定义 $J$ 的积分，其中系数为 $c$、奇偶性为 $j$。对 \eqref{eq:p1-twist-second} 中的 $v$ 用 \namedresult{cauchy-schwarz}{柯西–施瓦茨不等式（Cauchy–Schwarz inequality）}，得到绝对值之和的上界为 $O_\delta(T^2u^{-\delta})$，对 $\alpha$ 和 $\mu\alpha$ 都成立。积分得
+\begin{equation}\label{eq:p1-twist-mean}
+ \sum_{v\le T^2,\ v\ge1} J_j(\alpha b_v,T)
+ \ll_\delta T^2\int_{1/T}^\infty u^{-\delta-1}\,du
+ \ll_\delta T^{2+\delta}.
+\end{equation}
+
+\begin{proof}[命题~\ref{prop:p1-good-twist} 的证明（Proof of Proposition~\ref{prop:p1-good-twist}）]
+设 $\psi$ 为诱导 $\xi\bmod Q$ 的本原特征标，其导子为 $M\mid Q$。每个素数 $d\equiv a_0\pmod Q$ 都与 $Q$ 互素，因此 $\psi\chi_d$ 是导子为 $Md$ 的本原非主特征标。联系 $L(s,\xi\chi_d)$ 与 $L(s,\psi\chi_d)$ 的有限个欧拉因子在 $\Re s>0$ 时非零。因 $d\equiv7\pmod8$，有 $\chi_d(2)=1$。由\namedresult{quadratic-reciprocity}{二次互反律（quadratic reciprocity）}，对一切 $n\ge1$（包括 $d$ 的倍数），均有 $\chi_d(n)=b_d(n)$。对该算术级数中的每个 $d$，$\psi\chi_d$ 的奇偶性 $j$ 均与 $\psi$ 相反。
+
+取充分大的 $X$ 并置 $T=\sqrt{QX}$。当 $d\le X$ 时，导子 $Md$ 至多为 $T^2$。若 $L(s,\xi\chi_d)$ 在矩形中有零点，由引理~\ref{lem:p1-twist-detect} 可得 $J_j(\psi b_d,T)>T^{2\delta}$。式~\eqref{eq:p1-twist-mean} 给出此类素数个数的上界 $O_{\delta,H,Q}(T^{2-\delta})$。令 $B(X)$ 表示该算术级数中满足下述条件的素数 $d\le X$ 的个数，即存在某个 $\xi\bmod Q$，其扭曲在矩形内有零点。对 $\varphi(Q)$ 个特征标求和，得
+\[
+ B(X)\ll_{Q,H,\delta} X^{1-\delta/2}.
+\]
+按二进区间求和，可知例外素数的倒数之和有限。由解析形式的\namedresult{dirichlet}{狄利克雷算术级数定理（Dirichlet's theorem on arithmetic progressions）}\cite[第 4 章]{MV}，该既约剩余类中素数的倒数和发散。故此剩余类中有无穷多个素数满足命题的要求。
+\end{proof}
+
+形式化论证在最后一步采用权 $(\log d)/d$。同一二进区间估计仍给出例外项之和收敛，而整个算术级数上的和发散。\namedresult{poisson-transform}{泊松变换（Poisson transform）}中的高斯归一化见\src{Lib/Analytic/DirichletTheta}{狄利克雷 θ 变换}，其中 Gauss 和的绝对值为 $\sqrt q$。加权选取的论证见\src{Lib/Analytic/QuadraticTwist}{二次扭曲的选取}。
+
+\section{不消失性与反射}\label{sec:descent}
+\subsection{按假定零点的高度选取扭曲}
+\begin{theorem}[族判据（Family criterion）]\label{thm:p1criterion}
+设 $8\mid Q$、$Q>0$，且 $d_0$ 与 $Q$ 互素并满足 $d_0\equiv7\bmod 8$。固定 $\beta>1/2$。假设对每个素数 $d\equiv d_0\bmod Q$，均存在 $Y_d$，使得
+\[
+ R_{d,Q}(y)\le y^{\beta-1}\qquad(y\ge Y_d).
+\]
+则对每个模 $Q$ 的特征标 $\psi$ 以及每个满足 $\Re\rho>\beta$ 的 $\rho\ne1$，均有 $L(\rho,\psi)\ne0$。
+\end{theorem}
+\begin{proof}
+固定满足 $\Re\rho>\beta$、$\rho\ne1$ 的 $\rho$。取 $H=|\Im\rho|$，应用命题~\ref{prop:p1-good-twist}，得素数 $d\equiv d_0\bmod Q$，使得在 $\Re s\ge\beta$、$|\Im s|\le H$ 的整个区域内 $n_{Q,d}$ 恒为零。特别地，$(d,Q)=1$ 且 $d\equiv7\bmod 8$。对这个 $d$，假设中的界表明，只要 $e^v\ge Y_d$，便有 $E(v)=R_{d,Q}(e^v)\le e^{(\beta-1)v}$。
+
+对实数 $\beta<u<1$，式~\eqref{eq:p1res} 此时给出的留数为 $n_Q(u)/[\varphi(Q)u(1-u)]\ge0$。变换在 $1$ 处正则。当 $u>\max(1,\beta)$ 时，未经扭曲的各因子也非零，因此留数为零。故由引理~\ref{lem:p1landau}，在 $\Re s>\beta$ 内全纯。在 $\rho$ 处留数为零，且由 $H$ 的选择知 $n_{Q,d}(\rho)=0$。于是式~\eqref{eq:p1res} 给出 $n_Q(\rho)=0$。此量是若干非负阶数之和，故对每个 $\psi\bmod Q$ 均有 $D_\psi(\rho)\ne0$。由于 $\rho\ne1$，$L(\rho,\psi)$ 也非零。
+\end{proof}
+在\src{New/Reduction/Zeros/Criterion}{单侧不消失定理}中，高度 $H$ 确定的矩形同时控制 $\rho$ 处的留数和实轴上的符号。下限 $Y_d$ 可依赖于为此矩形选取的素数。
+
+\subsection{回到原来的模数}
+\begin{proof}[定理~\ref{thm:main} 的证明（Proof of Theorem~\ref{thm:main}）]
+固定特征标 $\chi\bmod q$，其中 $q\ge1$。在 $\Re s\ge1$ 上，断言由经典的不消失定理给出，主特征标在 $1$ 处的极点除外。取满足 $1/2<\Re\rho<1$ 的 $\rho$，并选取 $1/2<\beta<\Re\rho$。置
+\[
+ Q=18480q,\qquad d_0=Q/2-1=9240q-1 .
+\]
+这里 $8\mid Q$、$d_0\equiv7\bmod 8$，而且由于 $d_0$ 为奇数且 $Q=2(d_0+1)$，有 $(d_0,Q)=1$。在假设~\ref{hyp:scale} 下，对每个素数 $d\equiv d_0\bmod Q$，取 $\varepsilon=\beta-1/2$ 并应用定理~\ref{thm:all-y}，即得对一切充分大的 $y$ 均有 $R_{d,Q}(y)\le y^{\beta-1}$。将定理~\ref{thm:p1criterion} 应用于层 $Q$ 上的诱导特征标 $\chi_Q$，得到 $L(\rho,\chi_Q)\ne0$。恒等式
+\begin{equation}
+ L(s,\chi_Q)=L(s,\chi)\!
+ \prod_{\substack{p\mid Q\\p\nmid q}}(1-\chi(p)p^{-s})\label{eq:level}
+\end{equation}
+在 $\Re s>1$ 内由欧拉乘积得到，其余处由亚纯延拓得到。在 $s=\rho$ 处，左端非零，故 $L(\rho,\chi)\ne0$。
+
+设 $\psi$ 为诱导 $\chi$ 的本原特征标。在式~\eqref{eq:level} 中从 $\psi$ 的导子升至 $q$ 时增加的欧拉因子，在 $\Re s>0$ 时均非零，因为 $|\psi(p)p^{-s}|<1$。因此 $L(s,\chi)$ 在开临界带中的零点必为 $L(s,\psi)$ 的零点。伽马因子在此带内有限且非零，而本原特征标的函数方程\cite[\S10.1]{MV} 给出 $L(1-s,\bar\psi)=0$。在 $s$ 和 $1-s$ 处分别应用半平面中的不消失性，得到 $\Re s\le1/2$ 和 $1-\Re s\le1/2$。
+
+取 $q=1$，就得到 $\zeta$ 在该半平面上的断言。设 $\zeta(s)=0$，且该零点并非负偶整数。那么 $s\ne1$，并且由 $\zeta(0)=-1/2$ 知 $s\ne0$。因子 $\pi^{-s/2}\Gamma(s/2)$ 在 $s$ 处有限且非零，因此完备化的 zeta 函数在 $s$ 和 $1-s$ 处均为零。若 $\Re s<1/2$，则 $\Re(1-s)>1/2$ 且 $1-s\ne1$。伽马因子在该处有限且非零，于是 $\zeta(1-s)=0$，与半平面中的不消失性矛盾。同一不消失性也排除了 $\Re s>1/2$。
+\end{proof}
+
+\subsection{所构造尺度上的逆命题}
+\begin{corollary}[行列式判据的强度（Strength of the determinant criterion）]\label{cor:scale-equivalence}
+假设~\ref{hyp:scale} 等价于狄利克雷 \(L\) 函数的广义黎曼猜想。在 GRH 下，对固定的许可参数 \((q_0,d)\) 和固定的 \(0<\eta<1/100\)，式~\eqref{eq:p1-data-scale} 所给尺度上的每组容许数据对一切充分大的整数 \(x\) 都满足 \(m|\Tot_D|\le fa(\log b)^5\)。
+\end{corollary}
+\begin{proof}
+正向蕴含由定理~\ref{thm:main} 得出。现设 GRH 成立，取 \(Q=1\) 或 \(Q=q_0\)，并记 \(\psi(t,\xi)=\sum_{n\le t}\Lambda(n)\xi(n)\)。由正交性有
+\[
+ A_{d,Q}(t)=\frac1{\varphi(Q)}
+  \sum_{\xi\bmod Q}\bigl(\psi(t,\xi)-\psi(t,\xi\chi_d)\bigr).
+\]
+第一个和中恰有一个主特征标。根据\namedresult{crt}{中国剩余定理（Chinese remainder theorem）}，第二个和中的每个扭曲都是非主特征标，包括 \(Q=1\) 的情形。在 GRH 下，对固定层 \(Q,Qd\) 应用素数定理可得 \(A_{d,Q}(t)-t/\varphi(Q)\ll_{d,Q}\sqrt{t}\log^2(2t)\) \cite[定理~13.7]{MV}。非本原的欧拉因子使相应的本原和改变 \(O_{d,Q}(\log(2t))\)。由式~\eqref{eq:integralR} 和引理~\ref{lem:pnt}，\(R_{d,Q}(y)\) 等于该中心化误差关于 \(dt/t^2\) 的尾积分的相反数。因此 \(\lvert R_{d,Q}(y)\rvert\ll_{d,Q} y^{-1/2}\log^2(2y)\)。
+
+$-1\bmod q_0$ 的纤维有 $A$ 个成员，因此选定的子集满足 $B\le A$。将此代入式~\eqref{eq:count}，并用 $f=A\varphi(q_0)$ 和 $m<2\sqrt{x}$，得
+\[
+ \frac{m|\Tot_D|}{fa}\ll_{d,q_0}\log^2(2x)
+       +\sqrt{x/x_1}\log^2(2x_1)=o(L^5).
+\]
+事实上，\(x_1=\lfloor\exp(x^{\eta/6})\rfloor\) 使第二项趋于零，且 \(L>x^\eta\)。固定参数后，此估计对于各组数据一致。定理~\ref{thm:p1-data} 为每个充分大的整数 \(x\) 提供一组数据，故假设~\ref{hyp:scale} 成立。
+\end{proof}
