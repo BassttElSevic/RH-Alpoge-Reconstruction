@@ -8,10 +8,11 @@
 \usepackage{array,booktabs,tabularx,longtable,fancyhdr,needspace,xcolor,etoolbox}
 \definecolor{ink}{HTML}{252D32}
 \definecolor{accent}{HTML}{355B61}
+\definecolor{glossarygreen}{HTML}{14563C}
 \definecolor{webblue}{HTML}{164BB3}
 \usepackage[bookmarksnumbered,hypertexnames=false,colorlinks=true,linkcolor=black,citecolor=accent,urlcolor=webblue,pdfencoding=auto]{hyperref}
 \usepackage{bookmark}
-\DeclareRobustCommand{\namedresult}[2]{\hyperlink{concept:#1}{\textcolor{accent}{#2}}}
+\DeclareRobustCommand{\namedresult}[2]{\hyperlink{concept:#1}{\textcolor{glossarygreen}{#2}}}
 \pdfstringdefDisableCommands{\def\namedresult#1#2{#2}}
 \hypersetup{pdftitle={Alpöge 与 Claude 关于黎曼猜想的论证（简体中文译稿）},pdfauthor={Jimmie Adriazola},pdfsubject={从行列式判据到狄利克雷广义黎曼猜想的条件性归约}}
 \pagestyle{fancy}\fancyhf{}
@@ -99,6 +100,9 @@
 \input{sections/finite}
 \input{sections/register}
 \input{sections/extensions}
+\begingroup
+\hypersetup{urlcolor=glossarygreen}
 \input{concepts}
+\endgroup
 \input{references}
 \end{document}
