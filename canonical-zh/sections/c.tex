@@ -1,13 +1,13 @@
 \section{行列式的下界估计}\label{c3:section}
 
-设 $W$ 为第~\ref{sz:setup} 节在 $Y_0$ 上引入的良型子空间。$Y_0$ 处的阿基米德因子是指定的离散级数类型。用来度量提升向量的代数模型取值于 外尔模（Weyl module），定义在定空间 $Y_m$ 上。沿用共同的 $H,U,V,L$，并记
+设 $W$ 为\sectionref{sz:setup}在 $Y_0$ 上引入的良型子空间。$Y_0$ 处的阿基米德因子是指定的离散级数类型。用来度量提升向量的代数模型取值于 外尔模（Weyl module），定义在定空间 $Y_m$ 上。沿用共同的 $H,U,V,L$，并记
 \[
  B_0=U/(mk),\qquad
  A_0=\sum_{\tau\in\Phi}
    \bigl(j(\kappa_\tau)-
           S(\kappa_\tau,\tau)\bigr),\qquad H=mk A_0.
 \]
-其中 $j$ 和 $S$ 的定义见式 \eqref{sz:height}，$k=r+1-m$，单次提升的秩差为 $\delta=5r$。提升有序族时，始终取完整的链 $\Theta_\eta$。对 $m$ 重扭曲 $\eta$，置 $N_\eta=\prod_{w\in Q(\eta)}q_w$，故 $N_1=1$。在素数 $\ell$ 处，容许扭曲满足 $(\ell,N_\eta)=1$。下文的\hyperref[c3:statement]{定理 C（Theorem C）} 用到第~\ref{c3:frontier} 节的构造假设。
+其中 $j$ 和 $S$ 的定义见式 \eqref{sz:height}，$k=r+1-m$，单次提升的秩差为 $\delta=5r$。提升有序族时，始终取完整的链 $\Theta_\eta$。对 $m$ 重扭曲 $\eta$，置 $N_\eta=\prod_{w\in Q(\eta)}q_w$，故 $N_1=1$。在素数 $\ell$ 处，容许扭曲满足 $(\ell,N_\eta)=1$。下文的\hyperref[c3:statement]{定理 C（Theorem C）} 用到\sectionref{c3:frontier}的构造假设。
 
 \paragraph{局部结构与阿基米德结构}
 采用第 \S\ref{sz:setup} 节的识别、整模、$\Theta_1w$ 的坐标向量 $v_1(w)$ 以及有理度量 $G_{\rm cl}$。记 $\bar\iota=\iota\circ\mathrm{conj}$。所选的层使终端类代表的稳定子均平凡。事实上，若某个有理酉元素 $u$ 属于该层的一个共轭，则可将其共轭为整阿代尔矩阵，故其特征多项式具有整系数。若秩为 $h$，代数整数 $h-\operatorname{tr}u$ 仅在 $u=1$ 时为零。因为在复素位处，定酉矩阵可对角化，且特征值均位于单位圆上；只有当它们全为一时，其和才等于 $h$。在各嵌入下，此代数整数的模均至多为 $2h$。$p_0$ 上方的每个选定素理想都整除它，因为共轭后的矩阵在这些素位约化为单位矩阵。模分圆导子的容许同余条件 $p_0\equiv1$ 使 $p_0$ 在 $E$ 中完全分裂，原因是其 Frobenius 固定生成外围分圆域的单位根。$2f$ 个素理想两两共轭。由于 $\pi_M\overline{\pi_M}=p_0p_1$ 且 $p_1\ne p_0$，每对中恰有一个素理想整除 $\pi_M$，且重数为一。因此选定了 $f$ 个范数为 $p_0$ 的素理想。如果上述迹差非零，其绝对范数至少为 $p_0^f$，又至多为 $(2h)^{2f}$。在 $n_m=k+m(5r+1)$ 的条件下，秩界 $h\le2n_m$ 与层的界 $p_0>(8n_m)^2$ 排除了这种可能。提升后的内积是对有限多个类的 外尔配对（Weyl pairing）求和。考察该和中的一个局部项。设 $F$ 为 外尔模到其列张量空间的整嵌入，其中取由填表给出的标准正交基。$F$ 的一行是该填表的各子式之积在标准杨表基下的展开。标准填表给出线性无关的列。由\namedresult{cauchy-binet}{柯西–比内公式（Cauchy–Binet formula）}得 $F S(a)=M(a)F$，其中 $S$ 为 Schur 作用，$M$ 是相应外幂矩阵的张量积。由 $M(a^t)=M(a)^t$ 知，整正定格拉姆矩阵 $G_W=F^tF$ 满足 $G_WS(a)=S(a^t)^tG_W$。实际权中每个行列式特征标在 $a^t$ 与 $a$ 处取相同的值，因此该关系对完整的权作用 $\pi$ 也成立。
@@ -68,9 +68,9 @@ Q]$ 和 $R=N_{K/\mathbb Q}(q)\ne0$。$K$ 在任一有限或无穷处的嵌入均
 \[
  u_\ell=(4f+3)r v_\ell(G_0)+2^{-\ell}.
 \]
-在形式化源码中，构造始于一个不位于 $\ell$ 上方的选定素位。利用其驯惯性群的生成元，在各主要直和分量中构造格，并为分歧比值构造 Stickelberger 系统，然后对所有幂同时应用反分圆扭曲定理，误差为 $2^{-\ell}$。将所得实现与一个驯分歧自守特征标对应后，每一幂的模数均相同，因为该实现在每个辅助素位的每一幂上都非平凡。附录~\ref{sec:finite} 对所有幂共用一组单位根，由同时满足条件的多项式数据得到一个扭曲。用 塞尔默群和 Stickelberger 系统构造这些数据仍是条件 R 的一部分。
+在形式化源码中，构造始于一个不位于 $\ell$ 上方的选定素位。利用其驯惯性群的生成元，在各主要直和分量中构造格，并为分歧比值构造 Stickelberger 系统，然后对所有幂同时应用反分圆扭曲定理，误差为 $2^{-\ell}$。将所得实现与一个驯分歧自守特征标对应后，每一幂的模数均相同，因为该实现在每个辅助素位的每一幂上都非平凡。\statementref{附录}{sec:finite} 对所有幂共用一组单位根，由同时满足条件的多项式数据得到一个扭曲。用 塞尔默群和 Stickelberger 系统构造这些数据仍是条件 R 的一部分。
 
-在提升生成元张成的空间上，一阶同余的分母论证将上述 Selmer 长度同时用于秩 $r$ 的空间及秩一的直线。具体地，从提升生成元中选出一组基 $v_i$。一阶同余计算对每个生成元给出一个算子 $G_i$，它关于该基为对角阵，且其第 $i$ 个对角元的赋值不超过提升的赋值上界。每个 $G_i$ 经过投影后，都保持与伪提升正交的形式所构成的整模。由于 $\overline{\mathbb Q}_\ell$ 的剩余域是无限域，可取整标量线性组合，使所有对角位置都不发生抵消。具体做法为，在每一行选一个范数最大的元素，用它将该行各项归一化，再避开其约化所定义的有限多个真线性超平面。所得对角算子的每个对角元的赋值均不超过上述界，并且由线性性仍保持整性。乘以 $G_0$ 可清除配对中由稳定子阶产生的所有分母。将特征值相乘，得到行列式的界 $\ell^{-\dim(E)r\,\mathrm{clearingBound}(D,\ell)}$（对直线，秩取一）。因此在秩一情形中，分母界与配对界控制了直线投影本身，而局部预算中的类数因子计入了测试形式的归一化。附录~\ref{c4:central-average} 证明秩一中心平均恰好使配对改变一个类因子 $N_0$。逐生成元算子的存在性仍列入 R。故可取
+在提升生成元张成的空间上，一阶同余的分母论证将上述 Selmer 长度同时用于秩 $r$ 的空间及秩一的直线。具体地，从提升生成元中选出一组基 $v_i$。一阶同余计算对每个生成元给出一个算子 $G_i$，它关于该基为对角阵，且其第 $i$ 个对角元的赋值不超过提升的赋值上界。每个 $G_i$ 经过投影后，都保持与伪提升正交的形式所构成的整模。由于 $\overline{\mathbb Q}_\ell$ 的剩余域是无限域，可取整标量线性组合，使所有对角位置都不发生抵消。具体做法为，在每一行选一个范数最大的元素，用它将该行各项归一化，再避开其约化所定义的有限多个真线性超平面。所得对角算子的每个对角元的赋值均不超过上述界，并且由线性性仍保持整性。乘以 $G_0$ 可清除配对中由稳定子阶产生的所有分母。将特征值相乘，得到行列式的界 $\ell^{-\dim(E)r\,\mathrm{clearingBound}(D,\ell)}$（对直线，秩取一）。因此在秩一情形中，分母界与配对界控制了直线投影本身，而局部预算中的类数因子计入了测试形式的归一化。\statementref{附录}{c4:central-average} 证明秩一中心平均恰好使配对改变一个类因子 $N_0$。逐生成元算子的存在性仍列入 R。故可取
 \[
  \beta_{j,\ell}=\bigl(\mathrm{clearingBound}(D,\ell)
                      +v_\ell(N_0)\bigr)\log\ell ,
@@ -83,7 +83,7 @@ Q]$ 和 $R=N_{K/\mathbb Q}(q)\ne0$。$K$ 在任一有限或无穷处的嵌入均
  \sum_{\ell\in F}u_\ell\log\ell
  \le (4f+3)r\log G_0+2\le x^{999}\le x_1 .
 \]
-清除界为局部缺陷、$(1+2\delta)u_\ell$、分母误差及 $v_\ell(G_0)$ 之和。应用缺陷的统一上界及附录~\ref{sec:finite} 的数值估计，得
+清除界为局部缺陷、$(1+2\delta)u_\ell$、分母误差及 $v_\ell(G_0)$ 之和。应用缺陷的统一上界及\statementref{附录}{sec:finite} 的数值估计，得
 \begin{align*}
  \sum_{\ell\in F}\beta_{j,\ell}
  &\le 4\cdot10^6e^{180} f(m/k)bL
@@ -94,7 +94,7 @@ Q]$ 和 $R=N_{K/\mathbb Q}(q)\ne0$。$K$ 在任一有限或无穷处的嵌入均
 
 \subsection{单次提升的高度增益}\label{c3:single}
 
-固定 $j\in[1,m]$。令 $T_\vartheta$ 表示带有扭曲 $\vartheta$ 的第 $j$ 步 θ 提升，将其限制在符号为 $(k+j-1,m-j)$、秩为 $r$ 的 厄米特空间（Hermitian space） $W_j$ 的好形式上。由附录~\ref{sec:trace} 的迹比较应用于恒等算子的情形，所有这些源空间的维数都为 $d_T$。定义 $Z_j(\eta)=\det(T_{\eta^j}^*T_{\eta^j})$。比较算子为
+固定 $j\in[1,m]$。令 $T_\vartheta$ 表示带有扭曲 $\vartheta$ 的第 $j$ 步 θ 提升，将其限制在符号为 $(k+j-1,m-j)$、秩为 $r$ 的 厄米特空间（Hermitian space） $W_j$ 的好形式上。由\statementref{附录}{sec:trace} 的迹比较应用于恒等算子的情形，所有这些源空间的维数都为 $d_T$。定义 $Z_j(\eta)=\det(T_{\eta^j}^*T_{\eta^j})$。比较算子为
 \[
  U_\vartheta=G_0 h_j^2 g_\vartheta g_\vartheta^* ,
 \]
@@ -186,7 +186,7 @@ $-A_0$ 这一增益来自下面秩一计算的两个方面。置 $J_0=\sum_\tau 
 \mathrm{lossProduct}(l_\tau)^2$ 缩放，其中 $|\sigma T|\le e^{fmb/k}$。缩放前相对于整真空态的局部赋值上界为 $s_\ell+2\sum_\tau v_\ell(\mathrm{lossProduct}(l_\tau))
 -\sum_\tau v_\ell(l_\tau!)$。乘以各阶乘并除以 $T$，两个损失项同时消去，剩下 $s_\ell$。缩放后的系数为 $C s(1)$，其中 $s$ 是 $U(1)$ 上的单变量核。
 
-附录~\ref{jets:sharp} 分别给出了对所有系数成立的赋值下界，以及由其中一个系数给出的赋值上界。这里需要的是后一方向。
+\statementref{附录}{jets:sharp} 分别给出了对所有系数成立的赋值下界，以及由其中一个系数给出的赋值上界。这里需要的是后一方向。
 
 类平均可显式给出。秩一正定类空间是有限阿代尔点群对有理点和所选水平取商得到的有限阿贝尔群 $C$。各稳定子均平凡。用单位类代表元的逆平移选定的代表元，使单位类的代表元变为 $1$。将范数一阿代尔的有限分量映到其秩一矩阵的映射，把有理点映入有理子群，并把在所选素位约化为 $1$ 的整伊代尔映入该水平。因此沿此映射拉回 $C$ 的特征标，就得到一个权零驯分歧特征标，其导子只能支撑在所选素位上。在有限处的秩一群元素处，其值就是原特征标的值，因为该映射与秩一阿代尔行列式的复合为恒等映射。对特征标 $\chi$ 作归一化平均 $A_\chi=|C|^{-1}\sum_{g\in C}
 \chi(g)s(g_{\rm rep})$。由特征标正交性有 $\sum_\chi A_\chi=s(1)$，故由超度量不等式至少有一个特征标满足 $|A_\chi|_\iota\ge|s(1)|_\iota$。将此平均记为 $A_s$。在其余块上，设 $W_\psi$ 是两个平坦整代数部分的乘积，相应特征标之积等于选定的特征标。所有这些乘积的几何平均 $I$ 可取为与所选特征标无关，因为在遍历所有分解时，每个因子都遍历整个有限特征标群。由乘法性，存在一个分解使 $|W_\psi|_\iota\ge|I|_\iota$。由相应的平坦界，$I$ 的所有共轭的范数至多为 $e^{2x^{34}}$。核配对恒等式为
@@ -235,7 +235,7 @@ R_{q_b})^2$，其中第二个乘积采用指定的符号。这就是条件 G 中
 \subsection{从单步提升到提升链}\label{c3:chain}
 
 置 $Z(\eta)=\det(\Theta_\eta^*\Theta_\eta)>0$。各单步提升的源空间不同，因而不能简单地将其范数相乘，而要用到提升三角形的范数恒等式及 Hecke 重数的相等性。在形式源稿中，第 $j$ 个单步提升的 格拉姆算子（Gram operator）等于常数 $a_j\ne0$、共同的局部扭曲因子 $c_Q$ 及其良空间上的 Rallis 算子 $\mathcal R_j(\eta)$ 三者的乘积。对未归一化的陪集和，以 $R$ 表示矩阵系数为 $\sum_\gamma K_\eta(\gamma)
-\langle x,\gamma y\rangle$ 的算子，其中 $K_\eta$ 是不分歧的真空系数。对质量为 $M_{\rm blk}$ 的有限处锐分块数据，输入 K 中的 \namedresult{petersson-rallis}{彼得松–拉利斯内积公式（Petersson–Rallis inner-product formula）}（一般内积公式参见 ~\cite{gqt}）给出同一和乘以 $C_jM_{\rm blk}$，其中 $C_j$ 只依赖于阿基米德数据。该数据在驯的零权扭曲下保持不变。转换到代数形式时，还要乘以水平的指数和 外尔维数。有限质量满足关系 $[K_0:J]M_{\rm blk}=\operatorname{gramFactor}/M_Q$，其商是选定处因子乘以 $c_Q$。因此 $R$ 的标量系数为 $a_j c_Q$，其中 $a_j$ 非零且与扭曲无关。附录 ~\ref{sec:trace} 的成对级数论证表明，$W_j$ 和 $Y_0$ 上的两个 $R$ 来自同一 赫克算子，二者行列式相同。具体而言，以 $w_n$ 表示下三角形第 $n$ 步上一般线性群的阶，以 $M_Q$ 表示选定模数与扭曲模数所对应剩余环上 $Y_1\times\mathrm{RowIndex}$ 型矩阵的个数。第 $i$ 行的\namedresult{first-arrow-gram}{首箭头的格拉姆公式（First-arrow Gram formula）}为 $w_0^{-1}C_i M_Q^{-1}\mathcal R_{i+1}$，这里已将其传送到共同的起始空间，且 $C_i$ 与扭曲无关。此处各 格拉姆配对（Gram pairing）为半双线性配对。加权三角计算对行长 $n=m-i$ 归纳进行。在第零行，加权提升链是恒等算子。将第一步的伴随算子移过随后的 $n-1$ 步，其标量要乘以所经过各方块的交换常数之积。除去固定的范数幂后，这些常数的模为 $Q_{i+1,j}$、$i+1<j\le m$。在此意义下，伴随法则仅引入模为一的标量。将第一步的成对上升和下降替换为\namedresult{first-arrow-gram}{首箭头的格拉姆公式（First-arrow Gram formula）}，引入因子 $C_i M_Q^{-1}\mathcal R_{i+1}$。各权依次抵消，由 $w_0w_1^{n-1}/w_{n-1}$ 化至 $w_0w_1^n/w_n$。更明确地，加权的行间传递给出因子 $w_0 w_1 w_{n-1}/w_n$，首箭头的配对贡献 $1/w_0$。故在第零行，加权链 $u_\eta$ 的 格拉姆配对为
+\langle x,\gamma y\rangle$ 的算子，其中 $K_\eta$ 是不分歧的真空系数。对质量为 $M_{\rm blk}$ 的有限处锐分块数据，输入 K 中的 \namedresult{petersson-rallis}{彼得松–拉利斯内积公式（Petersson–Rallis inner-product formula）}（一般内积公式参见 ~\cite{gqt}）给出同一和乘以 $C_jM_{\rm blk}$，其中 $C_j$ 只依赖于阿基米德数据。该数据在驯的零权扭曲下保持不变。转换到代数形式时，还要乘以水平的指数和 外尔维数。有限质量满足关系 $[K_0:J]M_{\rm blk}=\operatorname{gramFactor}/M_Q$，其商是选定处因子乘以 $c_Q$。因此 $R$ 的标量系数为 $a_j c_Q$，其中 $a_j$ 非零且与扭曲无关。\statementref{附录}{sec:trace} 的成对级数论证表明，$W_j$ 和 $Y_0$ 上的两个 $R$ 来自同一 赫克算子，二者行列式相同。具体而言，以 $w_n$ 表示下三角形第 $n$ 步上一般线性群的阶，以 $M_Q$ 表示选定模数与扭曲模数所对应剩余环上 $Y_1\times\mathrm{RowIndex}$ 型矩阵的个数。第 $i$ 行的\namedresult{first-arrow-gram}{首箭头的格拉姆公式（First-arrow Gram formula）}为 $w_0^{-1}C_i M_Q^{-1}\mathcal R_{i+1}$，这里已将其传送到共同的起始空间，且 $C_i$ 与扭曲无关。此处各 格拉姆配对（Gram pairing）为半双线性配对。加权三角计算对行长 $n=m-i$ 归纳进行。在第零行，加权提升链是恒等算子。将第一步的伴随算子移过随后的 $n-1$ 步，其标量要乘以所经过各方块的交换常数之积。除去固定的范数幂后，这些常数的模为 $Q_{i+1,j}$、$i+1<j\le m$。在此意义下，伴随法则仅引入模为一的标量。将第一步的成对上升和下降替换为\namedresult{first-arrow-gram}{首箭头的格拉姆公式（First-arrow Gram formula）}，引入因子 $C_i M_Q^{-1}\mathcal R_{i+1}$。各权依次抵消，由 $w_0w_1^{n-1}/w_{n-1}$ 化至 $w_0w_1^n/w_n$。更明确地，加权的行间传递给出因子 $w_0 w_1 w_{n-1}/w_n$，首箭头的配对贡献 $1/w_0$。故在第零行，加权链 $u_\eta$ 的 格拉姆配对为
 \[
  \langle u_\eta v,u_\eta v'\rangle
  =\kappa_\eta\frac{w_0w_1^m}{w_m M_Q^m}
@@ -262,7 +262,7 @@ $1-q_w^{-s}$ 的乘积是 $(r+\delta)\times r$ 型矩阵中秩为 $r$ 者所占�
  =c_\eta c_Q^m\prod_{j=1}^m\mathcal R_j(\eta),\qquad
  |c_\eta|=C N_\eta^{e/2}\prod_{1\le i<j\le m}Q_{ij}(\eta),
 \]
-其中 $C>0,e\in\mathbb Z$ 均与 $\eta$ 无关。此处 $Q_{ij}$ 是在 $1\le s\le\delta$ 处取的各临界值比之积，对应于扭曲 $\eta^{j-i}$ 时的特征标 $\nu_j/\nu_i$，而 $\nu_j$ 表示第 $j$ 阶段的未扭曲特征标。该特征标是相邻提升特征标之间共同比值的一个幂，在选定各处均有分歧。局部三角恒等式和解析 \namedresult{rallis}{拉利斯内积公式（Rallis inner product formula）}经由 K 引入。迹的转移另用附录 ~\ref{sec:trace} 的假设。一旦这些假设成立，在 $W$ 上取行列式，得
+其中 $C>0,e\in\mathbb Z$ 均与 $\eta$ 无关。此处 $Q_{ij}$ 是在 $1\le s\le\delta$ 处取的各临界值比之积，对应于扭曲 $\eta^{j-i}$ 时的特征标 $\nu_j/\nu_i$，而 $\nu_j$ 表示第 $j$ 阶段的未扭曲特征标。该特征标是相邻提升特征标之间共同比值的一个幂，在选定各处均有分歧。局部三角恒等式和解析 \namedresult{rallis}{拉利斯内积公式（Rallis inner product formula）}经由 K 引入。迹的转移另用\statementref{附录}{sec:trace} 的假设。一旦这些假设成立，在 $W$ 上取行列式，得
 \[
  Z(\eta)=
  \left(c_\eta/\prod_j a_j\right)^{d_T}\prod_j Z_j(\eta).
@@ -316,7 +316,7 @@ $1-q_w^{-s}$ 的乘积是 $(r+\delta)\times r$ 型矩阵中秩为 $r$ 者所占�
 
 \subsection{行列式的比较}\label{c3:compare}
 
-\needspace{3\baselineskip}\phantomsection\label{c3:statement}\noindent\textbf{定理 C（Theorem C）}。本定理以第~\ref{c3:frontier} 节所列的几何与算术条件为假设。设 $y_1,\ldots,y_n$ 在 $W$ 中线性无关，且 $n\ge(1-4/b^2)d_T$，满足 $\operatorname{IndexLe}(y,\Delta)$ 及 $\operatorname{CovolumeLe}(y,c)$。则
+\needspace{3\baselineskip}\phantomsection\label{c3:statement}\noindent\textbf{\guidetitle{c3:statement}{定理 C（Theorem C）}}。本定理以\sectionref{c3:frontier}所列的几何与算术条件为假设。设 $y_1,\ldots,y_n$ 在 $W$ 中线性无关，且 $n\ge(1-4/b^2)d_T$，满足 $\hyperref[def:indexle]{\operatorname{IndexLe}(y,\Delta)}$ 及 $\hyperref[sz:covol]{\operatorname{CovolumeLe}(y,c)}$。则
 \begin{equation}\label{c3:theorem}
  d_T(H-3V)\le c+2\Delta.
 \end{equation}
@@ -390,7 +390,7 @@ $d_T=0$ 的情形由 $n=0$、空 Gram 行列式（$c\ge0$）和空素数集的�
  \frac{3fmbL^2+rB_0+10mx_1+6kB_0}{kB_0}
  \le\frac{12}{L}+2+\frac{40}{L^3}+6<L .
 \]
-又有 $2m^2\delta x_1\le120x^6x_1\le b$、$4(2x_1^2+b^{-1})\le12x_1^2\le b$ 和 $b\le fxbL^4=V$。最后，$2x^{201}+x^{99}\le x^{202}$ 且 $x^{99}+x^{202}b^2\le2x_1^2b^2$。这些估计对维数和主量的符号均无额外要求，亦即无需维数下界。所用群阶和类数的界详见附录 ~\ref{sec:finite}。辅助钩数及方格估计由 Aux 提供。
+又有 $2m^2\delta x_1\le120x^6x_1\le b$、$4(2x_1^2+b^{-1})\le12x_1^2\le b$ 和 $b\le fxbL^4=V$。最后，$2x^{201}+x^{99}\le x^{202}$ 且 $x^{99}+x^{202}b^2\le2x_1^2b^2$。这些估计对维数和主量的符号均无额外要求，亦即无需维数下界。所用群阶和类数的界详见\statementref{附录}{sec:finite}。辅助钩数及方格估计由 Aux 提供。
 
 \subsection{定理 C（Theorem C）的构造假设}\label{c3:frontier}
 
@@ -398,16 +398,16 @@ $d_T=0$ 的情形由 $n=0$、空 Gram 行列式（$c\ge0$）和空素数集的�
 
 \begin{description}
 \item[I (target and multiplicity).]
-$W_j$ 与 $Y_0$ 上的离散系列空间在附录 ~\ref{sec:trace} 的假设下满足尖点迹比较。该附录由此导出了共同维数 $d_T$，并证明共同 赫克算子的两个行列式相等。行列式计算使用的整配对、坐标度量及稳定子的平凡性在  \S\ref{c3:section} 中得到。提升链的单射性依赖 K。
+$W_j$ 与 $Y_0$ 上的离散系列空间在\statementref{附录}{sec:trace} 的假设下满足尖点迹比较。该附录由此导出了共同维数 $d_T$，并证明共同 赫克算子的两个行列式相等。行列式计算使用的整配对、坐标度量及稳定子的平凡性在  \S\ref{c3:section} 中得到。提升链的单射性依赖 K。
 
 \item[R (arithmetic at the chosen twists).]
-对每个相关特征系统的秩 $r$ 主直和项及与之相伴的秩一直线，假设存在  \S\ref{c3:twists} 中使用的 伽罗瓦表示、同时成立的 Selmer 与 Stickelberger 多项式数据以及相应的驯实现。假定晶体亏损受给定的包络控制，且一次同余式对每个生成元给出一个具有指定赋值的清分母算子，包括对所有检验形式的秩一配对。附录 ~\ref{sec:finite} 从列明的算术输入导出单位根特化、显式亏损包络和、几何类数界以及由此产生的 $B_0$ 预算。上述结论提供  \S\ref{c3:twists} 的第 1–3 项。
+对每个相关特征系统的秩 $r$ 主直和项及与之相伴的秩一直线，假设存在  \S\ref{c3:twists} 中使用的 伽罗瓦表示、同时成立的 Selmer 与 Stickelberger 多项式数据以及相应的驯实现。假定晶体亏损受给定的包络控制，且一次同余式对每个生成元给出一个具有指定赋值的清分母算子，包括对所有检验形式的秩一配对。\statementref{附录}{sec:finite} 从列明的算术输入导出单位根特化、显式亏损包络和、几何类数界以及由此产生的 $B_0$ 预算。上述结论提供  \S\ref{c3:twists} 的第 1–3 项。
 
 \item[G (gluing and exchange).]
 对每个 $j$，假设  \S\ref{c3:single} 中带非零 $c_i$ 的周期公式及关于各乘积张成空间的断言成立。归一化后的标量商是交换值之比 $\rho_\vartheta=|c'_1|^2/|c'_\vartheta|^2$。在 $\ell$ 上方且与扭曲互素的每一处，拼接将平移后的整标架送到整形式。拼接周期与伪提升正交，在该子空间上，向提升空间的投影对每个共轭范数都是压缩映射。平凡扭曲时，拼接不等式的常数平方为 $e^{2A_{\rm gl}}$，其中 $A_{\rm gl}=fmbL^2$。它所用的类、填充及钩数估计为 $(|B|G_0)^2\le e^{A_{\rm gl}}$ 和 $C_f,h_j\le e^{x^{999}}$。三个交换因子为指定整数区间上的临界值乘积，具有规定的特征标、符号及主配对权条件。这些输入给出 \eqref{c3:compression} 及  \eqref{c3:compressionheight}，并解释了所选的 $k/2$ 个主点和其余 $5m$ 个点。
 
 \item[F (rank-one values).]
-假设 \S\ref{c3:single} 中具有共同常数的对数范数公式、其平坦的整代数部分与共轭分母界，以及 Hecke 比值的所述秩一公式均成立。对整个所需次数范围内的十二维块，使用附录 ~\ref{sec:jets} 中达到给定赋值的估计。假设一致的 Taylor 缩放 $|\sigma T|\le e^{fmb/k}$ 成立，且四块恒等式在一个于 $\ell$ 上方为整且与伪提升正交的形式上实现指定配对。 \eqref{c3:test} 的证明详述了 Fourier 平均、素数幂公式，以及在相对的两种等同下将因子相乘的步骤。合起来，这些假设给出  \eqref{c3:main-height} 中的 $-A_0$ 项。
+假设 \S\ref{c3:single} 中具有共同常数的对数范数公式、其平坦的整代数部分与共轭分母界，以及 Hecke 比值的所述秩一公式均成立。对整个所需次数范围内的十二维块，使用\statementref{附录}{sec:jets} 中达到给定赋值的估计。假设一致的 Taylor 缩放 $|\sigma T|\le e^{fmb/k}$ 成立，且四块恒等式在一个于 $\ell$ 上方为整且与伪提升正交的形式上实现指定配对。 \eqref{c3:test} 的证明详述了 Fourier 平均、素数幂公式，以及在相对的两种等同下将因子相乘的步骤。合起来，这些假设给出  \eqref{c3:main-height} 中的 $-A_0$ 项。
 
 \item[K (Rallis and elementary exchanges).]
 对单步提升及提升三角形的有限处锐数据和阿基米德边类型，假设在所用范围 $2\,\mathrm{rank}(\text{源})<\mathrm{rank}(\text{目标})$ 内，单射性及 Petersson 陪集和公式成立。假定各 格拉姆配对具有所述代数实现（包括其指数和维数），局部分块质量公式成立，且提升三角形满足方块交换法则及伴随法则，其中 $Q_{ij}$ 的模如  \S\ref{c3:chain} 所述。该处的抛物指数和扭曲因子公式表明，剩余的范数幂与 $\eta$ 无关。由此，行列式计算对整条链给出  \eqref{c3:chainfactor}。
@@ -416,4 +416,4 @@ $W_j$ 与 $Y_0$ 上的离散系列空间在附录 ~\ref{sec:trace} 的假设下�
 在网格水平上使用  \S\ref{A:source} 的共同短基界，所用方格与导子界见  \S\ref{c3:auxiliary}。假设满射 $R$ 及所述归一化的首末路径周期恒等式成立，其乘积的模为  \eqref{c3:gamma}。平移后的 delta 形式检验所指定的对偶权。共同分母满足 $1\le N\le e^{x^{99}b^2}$，各共轭周期的界为 $e^{x^{200}b^2}\|\sigma v\|\sqrt B$。假设归一化的对偶 外尔配对具有该处给出的整钩数逆及阿基米德处的等距对偶性，其中 $hN e^{x^{200}b^2}\le e^{x^{201}b^2}$。整良投影的平方范数代价如该处所述。经固定重标度，在局部及阿基米德处由对偶恢复，并将原族补全后，即得 \eqref{c3:auxbounds}–\eqref{c3:gammaheight}。
 \end{description}
 
-对构造所得的族，F 中的\namedresult{local-taylor-estimates}{局部泰勒系数估计（Local Taylor coefficient estimates）}由  \S\ref{sec:unitrow-frame}–\ref{sec:other-witnesses} 的曲线与标架归一化得到。第 ~\ref{rankone:main} 节处理 R 中的秩一特征标。第 ~\ref{pathmath:dual} 节导出 Aux 中的对偶配对，\S\ref{pathmath:denom} 在其关于单条边及周期的输入下给出共同分母的界。每个陈述均针对相应位置指定的归一化。
+对构造所得的族，F 中的\namedresult{local-taylor-estimates}{局部泰勒系数估计（Local Taylor coefficient estimates）}由  \S\ref{sec:unitrow-frame}–\ref{sec:other-witnesses} 的曲线与标架归一化得到。\sectionref{rankone:main}处理 R 中的秩一特征标。\sectionref{pathmath:dual}导出 Aux 中的对偶配对，\S\ref{pathmath:denom} 在其关于单条边及周期的输入下给出共同分母的界。每个陈述均针对相应位置指定的归一化。

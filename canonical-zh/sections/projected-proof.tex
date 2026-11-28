@@ -19,7 +19,7 @@
      = |G_i|^{-1}\sum_{v\in G_i}\psi_i(vtv^{-1}),\qquad
   K_i=\sum_{t\in G_i}|\overline\psi_i^{\,\mathrm{cl}}(t)|^2 .
 \]
-特征标平均经过归一化，而定义 $K_i$ 的和未经归一化。用 $G$ 共轭 $t$ 不改变其平均，因为另一因子与 $t$ 交换。因此全群界 (10.11) 蕴含 $K_i\le2$。
+特征标平均经过归一化，而定义 $K_i$ 的和未经归一化。用 $G$ 共轭 $t$ 不改变其平均，因为另一因子与 $t$ 交换。因此全群界 \eqref{B:charmean} 蕴含 $K_i\le2$。
 
 令 $e_i$ 为 $\mathbb C[G_i]$ 中的自伴良中心幂等元，记 $x_i=1-e_i=\sum_{t\in G_i}x_i(t)t$。置 $a_i=x_i(1)$ 和 $Q=\rho(e_0)\rho(e_1)$。$e_0\otimes e_1$ 在 $(g_0,g_1)$ 处的系数等于两个和的乘积，每个和分别遍历在对应素数处含有本原成员的所有容许标号元组。展开后所取的正是实际目标投影算子中出现的全部良标号族。因此，使用相同标号幂等元时，两个投影算子逐系数相等。见 \lineSrc{New/Spanning/SecondMoment/SpanningTheorem}{197}{张量恒等式}。
 
@@ -31,7 +31,7 @@
      \sum_{i=0}^1\bigl(h_i+\sqrt{a_i K_i}\bigr)\right).
 \]
 \end{proposition}
-\begin{proof}
+\begin{proof}\leavevmode\hypertarget{proof:prop:variable-projector-loss}{}
 对 $s\in R$，有 $E_s=(P^*P-1)r(s)$，故 $\|P^*P-1\|_{\mathrm{HS}}=h_R\sqrt{d_X}$。在 希尔伯特–施密特内积（Hilbert--Schmidt inner product）下与 $\operatorname{pr}_Z$ 配对，得 $\|P\operatorname{pr}_Z\|_{\mathrm{HS}}^2\ge\dim Z-h_R d_X$。
 
 固定 $i$，置 $x=x_i$。在 $\ell^2(G;\operatorname{End}(X))$ 上采用计数测度并取 Hilbert--Schmidt 纤维，置 $(T_x F)(g)=\sum_{t\in G_i}x(t)F(gt)$。右平移是酉的且构成表示，故 $T_x$ 是正交投影。将它用于 $F(g)=\mathbf1_{R G_i}(g)E_g$。对每个 $s\in R$，有 $(T_xF)(s)=r(s)\sum_t x(t)E_t$。因此
@@ -48,6 +48,6 @@
  =\operatorname{tr}(P^*\rho(x_i)P)$ 的上界 $d_X(h_i+\sqrt{a_iK_i})$。由于这两个投影交换，正算子的序关系给出 $1-Q\le\rho(x_0)+\rho(x_1)$。将源空间限制到 $Z$ 只会减小舍去部分的 希尔伯特–施密特范数（Hilbert--Schmidt norm）平方。从第一个界中减去这两项损失即证所断言的不等式。
 \end{proof}
 
-例如，算术界 $h_i\le b^{-6}$、$a_i\le b^{-8}/2$ 及 $K_i\le2$ 蕴含 (10.2)，因为对 $b\ge1$ 有 $h_R\le h_i$ 和 $3b^{-6}+2b^{-4}\le5b^{-4}$。在所构造尺度上，若 $h_i,a_i$ 满足前述界，则对某个固定的 $\delta>0$ 满足 $K_i=O(b^{6-\delta})$ 已经足够，其中固定参数后隐含常数一致。事实上，由 $\log x=o(\log b)$，总损失为 $O(b^{-6}+b^{-1-\delta/2})=o((32b x^{202})^{-1})$。这放宽了投影不等式中特征标一项的要求，完整矩仍需满足其自身的假设。
+例如，算术界 $h_i\le b^{-6}$、$a_i\le b^{-8}/2$ 及 $K_i\le2$ 蕴含 \eqref{B:near}，因为对 $b\ge1$ 有 $h_R\le h_i$ 和 $3b^{-6}+2b^{-4}\le5b^{-4}$。在所构造尺度上，若 $h_i,a_i$ 满足前述界，则对某个固定的 $\delta>0$ 满足 $K_i=O(b^{6-\delta})$ 已经足够，其中固定参数后隐含常数一致。事实上，由 $\log x=o(\log b)$，总损失为 $O(b^{-6}+b^{-1-\delta/2})=o((32b x^{202})^{-1})$。这放宽了投影不等式中特征标一项的要求，完整矩仍需满足其自身的假设。
 
 可对照拟合的形式源稿中使用的 \lineSrc{New/Spanning/Unfolding/Moments}{446}{Bessel 部分以外的平方和}、\lineSrc{New/Spanning/Unfolding/Moments}{751}{对角迹}、\lineSrc{New/Spanning/Unfolding/Moments}{991}{特征标质量} 和 \lineSrc{New/Spanning/SecondMoment/SpanningTheorem}{221}{坏幂等元的质量}，它们对 $QP$ 给出 \lineSrc{New/Spanning/SecondMoment/SpanningTheorem}{257}{投影估计}。\lineSrc{New/Spanning/SecondMoment/SpanningTheorem}{270}{完整估计} 使用同一 $q_g$，并依照所选各处重新标记乘积群。这个双射保持未归一化的和。

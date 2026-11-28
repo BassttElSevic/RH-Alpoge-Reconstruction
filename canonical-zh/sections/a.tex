@@ -1,4 +1,4 @@
-\section{短形式及其平移的指数}\label{A:section} 沿用第~\ref{sz:setup} 节的约定，设 $X_j,Y_j$ 为 $E$ 上的两个 厄米特空间塔（tower of Hermitian spaces），$0\le j\le m$。上链作用于正定群 $U(X_j)$，并在顶端限制到 $U(Y_m)$。下链起始于 $U(Y_0)$。
+\section{短形式及其平移的指数}\label{A:section} 沿用\sectionref{sz:setup}的约定，设 $X_j,Y_j$ 为 $E$ 上的两个 厄米特空间塔（tower of Hermitian spaces），$0\le j\le m$。上链作用于正定群 $U(X_j)$，并在顶端限制到 $U(Y_m)$。下链起始于 $U(Y_0)$。
 \begin{chatAtheorem}[短形式与指数（Short forms and index）]\label{A:main} 假设下述估计 $\mathsf A_{\rm loc}$ 成立。集合
 \[
  \mathcal S=\{\phi\in\mathcal I:\ N_\sigma(P_g\phi)
@@ -6,15 +6,15 @@
 \]
 在 $\mathbb C$ 上张成 $S$。对任意有限集 $t\subseteq G$ 和满足 $y_i=P_{g_i}\phi_i$、$g_i\in t$、$\phi_i\in\mathcal I$ 的任意有指标有限族，目标格均满足
 \begin{equation}\label{eq:short-index}
- \operatorname{IndexLe}(y,2|t|d_SU).
+ \hyperref[def:indexle]{\operatorname{IndexLe}(y,2|t|d_SU)}.
 \end{equation}
 \end{chatAtheorem}
 \noindent\textit{假设 $\mathsf A_{\rm loc}$}\label{A:inputs} 若独立于形式化推导使用本结论，对指定数据作以下假设即可。
 \begin{enumerate}
-\item 对自由水平的求值，在每个素位采用第~\ref{A:source} 节的整 外尔多项式模型（Weyl polynomial model）及其酉格拉姆范数。所需的短线性无关列由欧氏格的转移定理得到。
-\item 对选定的 贝塞尔泛函（Bessel functional）和点，第~\ref{A:unfold} 节的轨道展开、绝对收敛性、有限处真空分解和末端正定配对成立，系数满足该节给出的界。对平凡扭曲，相应单步核满足 \eqref{A:onelift}，并具有推导 \eqref{A:chain} 所用的行控制函数、CM 周期恒等式、类计数和整分支估计。
-\item 对小的不分裂素数，假设附录~\ref{sec:jets} 的真空乘积及单曲线条件成立。对常素数，假设标准数据的整规范成立；对标记素数，假设第~\ref{A:local} 节所用的球面转移恒等式、对角邻点规范及边估计成立。第~\ref{A:edgecalc} 节详述了标记素数处的平均与剩余估计。
-\item 在 $N$ 处，假设平移格的初等因子界、直接数据的规范 $N^{fb}$ 以及第~\ref{A:local} 节关于分歧源形式的一对拼接及交换恒等式成立。
+\item 对自由水平的求值，在每个素位采用\sectionref{A:source}的整 外尔多项式模型（Weyl polynomial model）及其酉格拉姆范数。所需的短线性无关列由欧氏格的转移定理得到。
+\item 对选定的 贝塞尔泛函（Bessel functional）和点，\sectionref{A:unfold}的轨道展开、绝对收敛性、有限处真空分解和末端正定配对成立，系数满足该节给出的界。对平凡扭曲，相应单步核满足 \eqref{A:onelift}，并具有推导 \eqref{A:chain} 所用的行控制函数、CM 周期恒等式、类计数和整分支估计。
+\item 对小的不分裂素数，假设\statementref{附录}{sec:jets} 的真空乘积及单曲线条件成立。对常素数，假设标准数据的整规范成立；对标记素数，假设\sectionref{A:local}所用的球面转移恒等式、对角邻点规范及边估计成立。\sectionref{A:edgecalc}详述了标记素数处的平均与剩余估计。
+\item 在 $N$ 处，假设平移格的初等因子界、直接数据的规范 $N^{fb}$ 以及\sectionref{A:local}关于分歧源形式的一对拼接及交换恒等式成立。
 \end{enumerate}
 第~\ref{A:source} 至 \ref{A:indexsec} 节在这些假设下推导上述两项断言。第一项适用于每个短生成元的每个平移。第二项允许任取整原像和任意大小的有限族。与源文件的对照说明指出这四项假设中仍需另行给出数学证明的条件。
 
@@ -52,7 +52,7 @@
 
 \begin{chatAlemma}\label{A:ram} 当 $\psi\in\mathcal V_0$ 时，形式 $R\psi$ 张成 $S$。每个这样的形式均属于 $\mathcal I$，且对每个 $u,\sigma$ 满足 $|R\psi(u)|_{\sigma,\mathrm w}^2\le e^U$。
 \end{chatAlemma}
-\begin{proof}
+\begin{proof}\leavevmode\hypertarget{proof:A:ram}{}
 由 $S_w(1-T_w)=0$ 得 $R(X)\subset S$。反过来，在平移的交换代数中，$r_0-S_w=\sum_i(1-T_w^i)$ 可被 $1-T_w$ 整除。它在 $S$ 上的作用为 $r_0$。因而 $r_0^f S\subset R(X)$ 且 $R(X)=S$。将 $R$ 作用于张成集，便得到关于其像的断言。
 
 每个 $T_w$ 均作为整阿代尔平移作用，保持整规范。因此 $(1-T_w)\psi$ 为整。若两项共轭后的逐点范数均至多为 $\sqrt{B_0}$，则其差的范数平方至多为 $4B_0$。依次处理 $f$ 个素位，使界 $e^U/4^f$ 乘以 $4^f$。对 $S$ 中的形式，所得的有限处整性恰为属于 $\mathcal I$ 的条件。
@@ -64,7 +64,7 @@
 \end{equation}
 这里 $f/(N-1)\le b^{-8}\le1/2$。此因子 2 只在指数计算的最后出现。
 
-\subsection{跷跷板恒等式与两个标量}\label{A:unfold} 固定引理~\ref{A:ram} 的一个生成元 $\phi=R\psi$。以 $I_\vartheta$ 表示主水平形式上的下链，以 $B_{\vartheta,\Psi}$ 表示具有链数据 $\Psi$ 的复合上提升。扭曲 $\vartheta$ 是 $U(1)$ 的权零自守特征标，其驯分歧部分恰在一组有限素位上非平凡，该组素位与其共轭不交，范数乘积与 $MN$ 互素。对 $m$ 重扭曲，其前 $m$ 个正整数次幂在上述集合的每个素位处均非平凡。下链采用逐步特征标 $\mu_j^0\vartheta^j$。对于好目标形式及 $m$ 重扭曲，用 $\Theta_\vartheta$ 表示规定末端水平下的这条链。所用跷跷板恒等式的量词如下。
+\subsection{跷跷板恒等式与两个标量}\label{A:unfold} 固定\statementref{引理}{A:ram} 的一个生成元 $\phi=R\psi$。以 $I_\vartheta$ 表示主水平形式上的下链，以 $B_{\vartheta,\Psi}$ 表示具有链数据 $\Psi$ 的复合上提升。扭曲 $\vartheta$ 是 $U(1)$ 的权零自守特征标，其驯分歧部分恰在一组有限素位上非平凡，该组素位与其共轭不交，范数乘积与 $MN$ 互素。对 $m$ 重扭曲，其前 $m$ 个正整数次幂在上述集合的每个素位处均非平凡。下链采用逐步特征标 $\mu_j^0\vartheta^j$。对于好目标形式及 $m$ 重扭曲，用 $\Theta_\vartheta$ 表示规定末端水平下的这条链。所用跷跷板恒等式的量词如下。
 \[
  \exists c_{\rm ss}\in\mathbb C^\times\quad\forall\vartheta\quad\exists\Psi_\vartheta
  \quad\forall v\in S,\qquad I_\vartheta(\Pi v)=c_{\rm ss} B_{\vartheta,\Psi_\vartheta}(v).
@@ -184,7 +184,7 @@
  \exp(B_0+H-m\Tot_D+2\mathfrak g+U)\qquad(y\in U(Y_m)(\mathbb A_f)).\label{A:chain}
 \end{equation}
 \end{chatAproposition}
-\begin{proof}
+\begin{proof}\leavevmode\hypertarget{proof:A:chainprop}{}
 固定平移和一个类的元组，第 $i$ 个核使范数至多乘以 $\exp(x^{50}+J_i/2)$，该界对所有点一致。在每个中间秩，先估计最大水平的类数，再乘以同余指数，得到每个包含主水平 $q$ 的水平至多有 $\exp(x^{29}(1+\log q))$ 个类。事实上，对矩阵模 $G$ 约化可见，每个最大水平类至多分裂为 $q^{2f(2n_m)^2}$ 个类。对指定水平，所获类数上界为 $\exp(x^{30})$。因此至多有 $\exp(mx^{30})$ 个元组，且系数和的代价至多为 $\exp(x^{60})$。由三角不等式和输入的一致界，限制作出之前的范数上界为
 \[
  \exp\!\left(B_0/2+mx^{30}+x^{60}+mx^{50}
@@ -203,7 +203,7 @@
 \]
 这里 $C_P$ 控制固定参数 $(q_0,d)$、$C_P\le\lambda$、$\lambda\le X_*/100$、$X_*\ge59$ 的常数，故 $fmh_0\log N\le e^{52X_*+6\lambda/5+C_P+59}\le x^{54}$。又有 $2(mx^{30}+x^{60}+mx^{50})\le6x^{60}\le x^{61}$。计入限制的代价，其和至多为 $x^{70}+x^{54}+x^{61}\le x^{71}$。最后，由 $a=xe^L$ 与 $L\ge10^{12}X_*$ 有 $x^{71}\le U/4$。方括号中的项至多耗用 $U/2$，再加上 \eqref{A:row} 中的行误差，恰好计入完整的 $U$。\footnote{\ChatAFile{New/UpperBound/Size/ArchimedeanSize}{单核、分支与复合估计}.} 由此得证 \eqref{A:chain}。
 \end{proof}
-将 \eqref{A:chain} 和 \eqref{A:seesaw} 应用于引理~\ref{A:ram} 的生成元，所得 $I_1(z_\phi)$ 的逐点范数平方上界为 $e^{B_1}$，其中
+将 \eqref{A:chain} 和 \eqref{A:seesaw} 应用于\statementref{引理}{A:ram} 的生成元，所得 $I_1(z_\phi)$ 的逐点范数平方上界为 $e^{B_1}$，其中
 \[
  B_1=H-m\Tot_D+2\mathfrak g+2U.
 \]
@@ -213,7 +213,7 @@
 \[
  \|F\|_\sigma^2=\sum_{[y]}\frac{|F(y)|_{\sigma,\mathrm w}^2}{|\operatorname{Aut}([y])|},
 \]
-其中对双陪集求和。第~\ref{sz:setup} 节的目标格在 $F=\Theta_1 z$ 上采用此范数。利用提升与好投影及平移的相容性，$Q_s z$ 在 $y$ 处提升后的值可写成
+其中对双陪集求和。\sectionref{sz:setup}的目标格在 $F=\Theta_1 z$ 上采用此范数。利用提升与好投影及平移的相容性，$Q_s z$ 在 $y$ 处提升后的值可写成
 \[
  I_1(Q_s z)(y)=\sum_{t\in G}|G|e_0(t)\,I_1(z)(y\,\widetilde{ts}),
 \]
@@ -241,14 +241,14 @@
 \]
 张成分歧源空间 $S$。
 \end{chatAproposition}
-\begin{proof}
+\begin{proof}\leavevmode\hypertarget{proof:A:short}{}
 对固定的生成元 $\phi=R\psi$，每个 $\sigma$ 均固定 $c_B\in\mathbb Q_{>0}$。提升的线性性及类范数平方的齐次性给出 $N_\sigma(P_s\phi)=c_B^2 N_\sigma(Q_s z_\phi)$。由 \eqref{A:proj} 和 \eqref{A:floor}，指数的上界为
 \begin{align}
  x^{99}+B_1+2\log c_B
  &\le x^{99}+H-m\Tot_D+2\mathfrak g+2U+2(-\mathfrak g+U+b)\notag\\
  &=H-m\Tot_D+x^{99}+4U+2b.\label{A:normalize}
 \end{align}
-对最后的大小比较，容许性不等式 $10^6\log x\le\log x_1$ 和 $10^6\log x_1\le L$ 给出 $x^{99}\le b$。又有 $b\le fa$ 与 $L\ge128$，故 $x^{99}+4U+2b\le fa(3+4L^3)\le faL^4=V$。此界对所选生成元的每个平移和共轭均成立。引理~\ref{A:ram} 给出其整性，并说明当 $\psi$ 遍历 $\mathcal V_0$ 时这些形式张成所需空间。
+对最后的大小比较，容许性不等式 $10^6\log x\le\log x_1$ 和 $10^6\log x_1\le L$ 给出 $x^{99}\le b$。又有 $b\le fa$ 与 $L\ge128$，故 $x^{99}+4U+2b\le fa(3+4L^3)\le faL^4=V$。此界对所选生成元的每个平移和共轭均成立。\statementref{引理}{A:ram} 给出其整性，并说明当 $\psi$ 遍历 $\mathcal V_0$ 时这些形式张成所需空间。
 \end{proof}
 \subsection{使每个与水平互素的扭曲都获得增益的模}\label{A:local} 固定 $p$ 以及位于 $p$ 上方的 $\iota$。用 $M_\iota$ 表示 $X$ 中整形式的模。本小节中，$v_\iota(F)\ge t$ 意指 $F$ 的移动 Weyl 规范在每个有限阿代尔自变量处都至多为 $p^{-t}$。扭曲 $\vartheta$ 的水平的范数为 $Q_\vartheta$。记
 \[
@@ -294,9 +294,9 @@
  F(\varpi z)=W(z)\exp\left(\frac{\varpi^{p+1}}{p}
           \sum_{e,j} a_{ej}\Gamma_e^{p^j}\right),
 \]
-其中 $W$ 与 $a_{ej}$ 为整。在惰性情形中，各指数均为奇数；在分歧情形中，指数包含零。分解真空级数可得若干 CM theta 因子之积乘以一个整级数。用周期因子作整缩放后，这些因子的正规形仍然成立。对次数为 $B$ 的导数，在矩阵每一列作带权方向变换：凡配对的两项中有一项触及被删去的高度一的列，两项的行权荷就至少有一个为正。这使相应耦合项在次数不超过 $B$ 的范围内能被局部素元整除。于是缩放后的级数在次数 $B$ 上有整系数。反向应用链式法则所付的代价等于填充中各元素的权荷之和。在导数展开中，耦合 $\tau'$ 处的一个变量会消耗 $\tau$ 处的 $p^e$ 次幂。子式的乘积保证上述行列约束。带权单项式估计扣去允许配对的幂次，对剩余阶乘使用 $\operatorname{ord}_p(t!)=(t-s_p(t))/(p-1)$，其中 $s_p(t)$ 为 $p$ 进制数位和。对数项正由此产生。附录~\ref{sec:jets} 从单条曲线的 弗罗贝尼乌斯级数（Frobenius series）、其整周期缩放以及移动真空态的分解出发，证明了带权标架及系数方面的推论。在 $p=d$ 处，零步配对项须扣除一项修正，每处的贡献至多为 $\tfrac12(3a/(dm))\le2a/(dm)$，已计入上述第二份 $2fu$ 余量。式~\eqref{A:collision} 使用这些结果在移动真空态中删去指定列后的版本。
+其中 $W$ 与 $a_{ej}$ 为整。在惰性情形中，各指数均为奇数；在分歧情形中，指数包含零。分解真空级数可得若干 CM theta 因子之积乘以一个整级数。用周期因子作整缩放后，这些因子的正规形仍然成立。对次数为 $B$ 的导数，在矩阵每一列作带权方向变换：凡配对的两项中有一项触及被删去的高度一的列，两项的行权荷就至少有一个为正。这使相应耦合项在次数不超过 $B$ 的范围内能被局部素元整除。于是缩放后的级数在次数 $B$ 上有整系数。反向应用链式法则所付的代价等于填充中各元素的权荷之和。在导数展开中，耦合 $\tau'$ 处的一个变量会消耗 $\tau$ 处的 $p^e$ 次幂。子式的乘积保证上述行列约束。带权单项式估计扣去允许配对的幂次，对剩余阶乘使用 $\operatorname{ord}_p(t!)=(t-s_p(t))/(p-1)$，其中 $s_p(t)$ 为 $p$ 进制数位和。对数项正由此产生。\statementref{附录}{sec:jets} 从单条曲线的 弗罗贝尼乌斯级数（Frobenius series）、其整周期缩放以及移动真空态的分解出发，证明了带权标架及系数方面的推论。在 $p=d$ 处，零步配对项须扣除一项修正，每处的贡献至多为 $\tfrac12(3a/(dm))\le2a/(dm)$，已计入上述第二份 $2fu$ 余量。式~\eqref{A:collision} 使用这些结果在移动真空态中删去指定列后的版本。
 
-\begin{proof}[引理~\ref{A:clear} 的证明]
+\begin{proof}[\statementref{引理}{A:clear} 的证明]\leavevmode\hypertarget{proof:A:clear}{}
 分四种情形。在 $N$ 以外，将拼接数据展开为弱链数据。各系数在 $p\nmid Q_\vartheta$ 处为整。可先分别估计每一条平移链，再取各规范的最大值。逐步界通过相乘传递，且在 $N$ 以外，限制到 $Y_m$ 保持此界。
 
 \emph{在 $\mathcal P\cup\{N\}$ 以外} 此时 $p\ne d$ 且 $\gamma_p=0$。在每一步，标准数据的规范乘数以 $|\overline\pi_M|_p/|\overline\pi_M d|_p=1$ 的某次幂为界。取 $S_\iota=M_\iota$ 和 $j=0$。
@@ -332,7 +332,7 @@
  m\sum_{w\in\Lambda}\{12A_w/(mp)+\theta j_p\}
  \le 14fa/p+1/m\le h_p.
 \]
-这就证明了所述的余长度。为得到上式对 $c_{\rm div}$ 的估计，使用 $P_0\ge p$、$P_0^{2r}\ge mp$、$mr^2\le k$。花括号中的两项各至多为 $1/(mp)$。为更精确地说明中间配对所需的条件，取 $w_0^2=p$，设 $c_0'$ 为秩 $k$ 的多项式系数指数，并取精度 $w_0^{5\nu c_0'}$。模这一精度，边平均算子在配对中的作用为 $p^{\nu c_0'}$。可能出现的剩余缺陷组成的空间，其维数乘以准抛物子群陪集数，至多为单项式数目的 $(1+\theta)$ 倍。原点处的基提供了第一份单项式数，剩下的额外生成元比例至多为 $\theta$。第~\ref{A:edgecalc} 节给出低缺陷计数和平均论证，并指出边分解仍需的格点和局部表示估计。
+这就证明了所述的余长度。为得到上式对 $c_{\rm div}$ 的估计，使用 $P_0\ge p$、$P_0^{2r}\ge mp$、$mr^2\le k$。花括号中的两项各至多为 $1/(mp)$。为更精确地说明中间配对所需的条件，取 $w_0^2=p$，设 $c_0'$ 为秩 $k$ 的多项式系数指数，并取精度 $w_0^{5\nu c_0'}$。模这一精度，边平均算子在配对中的作用为 $p^{\nu c_0'}$。可能出现的剩余缺陷组成的空间，其维数乘以准抛物子群陪集数，至多为单项式数目的 $(1+\theta)$ 倍。原点处的基提供了第一份单项式数，剩下的额外生成元比例至多为 $\theta$。\sectionref{A:edgecalc}给出低缺陷计数和平均论证，并指出边分解仍需的格点和局部表示估计。
 
 \emph{水平素数 $N$} 此时 $\gamma_N=0$。用 $\delta_0$ 表示平移的对角源格，用 $U_N$ 表示称作上移算子的平移之和。取 $S_\iota$ 为那些在 $U_N^{m/2}$ 下的像在 $\delta_0$ 处为整的源形式。若 $d_*$ 为最后一个坐标的次数对各系数基向量和各类的总和，则由坐标的对称性有 $k d_*\le d_X fa$。从平移格的对偶换到平移格，代价至多为 $d_*$。事实上，对角缩放将每个单项式乘以 $N$ 的相应末坐标次幂，故行列式指数是这些次数之和。上移算子将平移模型中的整形式映入平移格的对偶。依次拉回换格的界。初始换格与 $m/2$ 份后续换格的总代价至多为 $(1+m/2)d_*\le mfb d_X$。在分歧输入上，将链两两拼接，会以平移格上的 $U_N^{m/2}v$ 代替原输入，并引入一个规范至多为 $N^{mfb}$ 的标量。每次直接提升使平移规范至多增加 $N^{fb}$。最后的限制将末端平移界转化为通常的目标规范界。总损失至多为 $2mfb$，如所需。具体地，每对直接步骤均来自将拼接核按本原末列数据展开。共同的奇数秩处的两个对角平移的指数相反，因而相消。对本原向量求和留下它们的整数基数。将所得上移算子移至输入端，会产生此前各步的交换标量之积。因此，对第 $i$ 对，所得标量是拼接标量、一个非负整数和步骤 $0,\ldots,2i+1$ 的交换因子三者之积。这一对的拼接标量的规范至多为 $N^{2fb}$，所有交换因子的规范至多为一。对 $m/2$ 对相乘，得到对标量的 $N^{mfb}$ 和对输入的 $U_N^{m/2}$。本原列恒等式需要源形式的分歧性。这一迭代依赖单对的局部 Weil 作用及其标量估计。
 
@@ -346,10 +346,10 @@
 
 \subsection{对所有容许扭曲共用一个矩阵}\label{A:indexsec} 采用 \eqref{sz:index} 的量词。局部矩阵作用于原族的指标集，同一组整行必须适用于每个容许的 $m$ 重扭曲，其水平范数与 $p$ 互素。
 
-\begin{chatAproposition}[定理 A(b)（Theorem A(b)）]\label{A:index} 假设 $\mathsf A_{\rm loc}$ 成立。对每个有限的平移集 $t$，满足 $g_i\in t$ 与 $\phi_i\in\mathcal I$ 的任意 $y_i=P_{g_i}\phi_i$ 族均满足 $\operatorname{IndexLe}(y,2|t|d_SU)$。
+\begin{chatAproposition}[定理 A(b)（Theorem A(b)）]\label{A:index} 假设 $\mathsf A_{\rm loc}$ 成立。对每个有限的平移集 $t$，满足 $g_i\in t$ 与 $\phi_i\in\mathcal I$ 的任意 $y_i=P_{g_i}\phi_i$ 族均满足 $\hyperref[def:indexle]{\operatorname{IndexLe}(y,2|t|d_SU)}$。
 \end{chatAproposition}
-\begin{proof}
-固定 $p,\iota$。将引理~\ref{A:clear} 限制到 $M_\iota\cap S$，再由 \eqref{A:budget}，可知公共误差见证存在。取 $c_B$ 中选定的那个见证 $e_p$，并取相应的分歧清除模。将其清除性质应用到属于同一平移 $g$ 的原像上。相应矩阵的行列式赋值至多为 $d_Xe_p$。每个清除后的源行 $v$ 仍为分歧的。对每个容许扭曲选取相应的跷跷板数据。$z_v$ 的链具有至少为 $\gamma_p-e_p$ 的赋值，且 $|c_B|_p=p^{\lfloor\gamma_p-e_p\rfloor}$。因此缩放后的链对所有这些扭曲均为整。在 $\mathcal P\cup\{N\}$ 以外的素数处，同一公式成立，其中指数为零。
+\begin{proof}\leavevmode\hypertarget{proof:A:index}{}
+固定 $p,\iota$。将\statementref{引理}{A:clear} 限制到 $M_\iota\cap S$，再由 \eqref{A:budget}，可知公共误差见证存在。取 $c_B$ 中选定的那个见证 $e_p$，并取相应的分歧清除模。将其清除性质应用到属于同一平移 $g$ 的原像上。相应矩阵的行列式赋值至多为 $d_Xe_p$。每个清除后的源行 $v$ 仍为分歧的。对每个容许扭曲选取相应的跷跷板数据。$z_v$ 的链具有至少为 $\gamma_p-e_p$ 的赋值，且 $|c_B|_p=p^{\lfloor\gamma_p-e_p\rfloor}$。因此缩放后的链对所有这些扭曲均为整。在 $\mathcal P\cup\{N\}$ 以外的素数处，同一公式成立，其中指数为零。
 
 投影与平移保持这一性质。事实上，有限群的特征标公式将每个 $|G|e_0(t')$ 写成特征标值乘以整数维数之和，故它是代数整数。提升后第一块的平移保持取值的整性，其整倍数之和因而仍属于格。由线性性，对此 $g$，$y_i$ 的每个清除后的行在每个容许提升下均为整。为每个指标选取一个见证 $g_i$，以此分组，将非空部分的矩阵置于分块对角线上。行列式赋值相加。因此 $\delta_p=|t|d_X e_p$ 同时适用于 $p$ 上方的所有 $\iota$。由所选见证的预算及 \eqref{A:dimension}，它的总对数代价至多为 $2|t|d_SU$。对空族，取行列式 $1$。
 \end{proof}

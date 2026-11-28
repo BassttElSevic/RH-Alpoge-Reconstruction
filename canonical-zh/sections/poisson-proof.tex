@@ -4,7 +4,7 @@
  \xi(y)=\big((2\pi i\,v(y)/(r_v v(\omega)))_v,(y)_w\big),\qquad y\in\mathcal O_{E,\Sigma}.
 \]
 该对偶特征标的阿基米德因子为 $\exp(2\pi i\sum_v2\operatorname{Re}(v(y)z_v/(r_vv(\omega))))$。记关于该特征标的积分为 $\widehat F(\xi(y))$。
-\begin{lemma}
+\begin{lemma}\label{zh:poisson-proof-1}
 假设 $F\ge0$ 在 $X_\Sigma$ 上可积，且在有限集 $V\subset\mathcal O_{E,\Sigma}$ 的点 $\iota_r(t)$ 处下半连续。若 $\sum_{y\ne0}|\widehat F(\xi(y))|\le L$，其中 $y$ 遍历 $\mathcal O_{E,\Sigma}$，则
 \[
  \sum_{t\in V}F(\iota_r(t))
@@ -12,7 +12,7 @@
  \left(\int_{X_\Sigma}F+L\right).
 \]
 \end{lemma}
-\begin{proof}
+\begin{proof}\leavevmode\hypertarget{proof:zh:poisson-proof-1}{}
 缩放之前，对角嵌入的 $\Sigma$ 整数构成一个格。事实上，由分式理想的\namedresult{crt}{中国剩余定理（Chinese remainder theorem）}，$\mathcal O_{E,\Sigma}$ 给出 $\prod_{w\in \Sigma} E_w/\mathcal O_w$ 的每个陪集的代表，而阿基米德坐标上的余格为 $\mathcal O_E$。因此缩放后其余体积为 $v_L=2^{-f}\sqrt{|\operatorname{disc}E|}\prod_vr_v^2$。所列特征标给出其全部对偶，因为在标准阿代尔配对下，对角嵌入的 $E$ 的零化子为 $E$。在 $\Sigma$ 之外的整分量上平均后仍保留的特征标，由 $y/\omega$ 标记，其中 $y$ 在 $\Sigma$ 外为整，这是因为 $\mathcal O_w$ 的迹对偶为逆差理想。阿基米德伸缩将其频率除以 $r_v$。在以缩放后的格为模的商上，将 $F$ 的非负平移求和，得到周期化函数。由 \namedresult{tonelli}{托内利定理（Tonelli's theorem）}，它是可积的周期函数。在商上使用归一化的概率测度时，其 Fourier 系数为 $v_L^{-1}\widehat F(\xi(y))$（特征标下标的符号依约定而定）。绝对可和性给出连续的 Fourier 级数 $S$，它几乎处处等于该周期化函数，且 $S(0)\le v_L^{-1}(\int F+L)$。对每个 $\varepsilon>0$，由有限个点处的下半连续性，存在零点的一个邻域，使 $\sum_{t\in V} F(x+\iota_r(t))\ge\sum_{t\in V} F(\iota_r(t))-\varepsilon$。在该邻域内，这个有限和不超过周期化函数。任意小的零点邻域都含有该函数与 $S$ 相等的点，因为两者几乎处处相等。再由零点处的连续性即得所述不等式。
 \end{proof}
 取 $r_v=t_{va}$ 即得精确因子 $P_a$。前述频率估计的尺度参数为 $\lambda_v=2\pi i/v(\omega)$，在拟合归一化下，其模的倒数等于 $g_v/M$。因此，对可积非负且在采样点下半连续的密度，只要局部 \namedresult{fourier}{傅里叶变换（Fourier transform）}的绝对值被前述优函数乘以 $(\sum_p w_i(p))^2$ 控制，就可推出筛法的第 1 项。

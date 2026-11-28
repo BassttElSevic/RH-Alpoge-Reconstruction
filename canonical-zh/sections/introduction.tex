@@ -3,22 +3,22 @@ Alpöge 将这一构造追溯到 \namedresult{stepanov}{斯捷潘诺夫方法（
 
 固定狄利克雷特征标 \(\chi\)，设 \(L(\rho,\chi)=0\)，其中 \(1/2<\Re\rho<1\)。对数导数在 \(\rho\) 处有极点，但相应素数和的系数符号不定。行列式以非负权 \(1-(n/d)\) 计数素数幂 \(n\equiv1\pmod{q_0}\)，其中 \(d\) 为辅助素数，\((n/d)\) 为 勒让德符号（Legendre symbol）。由特征标正交性，相应狄利克雷级数可写成若干对数导数之差的和。二次扭曲的零点可能抵消 \(\rho\) 处的贡献。为排除这种抵消，我们先固定 \(\rho\)，再选择 \(d\)。
 
-设 \(q_0\) 为 \(18480\) 的正整数倍，\(d\) 为满足 \(d\equiv q_0/2-1\pmod{q_0}\) 的素数。称 \((q_0,d)\) 为一对许可参数。对主截断点为 \(x\) 的一组容许数据 \(D\)（第~\ref{sz:setup} 节），以 \(m\) 表示其提升链的长度，\(b\) 表示其整数权，\(f\) 表示其 CM 域的无穷处个数。置 \(a=xb\)，并以 \(\Tot_D\) 表示式~\eqref{eq:total} 定义的带符号的超额量。所需的行列式估计为
+设 \(q_0\) 为 \(18480\) 的正整数倍，\(d\) 为满足 \(d\equiv q_0/2-1\pmod{q_0}\) 的素数。称 \((q_0,d)\) 为一对许可参数。对主截断点为 \(x\) 的一组容许数据 \(D\)（\sectionref{sz:setup}），以 \(m\) 表示其提升链的长度，\(b\) 表示其整数权，\(f\) 表示其 CM 域的无穷处个数。置 \(a=xb\)，并以 \(\Tot_D\) 表示式~\eqref{eq:total} 定义的带符号的超额量。所需的行列式估计为
 \begin{equation}
 m\Tot_D\le fa(\log b)^5. \tag{D}\label{eq:det}
 \end{equation}
 
 \begin{scalehypothesis}[每个主截断点上的行列式界（Determinant bound at each primary cutoff）]\label{hyp:scale}
-对每对许可参数 \((q_0,d)\) 和每个 \(0<\eta<1/100\)，存在 \(X_0=X_0(q_0,d,\eta)\)，使得对每个整数 \(x\ge X_0\)，定理~\ref{thm:p1-data} 在该 \(x\) 和 \(\eta\) 下所构造的族中，至少有一组数据满足式~\eqref{eq:det}。
+对每对许可参数 \((q_0,d)\) 和每个 \(0<\eta<1/100\)，存在 \(X_0=X_0(q_0,d,\eta)\)，使得对每个整数 \(x\ge X_0\)，\statementref{定理}{thm:p1-data} 在该 \(x\) 和 \(\eta\) 下所构造的族中，至少有一组数据满足式~\eqref{eq:det}。
 \end{scalehypothesis}
 
 \begin{theorem}[解析推论（Analytic implication）]\label{thm:main}
-设假设~\ref{hyp:scale} 成立。对每个正模数 \(q\) 及每个狄利克雷特征标 \(\chi\bmod q\)，除主特征标在 \(1\) 处的极点外，\(L(s,\chi)\) 在 \(\Re s>1/2\) 内处处非零。位于 \(0<\Re s<1\) 内的每个零点的实部均为 \(1/2\)。\(\zeta(s)\) 除负偶整数外的每个零点的实部均为 \(1/2\)。
+设\statementref{假设}{hyp:scale} 成立。对每个正模数 \(q\) 及每个狄利克雷特征标 \(\chi\bmod q\)，除主特征标在 \(1\) 处的极点外，\(L(s,\chi)\) 在 \(\Re s>1/2\) 内处处非零。位于 \(0<\Re s<1\) 内的每个零点的实部均为 \(1/2\)。\(\zeta(s)\) 除负偶整数外的每个零点的实部均为 \(1/2\)。
 \end{theorem}
 
-由命题~\ref{prop:count}，带符号的超额量包含主截断点 \(x\) 处的一个平滑余项，以及次截断点 \(x_1\) 处的两个平滑余项，后两项的模数分别为 \(q_0\) 和 \(1\)。\namedresult{pnt-ap}{算术级数中的素数定理（prime number theorem for arithmetic progressions）}控制次截断点处的余项。在主截断点处，除以 \(m\ge\sqrt{x}\) 即得单侧界。为 \(\rho\) 选出的素数 \(d\) 也使实轴上的留数具有 \namedresult{landau}{朗道定理（Landau's theorem）}所需的符号~\cite{MV,widder}。下限 \(X_0\) 可以依赖于这个 \(d\)，因此论证无须关于 \(\rho\) 的高度的一致估计。反过来，若 GRH 成立，则固定 \((q_0,d,\eta)\) 后，对一切充分大的截断点，所构造尺度上的每组容许数据都满足 \(m|\Tot_D|\le fa(\log b)^5\)（推论~\ref{cor:scale-equivalence}）。
+由\statementref{命题}{prop:count}，带符号的超额量包含主截断点 \(x\) 处的一个平滑余项，以及次截断点 \(x_1\) 处的两个平滑余项，后两项的模数分别为 \(q_0\) 和 \(1\)。\namedresult{pnt-ap}{算术级数中的素数定理（prime number theorem for arithmetic progressions）}控制次截断点处的余项。在主截断点处，除以 \(m\ge\sqrt{x}\) 即得单侧界。为 \(\rho\) 选出的素数 \(d\) 也使实轴上的留数具有 \namedresult{landau}{朗道定理（Landau's theorem）}所需的符号~\cite{MV,widder}。下限 \(X_0\) 可以依赖于这个 \(d\)，因此论证无须关于 \(\rho\) 的高度的一致估计。反过来，若 GRH 成立，则固定 \((q_0,d,\eta)\) 后，对一切充分大的截断点，所构造尺度上的每组容许数据都满足 \(m|\Tot_D|\le fa(\log b)^5\)（\statementref{推论}{cor:scale-equivalence}）。
 
-为了用算术方法得到式~\eqref{eq:det}，我们从短整形式的平移中选出一个线性无关族。这个族的行列式上、下界中含有相同的高度主项。在第~\ref{A:section}、\ref{B:frontier}、\ref{c3:frontier} 节的假设下，定理~\ref{sz:conclusion} 将其消去。若在每个所需的截断点，都能找到同一组数据同时满足全部这些假设，则由推论~\ref{cor:construction-grh} 得到假设~\ref{hyp:scale}。附录~\ref{sz:register} 列出了尚作为假设使用的估计。
+为了用算术方法得到式~\eqref{eq:det}，我们从短整形式的平移中选出一个线性无关族。这个族的行列式上、下界中含有相同的高度主项。在第~\ref{A:section}、\ref{B:frontier}、\ref{c3:frontier} 节的假设下，\statementref{定理}{sz:conclusion} 将其消去。若在每个所需的截断点，都能找到同一组数据同时满足全部这些假设，则由\statementref{推论}{cor:construction-grh} 得到\statementref{假设}{hyp:scale}。\statementref{附录}{sz:register} 列出了尚作为假设使用的估计。
 
-将所选族补全为基的代价决定了其两个矩估计所需的精度。在辅助列的界和命题~\ref{prop:weakerprecision} 的其余假设下，当 \(A>202/\eta\) 时，同一映射的两个归一化误差达到 \(b^{-1}(\log b)^{-A}\) 的量级便已足够。
-第~\ref{sec:unitrow-frame} 至~\ref{sec:other-witnesses} 节构造了标架，并在三种素数分解情形中分别从归一化的曲线恒等式导出局部 Taylor 见证。第~\ref{sec:odd-cocycles-reduction} 节给出一个整数，用以一致控制各扭点层次上的奇次 泰特扭曲余循环（Tate-twisted cocycle）。同时构造扭曲 塞尔默多项式（Selmer polynomial）时，先固定表示、其标量惯性作用及其局部条件，再选辅助素数（第~\ref{sec:selmer-polynomial-descent}、\ref{sec:terminal-selmer} 节）。对 θ 提升的 赫克组成因子（Hecke constituent）验证这些性质，仍是第~\ref{c3:frontier} 节假设 R 的一部分。
+将所选族补全为基的代价决定了其两个矩估计所需的精度。在辅助列的界和\statementref{命题}{prop:weakerprecision} 的其余假设下，当 \(A>202/\eta\) 时，同一映射的两个归一化误差达到 \(b^{-1}(\log b)^{-A}\) 的量级便已足够。
+第~\ref{sec:unitrow-frame} 至~\ref{sec:other-witnesses} 节构造了标架，并在三种素数分解情形中分别从归一化的曲线恒等式导出局部 Taylor 见证。\sectionref{sec:odd-cocycles-reduction}给出一个整数，用以一致控制各扭点层次上的奇次 泰特扭曲余循环（Tate-twisted cocycle）。同时构造扭曲 塞尔默多项式（Selmer polynomial）时，先固定表示、其标量惯性作用及其局部条件，再选辅助素数（第~\ref{sec:selmer-polynomial-descent}、\ref{sec:terminal-selmer} 节）。对 θ 提升的 赫克组成因子（Hecke constituent）验证这些性质，仍是\sectionref{c3:frontier}假设 R 的一部分。

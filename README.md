@@ -2,7 +2,7 @@
 
 **简体中文译稿** · [阅读中文版 PDF](canonical-zh/main.pdf) · [LaTeX 源码](canonical-zh/main.tex) · [翻译大纲](canonical-zh/翻译大纲.md)
 
-本分支翻译 Jimmie Adriazola 的 2026 年 11 月 26 日工作稿（[英文原版，117 页](canonical/main.pdf)）。定理与方法按中英文命名，编号与底本一致。在 PDF 中点击名称可查阅中文释义，也可从「本文主要结论导读」直接跳到对应陈述。译稿可在 `canonical-zh/` 内运行 `tectonic main.tex` 编译。
+本分支翻译 Jimmie Adriazola 的 2026 年 11 月 26 日工作稿（[英文原版，117 页](canonical/main.pdf)）。定理与方法按中英文命名，编号与底本一致。PDF 中的墨绿色标题可跳到导读、证明或释义，正文中的定理、章节和公式引用可跳到对应位置。译稿可在 `canonical-zh/` 内运行 `tectonic main.tex` 编译。
 
 The purpose of this repository is to provide a human-readable reconstruction of the proof of the Riemann hypothesis in Alpöge and Claude's Lean archive. Given how quickly this has all developed and how I am not a number theorist, I cannot guarantee that everything in this repository is correct. All priority of the results belongs to Levent and Claude. I have learned a lot during this process and continue to do so.
 

@@ -1,4 +1,4 @@
-\section{数据、带符号和与格的两个界}\label{sz:setup} 设 $q_0$ 是 $18480$ 的正倍数，$d\equiv q_0/2-1\pmod{q_0}$ 是素数，记 $P=(q_0,d)$。以下条件规定了 $P$ 的一组容许数据 $D$。定理~\ref{thm:p1-data} 对每个充分大的整数长度都构造出这样的数据。有关形式和提升的构造假设将对每组数据分别施加。
+\section{数据、带符号和与格的两个界}\label{sz:setup} 设 $q_0$ 是 $18480$ 的正倍数，$d\equiv q_0/2-1\pmod{q_0}$ 是素数，记 $P=(q_0,d)$。以下条件规定了 $P$ 的一组容许数据 $D$。\statementref{定理}{thm:p1-data} 对每个充分大的整数长度都构造出这样的数据。有关形式和提升的构造假设将对每组数据分别施加。
 
 \paragraph{尺度与素位}
 正整数 $x,x_1,b$ 的对数满足
@@ -33,12 +33,12 @@
 \[
  P_g=c_B c_{\rm ss}^{-1}|G|\,e_0\rho(g)\Pi|_S,\qquad g\in G .
 \]
-跷跷板恒等式给出公共单位元 $c_{\rm ss}$，第~\ref{A:section} 节的局部整除界确定正有理数 $c_B$。由中心性有 $P_g=\rho(g)P_1$。在每个无穷处，$Y_0$ 的符号为 $(r-m/2,m/2)$：除 $k$ 个正方向以外，长度为 $m-1$ 的初始串还贡献 $m/2-1$ 对双曲方向和一条负的中心直线。沿链 $\Theta_\xi$ 进行 $m$ 次提升，它的好形式成为正定末端空间 $Y_m$ 上的代数形式。
+跷跷板恒等式给出公共单位元 $c_{\rm ss}$，\sectionref{A:section}的局部整除界确定正有理数 $c_B$。由中心性有 $P_g=\rho(g)P_1$。在每个无穷处，$Y_0$ 的符号为 $(r-m/2,m/2)$：除 $k$ 个正方向以外，长度为 $m-1$ 的初始串还贡献 $m/2-1$ 对双曲方向和一条负的中心直线。沿链 $\Theta_\xi$ 进行 $m$ 次提升，它的好形式成为正定末端空间 $Y_m$ 上的代数形式。
 
 一个 $m$ 重扭曲 $\xi$ 是 $U(1)$ 的权零驯分歧自守特征标，其容许的有限支集与共轭支集不交，且其范数与 $MN$ 互素。每个满足 $1\le j\le m$ 的幂 $\xi^j$ 在支集的每个素位上都有非平凡的驯分歧特征标。设 $N_\xi$ 为支集上各剩余域范数之积。当 $p\nmid N_\xi$ 时，称该扭曲在 $p$ 处容许。支集为空的平凡扭曲记作 $1$。对一个同构 $\iota:\mathbb C\simeq\overline{\mathbb Q}_p$，记 $|z|_\iota=|\iota z|_p$，其中 $|p|_p=p^{-1}$ 且 $O_\iota=\{z:|z|_\iota\le1\}$。代数形式的整性是指其每个阿代尔值经有限处局部作用的逆变换后均落入整 外尔模（Weyl module）。用 $\mathcal I\subset S$ 表示对每个 $p,\iota$ 均为整的源形式，用 $\mathcal L_{\xi,\iota}$ 表示链末端的相应模。
 
 \paragraph{指数与余体积平方}
-对 $Y_T$ 中的有指标有限族 $y=(y_i)$，断言 $\operatorname{IndexLe}(y,\Delta)$ 中的量词按如下顺序排列。存在一组数 $e_p\ge0$，使每个有限素数集 $F$ 均满足 $\sum_{p\in F}e_p\log p\le\Delta$。对每个素数 $p$ 和其上方的每个 $\iota$，都存在一个以 $y$ 的指标集为行列指标、系数在 $O_\iota$ 中的方阵 $u_\iota$，满足
+\phantomsection\label{def:indexle}对 $Y_T$ 中的有指标有限族 $y=(y_i)$，断言 $\operatorname{IndexLe}(y,\Delta)$ 中的量词按如下顺序排列。存在一组数 $e_p\ge0$，使每个有限素数集 $F$ 均满足 $\sum_{p\in F}e_p\log p\le\Delta$。对每个素数 $p$ 和其上方的每个 $\iota$，都存在一个以 $y$ 的指标集为行列指标、系数在 $O_\iota$ 中的方阵 $u_\iota$，满足
 \begin{equation}\label{sz:index}
  |\det u_\iota|_\iota\ge p^{-e_p},\qquad
  \Theta_\xi\!\left(\sum_j (u_\iota)_{ij}y_j\right)\in\mathcal L_{\xi,\iota}
@@ -55,4 +55,4 @@
 在对坐标施行作用\emph{之后}才形成格拉姆矩阵，因此对每个域自同构它均半正定。即使 $G_{\rm cl}$ 是有理矩阵，此顺序也至关重要，因为任意 $\sigma$ 未必与复共轭可交换。
 
 \paragraph{结论及其依赖条件}
-固定一组容许数据 $D$，第~\ref{A:section}、\ref{B:frontier} 和 \ref{c3:frontier} 节的假设推出逐点行列式估计 \eqref{eq:det}。\hyperref[A:main]{定理 A（Theorem A）} 与 \hyperref[B:statement]{定理 B（Theorem B）} 给出一个线性无关族，其余体积平方较小且指数可控。\hyperref[c3:statement]{定理 C（Theorem C）} 应用于同一个族。第~\ref{sz:comparison} 节由此导出所需估计，并说明假设~\ref{hyp:scale} 所需的量词。附录~\ref{sz:register} 列出构造中仍列为假设的步骤。
+固定一组容许数据 $D$，第~\ref{A:section}、\ref{B:frontier} 和 \ref{c3:frontier} 节的假设推出逐点行列式估计 \eqref{eq:det}。\hyperref[A:main]{定理 A（Theorem A）} 与 \hyperref[B:statement]{定理 B（Theorem B）} 给出一个线性无关族，其余体积平方较小且指数可控。\hyperref[c3:statement]{定理 C（Theorem C）} 应用于同一个族。\sectionref{sz:comparison}由此导出所需估计，并说明\statementref{假设}{hyp:scale} 所需的量词。\statementref{附录}{sz:register} 列出构造中仍列为假设的步骤。

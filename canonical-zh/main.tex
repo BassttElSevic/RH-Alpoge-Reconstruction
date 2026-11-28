@@ -10,9 +10,12 @@
 \definecolor{accent}{HTML}{355B61}
 \definecolor{glossarygreen}{HTML}{14563C}
 \definecolor{webblue}{HTML}{164BB3}
-\usepackage[bookmarksnumbered,hypertexnames=false,colorlinks=true,linkcolor=black,citecolor=accent,urlcolor=webblue,pdfencoding=auto]{hyperref}
+\usepackage[bookmarksnumbered,hypertexnames=false,colorlinks=true,linkcolor=glossarygreen,citecolor=accent,urlcolor=webblue,pdfencoding=auto]{hyperref}
 \usepackage{bookmark}
 \DeclareRobustCommand{\namedresult}[2]{\hyperlink{concept:#1}{\textcolor{glossarygreen}{#2}}}
+\newcommand{\statementref}[2]{\hyperref[#2]{#1~\ref*{#2}}}
+\newcommand{\sectionref}[1]{\hyperref[#1]{第~\ref*{#1}~节}}
+\renewcommand{\eqref}[1]{\hyperref[#1]{\textup{(\ref*{#1})}}}
 \pdfstringdefDisableCommands{\def\namedresult#1#2{#2}}
 \hypersetup{pdftitle={Alpöge 与 Claude 关于黎曼猜想的论证（简体中文译稿）},pdfauthor={Jimmie Adriazola},pdfsubject={从行列式判据到狄利克雷广义黎曼猜想的条件性归约}}
 \pagestyle{fancy}\fancyhf{}
@@ -34,14 +37,21 @@
 \setlength{\emergencystretch}{2em}
 \setcounter{tocdepth}{1}
 \setcounter{secnumdepth}{2}
+\input{resultlinks}
 \makeatletter
+% For consecutive bounds combined later in the proof, the printed equation tag
+% also links back to the substitution that uses both bounds.
+\newenvironment{equationwithuse}[1]{%
+  \let\unlinkedtagform@\tagform@
+  \def\tagform@##1{\hyperlink{#1}{\unlinkedtagform@{##1}}}%
+  \begin{equation}}{\end{equation}}
 \def\zhkind#1#2{\expandafter\def\csname thmen@#1\endcsname{#2}}
 \zhkind{theorem}{Theorem}\zhkind{lemma}{Lemma}\zhkind{proposition}{Proposition}
 \zhkind{corollary}{Corollary}\zhkind{scalehypothesis}{Hypothesis}
 \zhkind{chatAtheorem}{Theorem}\zhkind{chatAlemma}{Lemma}\zhkind{chatAproposition}{Proposition}
 \newtheoremstyle{bilingual}{.9\baselineskip}{.55\baselineskip}{\normalfont}{0pt}{\bfseries}{}{\newline}
-  {\parbox[t]{.99\linewidth}{\raggedright\strut\thmname{#1}\thmnumber{ #2}\quad
-   \ifstrempty{#3}{\normalfont（\textit{\csname thmen@\@currenvir\endcsname~#2}）}{#3}\strut}}
+  {\parbox[t]{.99\linewidth}{\raggedright\strut\linkedstatementhead{#2}{\thmname{#1}\thmnumber{ #2}\quad
+   \ifstrempty{#3}{\normalfont（\textit{\csname thmen@\@currenvir\endcsname~#2}）}{#3}}\strut}}
 \makeatother
 \theoremstyle{bilingual}
 \newtheorem{theorem}{定理}[section]
@@ -80,9 +90,9 @@
 针对每个假定的位于临界线右侧的零点，Alpöge 选择一个素数 \(d\)，使狄利克雷特征标经 勒让德符号（Legendre symbol） \((\cdot/d)\) 扭曲后，该和的变换在这个零点仍有极点。\namedresult{landau}{朗道定理（Landau's theorem）}排除了这种可能。若临界带内的零点位于临界线左侧，本原狄利克雷 \(L\) 函数的函数方程便将它反射成共轭特征标在右侧的零点。因此，右半平面的无零点性推出广义黎曼猜想（GRH）。本工作稿给出了归约到行列式判据的条件性证明。要证明在每个充分大的截断点，θ 提升所需的算术假设能同时成立，仍需将其余 Lean 论证写成通常的数学证明。
 \end{abstract}
 \noindent{\small\textbf{2020 数学主题分类}\quad 11M26, 11M06, 11G05, 11F27, 11F70, 11F80, 14G40。}\par
-\medskip\noindent{\footnotesize\color{ink}本译稿由 BassttElSevic 的汉化项目使用 Codex 协作翻译。英文底本及作者署名见\href{https://github.com/jimjamzola/RH-Alpoge-Reconstruction/tree/68f45d0/canonical}{原仓库}。中文翻译与排版依 \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0} 许可发布。点击正文中墨绿色的定理或方法名称，可查阅释义。}
+\medskip\noindent{\footnotesize\color{ink}本译稿由 BassttElSevic 的汉化项目使用 Codex 协作翻译。英文底本及作者署名见\href{https://github.com/jimjamzola/RH-Alpoge-Reconstruction/tree/68f45d0/canonical}{原仓库}。中文翻译与排版依 \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0} 许可发布。点击墨绿色的定理标题可读导读、证明或释义。正文中的墨绿色编号可跳到对应的陈述、章节或公式。}
 \input{sections/introduction}
-\clearpage\tableofcontents\clearpage
+\clearpage{\hypersetup{linkcolor=black}\tableofcontents}\clearpage
 \input{keyresults}\clearpage
 \part{从行列式估计到狄利克雷函数的零点}\label{part:analytic}
 \input{sections/analytic}

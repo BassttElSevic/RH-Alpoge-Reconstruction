@@ -1,0 +1,54 @@
+% The heading number comes from the theorem style. Resolve its label after the
+% auxiliary file is loaded so that links also follow later changes in numbering.
+\makeatletter
+\newcommand{\mapstatement}[2]{%
+  \ifcsname r@#1\endcsname
+    \csedef{statementdest@\getrefnumber{#1}}{#2}%
+  \fi}
+\newcommand{\linkedstatementhead}[2]{%
+  \ifcsname statementdest@#1\endcsname
+    \hyperlink{\csuse{statementdest@#1}}{\textcolor{glossarygreen}{#2}}%
+  \else
+    #2%
+  \fi}
+\makeatother
+\DeclareRobustCommand{\guidetitle}[2]{%
+  \hyperlink{guide:#1}{\textcolor{glossarygreen}{#2}}}
+\pdfstringdefDisableCommands{\def\guidetitle#1#2{#2}}
+\AtBeginDocument{%
+  \mapstatement{lem:p1landau}{concept:landau-one-sided}%
+  \mapstatement{A:chainprop}{proof:A:chainprop}%
+  \mapstatement{A:clear}{proof:A:clear}%
+  \mapstatement{A:index}{proof:A:index}%
+  \mapstatement{A:main}{guide:A:main}%
+  \mapstatement{A:ram}{proof:A:ram}%
+  \mapstatement{A:short}{proof:A:short}%
+  \mapstatement{cor:construction-grh}{proof:cor:construction-grh}%
+  \mapstatement{cor:one}{proof:cor:one}%
+  \mapstatement{cor:scale-equivalence}{proof:cor:scale-equivalence}%
+  \mapstatement{hyp:scale}{guide:hyp:scale}%
+  \mapstatement{lem:fitted-primary-character}{proof:lem:fitted-primary-character}%
+  \mapstatement{lem:p1-twist-detect}{proof:lem:p1-twist-detect}%
+  \mapstatement{lem:pair-row-count}{proof:lem:pair-row-count}%
+  \mapstatement{lem:pnt}{proof:lem:pnt}%
+  \mapstatement{lem:selmer-polynomial}{proof:lem:selmer-polynomial}%
+  \mapstatement{lem:selmer-tilt}{proof:lem:selmer-tilt}%
+  \mapstatement{moment:fixed-frame}{proof:moment:fixed-frame}%
+  \mapstatement{prop:count}{proof:prop:count}%
+  \mapstatement{prop:p1-good-twist}{proof:prop:p1-good-twist}%
+  \mapstatement{prop:p1polar}{proof:prop:p1polar}%
+  \mapstatement{prop:selmer-tilt-descent}{proof:prop:selmer-tilt-descent}%
+  \mapstatement{prop:variable-projector-loss}{proof:prop:variable-projector-loss}%
+  \mapstatement{prop:weakerprecision}{proof:prop:weakerprecision}%
+  \mapstatement{sz:conclusion}{guide:sz:conclusion}%
+  \mapstatement{thm:all-y}{proof:thm:all-y}%
+  \mapstatement{thm:main}{guide:thm:main}%
+  \mapstatement{thm:p1-data}{guide:thm:p1-data}%
+  \mapstatement{thm:p1criterion}{proof:thm:p1criterion}%
+  \mapstatement{zh:arch-kernel-1}{proof:zh:arch-kernel-1}%
+  \mapstatement{zh:descent-1}{proof:zh:descent-1}%
+  \mapstatement{zh:kernel-proof-1}{proof:zh:kernel-proof-1}%
+  \mapstatement{zh:kernel-proof-2}{proof:zh:kernel-proof-2}%
+  \mapstatement{zh:localmath-1}{proof:zh:localmath-1}%
+  \mapstatement{zh:poisson-proof-1}{proof:zh:poisson-proof-1}%
+}

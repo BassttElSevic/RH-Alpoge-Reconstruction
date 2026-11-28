@@ -8,14 +8,14 @@
 \[
  \prod_{j=1}^i\left(I_\Sigma(d_j)^{1/2}\prod_v\max\{1,|c_{vj}v(d_j)|^{-1}\}\right)^{n^6}.
 \]
-\begin{lemma}
+\begin{lemma}\label{zh:kernel-proof-1}
 对 $0\le i\le\varrho$ 及每张分量表，有
 \[
  \left(\sum_{p\in A^i}w_i(p)\right)^2
  \le b^{400n^9f}\prod_{a<i}P_a .
 \]
 \end{lemma}
-\begin{proof}
+\begin{proof}\leavevmode\hypertarget{proof:zh:kernel-proof-1}{}
 在该支集上有 $d_j\in\mathcal O_E$ 及 $c_{vj}^{-1}\le N^j\le R$，因而 $|v(d_j)|\le R^2$。由于 $I_\Sigma(d_j)$ 整除 $|N_{E/\mathbb Q}d_j|$，幂 $n^6$ 前的因子至多为
 \[
  \prod_v\max\{|v(d_j)|,c_{vj}^{-1}\}\le R^{2f}.
@@ -30,7 +30,7 @@
 
 \subsection*{对偶频率优函数的求和}
 对在 $\Sigma$ 之外为整的 $y\in E^\times$，将 $I_\Sigma(y)=\prod_{w\in \Sigma}q_w^{v_w(y)}$ 延拓到有理值，并置 $D(y)=N(\{a\in\mathcal O_E:ay\in\mathcal O_E\})$。于是 $D(y)=\prod_{w\in \Sigma}q_w^{\max(0,-v_w(y))}$ 且 $I_\Sigma(y)\le |N_{E/\mathbb Q}y|$。对 $d\ge0$ 置 $h_d(s)=s^d\min(1,s)^6$。
-\begin{lemma}
+\begin{lemma}\label{zh:kernel-proof-2}
 假设 $c_v\in\mathbb C^\times$、$|c_v|^{-1}\le x_v\le B$ 和 $B\ge1$。对任一由非零 $\Sigma$ 整数组成的有限集 $X$，有
 \[
  \sum_{y\in X}\frac{I_\Sigma(y)^{d/2}}{D(y)^3}
@@ -38,7 +38,7 @@
  \ \le\ \prod_v x_v^d (bB^2)^{3f}.
 \]
 \end{lemma}
-\begin{proof}
+\begin{proof}\leavevmode\hypertarget{proof:zh:kernel-proof-2}{}
 范数界约去因子 $|v(y)|^{-d}$。因 $\min(1,|c_v v(y)|^{-1})\le B/\max(1,|v(y)|)$，只须对 $D(y)^{-3}\prod_v\max(1,|v(y)|)^{-6}$ 求和并证明结果至多为 $b^{3f}$。固定范数为 $D$ 的分母理想 $\mathfrak d$，按 $2^{m_v}\le\max(1,|v(y)|)<2^{m_v+1}$、$m_v\ge0$ 分类。所有这些点都属于 $\mathfrak d^{-1}$。将 $v$ 坐标除以 $L_v=2^{m_v+1}$。缩放后任意两点的上确界距离至少为 $s=(D\prod_v L_v^2)^{-1/(2f)}$，因为 $\mathfrak d^{-1}$ 中非零差的范数至少为 $1/D$。在半径 $1+s/2$ 的上确界球中放置半径 $s/2$ 的不交球，得到计数上界 $(1+2/s)^{2f}\le 3^{2f}D\prod_v L_v^2$。对二进盒求和，在因子 $D^{-3}$ 之前的代价至多为 $(36\sum_{m\ge0}2^{-4m})^fD$。最后，由 Euler 乘积得 $\sum_{\mathfrak d}N\mathfrak d^{-2}=\zeta_E(2)\le\zeta(2)^{2f}<4^f$。所得常数 $(36\cdot16/15\cdot4)^f$ 小于 $b^{3f}$。
 \end{proof}
 对拟合频率尺度记 $d=k-n^7$。令 $\Theta$ 为附录 F.1 的阿基米德体积因子，并假设 $|\lambda_v|^{-1}\le g_v/M$。在第 $a$ 步置 $c_v=\lambda_v/t_{va}$、$x_v=g_v^{2\varrho+1}/(MN)$ 及 $B=b^{23(2\varrho+1)}$，于是 $|c_v|^{-1}\le x_v\le B$。取 $C_{\rm dec}=\prod_v\Theta x_v^d$ 和 $(bB^2)^3\le b^{n^9}$，由引理得

@@ -1,7 +1,7 @@
 \subsection*{一个复数层上的振荡}
 在该层所用基中，厄米特矩阵 $J$ 有一个标准正交直和项。在其中选取互不相交的轴对 $B_1,B_2$，留出 $d$ 条标准正交轴 $I$ 作 \namedresult{fourier}{傅里叶变换（Fourier transform）}。其余各轴，包括双曲轴，可以带有不定形式。以 $m$ 表示此局部坐标图的总复维数。在 $\mathbb C$ 上用通常的面积测度，并记 $\psi(z)=\exp(z-\bar z)$。以下二次曲面测度使用水平坐标 $\operatorname{Im}\beta$，对于一个正定双坐标块，取约定 $|z_1|^2+|z_2|^2=2\operatorname{Im}\beta$，并从水平值中扣除其余坐标的贡献。
 
-\begin{lemma}
+\begin{lemma}\label{zh:arch-kernel-1}
 设 $\mu$ 和 $\mu'$ 为该坐标中厄米特形式的两个固定水平上的测度，分别在 $B_1$ 和 $B_2$ 以外的坐标上按 Lebesgue 测度积分，在剩下的一对坐标上按下述球面的水平测度积分。对 $R,R'>0$ 记 $Q_R=\{y:\max_j|y_j|\le R\}$。对支集位于 $Q_R$ 内的 $\xi\ne0$ 及 $h\in L^2(\mu)$，有
 \[
  \int_{Q_{R'}}\!\left|\int \psi(\xi v^*Jy) h(y)\,d\mu(y)\right|^2\!d\mu'(v)
@@ -9,7 +9,7 @@
 \]
 其中 $C(R)=4\pi^2 R^2(\pi R^2)^{m-d-2}$。
 \end{lemma}
-\begin{proof}
+\begin{proof}\leavevmode\hypertarget{proof:zh:arch-kernel-1}{}
 在 $\mathbb C^2$ 中，对半径平方 $s>0$，球的体积为 $\pi^2s^2/2$。关于水平变量 $s/2$ 求导，得到纤维质量 $2\pi^2s$。赋予该球面上的均匀概率测度以此质量作为系数，而半径平方为零或负时赋予零质量。与半径 $R$ 的双坐标盒相交的球面满足 $s\le 2R^2$，所以在不依赖于外部坐标及水平的意义下，每个受限纤维的质量至多为 $4\pi^2R^2$。
 
 在源坐标图中记 $y=(a,u,z)$，其中 $u=y_I$、$z=y_{B_1}$ 及 $a$ 为相应各组坐标，最后一组为剩余坐标。再记 $v=(a',u',z')$，其中 $u'=v_I$ 和 $z'=v_{B_2}$ 如此分组。因为 $I$ 和 $B_2$ 上的行与列同单位矩阵一致，且待解出的两个坐标块不交，相位可分解为
