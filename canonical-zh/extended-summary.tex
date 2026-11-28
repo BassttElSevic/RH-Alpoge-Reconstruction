@@ -1,0 +1,51 @@
+\section*{扩展摘要}\label{zh:extended-summary}
+\addcontentsline{toc}{section}{扩展摘要}
+\noindent\textit{译者据 Jimmie Adriazola 的英文摘要与正文扩写。}
+
+\medskip
+\noindent\textbf{从局部整除性到行列式界}
+
+这篇工作稿把狄利克雷 \(L\) 函数的零点问题归约为一个算术问题：在每个充分大的尺度上，能否构造一组整向量，使其行列式满足指定的界？这一构造源于对有限域曲线上有理点数的估计。用\namedresult{stepanov}{斯捷潘诺夫方法（Stepanov's method）}计数时，先构造一个在各有理点高阶消失的辅助函数，再用次数约束它的零点总重数。若辅助函数的零点总重数至多为 \(N\)，而每个有理点至少贡献 \(r\) 重零点，则有理点数至多为 \(N/r\)。Alpöge 将这个想法移到整数上：沿一条 θ 提升链反复提升时，惰性素数处的整除性逐步增强。原来在同一点积累的零点重数，现在对应于沿链积累的素因子。Claude 提议，对主截断点 \(x\) 取长度 \(\sqrt{x}\le m<2\sqrt{x}\) 的提升链。只要行列式比较能给出含因子 \(m\) 的估计，转回素数余项时就能取得 \(m^{-1}\) 所带来的平方根衰减。
+
+固定许可参数 \(q_0,d\)，其中 \(18480\mid q_0\)，且素数 \(d\equiv q_0/2-1\pmod{q_0}\)。在给定的尺度 \(x\) 上，\statementref{定理}{thm:p1-data} 构造候选的容许数据。记 \(D\) 为其中一组，\(b\) 为整数权，\(a=xb\)，\(f\) 为数据中的 CM 域的无穷处个数。在指定的无穷处，将加权素数幂和减去中心值再求和，得到带符号的超额量 \(\Tot_D\)。行列式判据要求它满足式~\eqref{eq:det}，即
+\[
+  m\Tot_D\le fa(\log b)^5 .
+\]
+这个界只控制 \(\Tot_D\) 的上侧。超额量若为负，不等式自动成立。它真正限制的是加权计数比中心值多出多少，而这恰是后面排除零点所用的方向。
+
+\hyperref[A:main]{定理 A（Theorem A）}在局部算术条件下用短整形式张成源空间，并给出其平移的范数与格指数的控制。\hyperref[B:statement]{定理 B（Theorem B）}用同一个缩放映射的两个矩估计控制平移之间的重叠，从而在有限次平移后，让各像空间的和至少占目标维数 \(d_T\) 的 \(1-4/b^2\) 倍。由此可选取 \(n\) 个线性无关的平移向量 \(y_1,\ldots,y_n\)。它们张成的平行多面体体积的平方就是格拉姆行列式。用\namedresult{gram-schmidt}{格拉姆–施密特正交化（Gram--Schmidt orthogonalization）}将每个 \(y_i\) 投影到前 \(i-1\) 个向量所张成空间的正交补上，记所得向量为 \(y_i^\perp\)。每次投影都只会缩短向量，故
+\[
+  \det\big(\langle y_i,y_j\rangle\big)_{i,j=1}^{n}
+    =\prod_{i=1}^{n}\|y_i^\perp\|^2
+    \le \prod_{i=1}^{n}\|y_i\|^2 .
+\]
+这就把各个短向量的范数界合成了体积上界。\hyperref[c3:statement]{定理 C（Theorem C）}保留原有的列，另选辅助列将它们补成目标空间的一组基。以 \(H\) 表示共同的高度项，\(V\) 表示高度误差，\(\Delta\) 表示格指数预算。取 \(c\) 为依据短性得到的对数格拉姆行列式上界，两次估计可以写为
+\[
+ c=n(H-m\Tot_D+V),\qquad d_T(H-3V)\le c+2\Delta.
+\]
+代入并整理后，高度 \(H\) 在右端只以 \((n-d_T)H\) 出现。因为 \(H\ge0\) 且 \(n\le d_T\)，该项可从上界中舍去。控制余下的高度与指数误差便得到 \eqref{eq:det}。
+
+这里需要接近满秩的一族短向量。短性使上界含有反映素数分布的项 \(-m\Tot_D\)，而分散性使 \(n\) 接近 \(d_T\)，从而限制需要补入多少列以及这些列耗去的高度。
+
+例如，所选向量张成的格若在其饱和格中有较大指数，仅知道每根向量都短，仍难从它们的体积读出算术信息。把有限处的指数损失计入 \(\Delta\)，才能将同一族向量在无穷处的体积估计与补基后的整体估计合在一起。这一步给出\hyperref[sz:conclusion]{带符号的行列式比较（Signed determinant comparison）}。
+
+\newpage
+\noindent\textbf{从平滑素数和到临界线}
+
+记 \(\chi_d(n)=(n/d)\) 为勒让德符号（Legendre symbol）。在模 \(q_0\) 的剩余类 \(1\) 上取带权系数 \(\Lambda(n)(1-\chi_d(n))\)，其中 \(\Lambda\) 是冯·曼戈尔特函数（von Mangoldt function），在素数幂 \(p^k\) 处取值 \(\log p\)，其余处为零。当 \(d\nmid n\) 时，因子 \(1-\chi_d(n)\) 在二次剩余上为零，在二次非剩余上为二。这使求和的系数非负，同时保留了对二次扭曲的区分。由核 \((1/n-1/y)_+\) 对这些系数求和，再减去对数主项及相应的中心化常数，得到实值余项 \(R_{d,q_0}(y)\)。\statementref{命题}{prop:count}给出双截断点恒等式
+\[
+  \Tot_D=a\{B[R_{d,q_0}(x)-R_{d,q_0}(x_1)]+A R_{d,1}(x_1)\}.
+\]
+这里 \(A,B>0\) 来自素位计数，且 \(A/B\le \log b\)。同一剩余类在两个截断点的中心化常数在差分中抵消，模 \(1\) 的项则保留。较大的次截断点 \(x_1\) 用于控制另外两项。在构造的尺度上，取固定的小参数 \(0<\eta<1/100\)，有 \(\log b\asymp x^\eta\) 和 \(\log x_1\asymp x^{\eta/6}\)。固定模数的\namedresult{pnt-ap}{算术级数中的素数定理（prime number theorem for arithmetic progressions）}使 \(x_1\) 处的两个余项足够小。从恒等式解出 \(R_{d,q_0}(x)\)，再用 \eqref{eq:det}，来自行列式的那一项至多为 \(\varphi(q_0)(\log b)^6/m\)。代入 \(m\ge\sqrt{x}\) 时，来自主项的界为 \(O_{q_0}(x^{-1/2+6\eta})\)。相邻两个整数截断点间的变差为 \(O(1/y)\)，再取充分小的 \(\eta\)，便得到所有充分大的实截断点 \(y\) 上的单侧界~\eqref{eq:real}，即
+\[
+  R_{d,q_0}(y)\le y^{-1/2+\varepsilon}\qquad(\varepsilon>0).
+\]
+
+利用\namedresult{character-orthogonality}{特征标正交关系（character orthogonality relations）}，这些带权系数的狄利克雷级数可写成扭曲前后两族 \(L\) 函数的对数导数之差。给定原特征标的模数 \(q\)，取 \(Q=18480q\) 作为上文的 \(q_0\)。令 \(E(v)=R_{d,Q}(e^v)\)，对它作\namedresult{laplace}{拉普拉斯变换（Laplace transform）} \(F(s)=\int_0^\infty E(v)e^{(1-s)v}\,dv\)。对 \(\Re z>0\) 且 \(z\ne1\)，\eqref{eq:p1res} 给出留数
+\[
+  \operatorname{Res}_{s=z}F(s)
+   =\frac{n_Q(z)-n_{Q,d}(z)}{\varphi(Q)z(1-z)} ,
+\]
+其中 \(n_Q,n_{Q,d}\) 分别是这两族在 \(z\) 处的总零点重数。假定未扭曲的一族在 \(1/2<\Re\rho<1\) 内有零点 \(\rho\)。先取 \(1/2<\beta<\Re\rho\)，再用\statementref{命题}{prop:p1-good-twist}按 \(|\Im\rho|\) 和 \(\beta\) 选素数 \(d\)，使整个扭曲族在包含 \(\rho\) 的矩形内无零点。这个选择用截断的\namedresult{mellin}{梅林变换（Mellin transform）}检测零点，对二次剩余符号取平均以控制例外素数。余项界的适用起点可以依赖选定的 \(d\)，因而只需在每个固定的矩形内作这样的选择。这既阻止扭曲族在 \(\rho\) 处抵消留数，也使实轴上 \(\beta<u<1\) 的留数非负。变换在 \(1\) 处正则，实轴上 \(u>1\) 没有极点。此时可用指数上界减去 \(E(v)\)，差在充分大的 \(v\) 上非负。正测度的拉普拉斯变换若有有限的收敛边界，则在该边界的实点必有奇性。实轴上的留数符号恰好排除了这里唯一可能的一阶极点。由此，单侧余项界与\namedresult{landau-one-sided}{单侧朗道判据（One-sided Landau criterion）}合用，迫使变换在 \(\Re s>\beta\) 内全纯，与 \(\rho\) 处的非零留数矛盾。
+
+模 \(q\) 的特征标可诱导到模 \(Q\)，而升模添入的有限个欧拉因子在 \(\Re s>0\) 处均非零。右半带的无零点性因此传回原来的模数。对本原特征标，狄利克雷 \(L\) 函数的函数方程将临界带中位于直线左侧的零点反射为共轭特征标在直线右侧的零点。因此，在每个充分大的截断点上均可取得上述行列式界时，临界带内所有零点都落在 \(\Re s=1/2\) 上。这就是原稿对狄利克雷广义黎曼猜想（Generalized Riemann Hypothesis）给出的条件性归约。取平凡的本原特征标，其 \(L\) 函数就是黎曼 \(\zeta\) 函数，从而包含经典黎曼猜想的情形。\phantomsection\label{zh:extended-summary-end}
