@@ -79,16 +79,12 @@
 {\small 亚利桑那州立大学数学与统计科学学院\\Simon A. Levin 数学、计算与建模科学中心\\美国亚利桑那州坦佩，85287\quad\texttt{jimmie.adriazola@asu.edu}}\par
 \vspace{.6em}{\small 原稿日期\quad 2026 年 11 月 26 日}\par
 \end{center}
-\begin{abstract}
-本文依据 Luke Sernau、他在 Anthropic 的同事以及 Claude 对 Lean~4 代码的重构，重述 Levent Alpöge 与 Claude 的行列式论证。Alpöge 的出发点是 \namedresult{stepanov}{斯捷潘诺夫方法（Stepanov's method）}。为估计有限域上曲线的有理点个数，斯捷潘诺夫构造了一个在每个有理点都有高重零点的辅助函数。Alpöge 寻求这种重数在整数上的算术类比。连续进行 θ 提升，惰性素数处的整除性便逐步增强，从而起到重数的作用。对于长度为 \(x\) 的和，Claude 提议采用约 \(\sqrt{x}\) 次提升组成的链。对短整形式的平移取格拉姆行列式，一方面建立上界，另一方面将这些平移补全为格的一组基，从而得到下界。比较二者，便得到平滑素数和的单侧平方根界。
-
-针对每个假定的位于临界线右侧的零点，Alpöge 选择一个素数 \(d\)，使狄利克雷特征标经 勒让德符号（Legendre symbol） \((\cdot/d)\) 扭曲后，该和的变换在这个零点仍有极点。\namedresult{landau}{朗道定理（Landau's theorem）}排除了这种可能。若临界带内的零点位于临界线左侧，本原狄利克雷 \(L\) 函数的函数方程便将它反射成共轭特征标在右侧的零点。因此，右半平面的无零点性推出广义黎曼猜想（GRH）。本工作稿给出了归约到\hyperref[hyp:scale]{行列式判据（determinant criterion）}的条件性证明。要证明在每个充分大的截断点，θ 提升所需的算术假设能同时成立，仍需将其余 Lean 论证写成通常的数学证明。
-\end{abstract}
+{\fontsize{10.5}{12.8}\selectfont
+\input{extended-summary}\par}
 \noindent{\small\textbf{2020 数学主题分类}\quad 11M26, 11M06, 11G05, 11F27, 11F70, 11F80, 14G40。}\par
 \medskip\noindent{\footnotesize\color{ink}本译稿由 BassttElSevic 的汉化项目使用 Codex 协作翻译。英文底本及作者署名见\href{https://github.com/jimjamzola/RH-Alpoge-Reconstruction/tree/68f45d0/canonical}{原仓库}。中文翻译与排版依 \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0} 许可发布。深蓝色链接在本书内跳转，浅蓝色链接打开网页。点击定理标题可读导读、证明或释义。}
-\input{sections/introduction}
+\clearpage\input{sections/introduction}
 \clearpage\linkedcontents\clearpage
-\input{extended-summary}\clearpage
 \input{keyresults}\clearpage
 \part{从行列式估计到狄利克雷函数的零点}\label{part:analytic}
 \input{sections/analytic}
