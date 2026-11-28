@@ -1,6 +1,6 @@
 # Human-readable reconstruction of the Alpöge/Claude RH argument
 
-**简体中文译稿** · [阅读中文版 PDF](canonical-zh/main.pdf) · [LaTeX 源码](canonical-zh/main.tex) · [翻译大纲](canonical-zh/翻译大纲.md)
+**简体中文译稿** · [阅读中文版 PDF](canonical-zh/main.pdf) · [两页扩展摘要](canonical-zh/extended-summary.pdf) · [LaTeX 源码](canonical-zh/main.tex) · [翻译大纲](canonical-zh/翻译大纲.md)
 
 本分支翻译 Jimmie Adriazola 的 2026 年 11 月 26 日工作稿（[英文原版，117 页](canonical/main.pdf)）。定理与方法按中英文命名，编号与底本一致。PDF 中深蓝色为书内链接，浅蓝色为网页链接。点击定理标题可读导读、证明或释义，点击正文引用可跳到相应位置。点击公式右侧的编号可回到正文引用处，点击章节标题前的编号可回到对应目录项。译稿可在 `canonical-zh/` 内运行 `tectonic main.tex` 编译。
 
