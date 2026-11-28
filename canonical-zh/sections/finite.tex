@@ -95,13 +95,13 @@
 事实上，由 \(p_i\le b^{11}\)、\(r\le3x^5\le x^6\) 和 \(b\ge x^{10^{12}}\)，得 \(60h^6\le b\)、\(30h^3\le b\) 和 \(\log(2b)\le2L\)。方括号中的量本身已至多为 \(28bL\)。由此算出了所提议的局部容许量之和。在对各生成元分别作同余估计时，还需将主直和项的晶体余循环与这些容许量相比较。
 
 \paragraph{域与类的计数}
-域大小的初等界可直接从参数化得到。设塔的指数为 \(s\ge1\)，则单位根的阶为 \(q_1=q_0\,3^{\lfloor\log_3s\rfloor+5}2^s\)，其中 \(2^s=m^{22}\)、\(s\le32\log x\)、\(m\le2\sqrt{x}\)、\(q_0,d\le\log x\)。因此 \(q_1\le 2^{36}x^{11}(\log x)^2\le x^{23/2}\)，后一个不等式来自 \(\log x\ge100\log L\) 和 \(\log L\ge64\cdot10^{12}\)。域 \(E=\mathbb Q(\sqrt{-d},\zeta_{q_1})\) 的次数为 \(n_E=2f\le2q_1\)，可嵌入导子为 \(C=q_1d\le x^{13}\) 的分圆域。由二次 Gauss 和（\(d\equiv3\bmod4\)），此处的二次域包含在第 \(d\) 分圆域中。分圆域的判别式公式给出根判别式至多为 \(C\)，相对判别式公式则把这个上界传递给子域 \(E\)。
+域大小的初等界可直接从参数化得到。设塔的指数为 \(s\ge1\)，则单位根的阶为 \(q_1=q_0\,3^{\lfloor\log_3s\rfloor+5}2^s\)，其中 \(2^s=m^{22}\)、\(s\le32\log x\)、\(m\le2\sqrt{x}\)、\(q_0,d\le\log x\)。因此 \(q_1\le 2^{36}x^{11}(\log x)^2\le x^{23/2}\)，后一个不等式来自 \(\log x\ge100\log L\) 和 \(\log L\ge64\cdot10^{12}\)。域 \(E=\mathbb Q(\sqrt{-d},\zeta_{q_1})\) 的次数为 \(n_E=2f\le2q_1\)，可嵌入导子为 \(C=q_1d\le x^{13}\) 的分圆域。由二次 Gauss 和（\(d\equiv3\bmod4\)），此处的二次域包含在第 \(d\) 分圆域中。\namedresult{cyclotomic-disc}{分圆域判别式公式（cyclotomic discriminant formula）}给出根判别式至多为 \(C\)，\namedresult{tower-disc}{判别式的塔式公式（discriminant tower formula）}则把这个上界传递给子域 \(E\)。
 
 由 \namedresult{minkowski-class-bound}{闵可夫斯基理想类界（Minkowski's ideal class bound）}，每个理想类都有一个范数 \(k_0\le B=2^{n_E}|\operatorname{disc}E|\) 的整理想代表。范数为 \(k_0\) 的理想 \(I\) 包含 \((k_0)\)。由于 \(\mathcal O_E/(k_0)\) 是离散赋值环的商环的直积，其中的理想 \(I/(k_0)\) 是主理想。因此 \(I=(k_0,a)\)，且 \(a\bmod k_0\) 至多有 \(k_0^{n_E}\) 种选择。于是得到
 \[
  \log h_E\le(n_E+1)n_E\log(2C)\le x^{28}.
 \]
-令 \(N_0\) 为 \(E/E^+\) 的秩一酉群在所选层上的类数。从 \(E\) 的有限伊代尔群到范数为一的有限伊代尔群的映射 \(z\mapsto z/\bar z\) 为满射。局部上，这是 \namedresult{hilbert-90}{希尔伯特定理 90（Hilbert's Theorem 90）}~\cite[II, Corollary~1.23]{milneCFT}（在分裂的素位对处，取 \((z,1)\)）。在不分歧而不分裂的素位处，可乘以底域一致化元的某个幂使一个原像成为单位，从而得到有限伊代尔。具体地，对范数为一的 \(y\ne-1\)，二次局部断言中可取原像 \(1+y\)。对 \(y=-1\) 则取一个迹为零的非零元素。\(E^\times\) 的像为有理点，与 \(1\) 模 \(M\mathcal O_E\) 同余的整单位伊代尔映入所选的层，因为它在 \(p_0,p_1\) 上方的每个所选素位均约化为 \(1\)。因此模 \(M\mathcal O_E\) 的射线类群满射到所述酉类商，其阶至多为 \(h_E|(\mathcal O_E/M)^\times|\le h_E M^{n_E}\)。特别地，
+令 \(N_0\) 为 \(E/E^+\) 的秩一酉群在所选层上的类数。从 \(E\) 的有限伊代尔群到范数为一的有限伊代尔群的映射 \(z\mapsto z/\bar z\) 为满射。局部上，这是 \namedresult{hilbert-90}{希尔伯特定理 90（Hilbert's Theorem 90）}~\cite[{\href{https://jmilne.org/math/CourseNotes/CFT.pdf}{II, Corollary~1.23}}]{milneCFT}（在分裂的素位对处，取 \((z,1)\)）。在不分歧而不分裂的素位处，可乘以底域一致化元的某个幂使一个原像成为单位，从而得到有限伊代尔。具体地，对范数为一的 \(y\ne-1\)，二次局部断言中可取原像 \(1+y\)。对 \(y=-1\) 则取一个迹为零的非零元素。\(E^\times\) 的像为有理点，与 \(1\) 模 \(M\mathcal O_E\) 同余的整单位伊代尔映入所选的层，因为它在 \(p_0,p_1\) 上方的每个所选素位均约化为 \(1\)。因此模 \(M\mathcal O_E\) 的射线类群满射到所述酉类商，其阶至多为 \(h_E|(\mathcal O_E/M)^\times|\le h_E M^{n_E}\)。特别地，
 \[
  \log N_0\le x^{28}+22 n_E L\le x^{30}.
 \]

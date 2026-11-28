@@ -1,17 +1,17 @@
 \subsection{分歧素数处的 Taylor 见证}
 \label{sec:ramified-witness}
 
-记 $p=d$、$v(p)=1$、$\mathcal O=\mathcal O_{\mathbb C_p}$、$\pi=\sqrt{-d}$ 和 $\rho=\gamma=1/(2(p-1))$。采用下述局部曲线数据。平移后的坐标 $y(z)=z+O(z^2)$ 具有整系数的形式加法律，即$y(z+w)\in\mathcal O[[y(z),y(w)]]$。存在一个元素 $T\in\mathcal O[[y]]$ 满足附录 A.1 中归一化的自同态恒等式。最后，对满足 $\sum_i\delta_i^2=0$ 的 $\delta_i\in\mathbb Z_p$，使用 CM θ 恒等式 $\prod_i\theta(\delta_i z)\in\mathcal O[[y]]$，其中 $\theta(0)=1$。这些都是关于一条曲线及其归一化的断言。下面据此对每个指定的多重次数导出一个见证。
+记 $p=d$、$v(p)=1$、$\mathcal O=\mathcal O_{\mathbb C_p}$、$\pi=\sqrt{-d}$ 和 $\rho=\gamma=1/(2(p-1))$。采用下述局部曲线数据。平移后的坐标 $y(z)=z+O(z^2)$ 具有整系数的形式加法律，即$y(z+w)\in\mathcal O[[y(z),y(w)]]$。存在一个元素 $T\in\mathcal O[[y]]$ 满足\statementref{附录}{jets:cm} 中归一化的自同态恒等式。最后，对满足 $\sum_i\delta_i^2=0$ 的 $\delta_i\in\mathbb Z_p$，使用 CM θ 恒等式 $\prod_i\theta(\delta_i z)\in\mathcal O[[y]]$，其中 $\theta(0)=1$。这些都是关于一条曲线及其归一化的断言。下面据此对每个指定的多重次数导出一个见证。
 
 \paragraph{单变量导数}
-当 $g$ 遍历 $\mathcal O[[y]]$ 时，记 $g^{(n)}(0)$ 的最小赋值为 $m_n$，并约定 $v(0)=+\infty$。只有 $1,y,\ldots,y^n$ 对 $n$ 阶导数有贡献，故某个这样的幂达到最小值，且由 $y^n=z^n+O(z^{n+1})$ 知此值有限。特别地，$m_0=0$。对 $g\in\mathcal O[[y]]$，加法律将 $g(z+w)$ 展成乘积 $y(z)^i y(w)^j$ 的整系数和。取阶数为 $a,b$ 的混合导数，得 $m_{a+b}\ge m_a+m_b$。置 $N=p^j$。由附录 A.1 的自同态递推，缩放后的参数 $Y(z)=T(\varpi z)/\varpi$（$v(\varpi)=\rho$）满足 $Y\equiv\sum_{j\ge0} z^{p^j}\pmod{\pi}$。故 $v([z^N]T)=-(N-1)\rho$。\namedresult{legendre}{勒让德公式（Legendre's formula）}给出 $v(N!)=(N-1)/(p-1)$，因而 $m_N\le (N-1)\gamma$。固定 $n>0$，把 $N=an+r$ 写成满足 $0\le r<n$ 的形式。由超可加性，
+当 $g$ 遍历 $\mathcal O[[y]]$ 时，记 $g^{(n)}(0)$ 的最小赋值为 $m_n$，并约定 $v(0)=+\infty$。只有 $1,y,\ldots,y^n$ 对 $n$ 阶导数有贡献，故某个这样的幂达到最小值，且由 $y^n=z^n+O(z^{n+1})$ 知此值有限。特别地，$m_0=0$。对 $g\in\mathcal O[[y]]$，加法律将 $g(z+w)$ 展成乘积 $y(z)^i y(w)^j$ 的整系数和。取阶数为 $a,b$ 的混合导数，得 $m_{a+b}\ge m_a+m_b$。置 $N=p^j$。由\statementref{附录}{jets:cm} 的自同态递推，缩放后的参数 $Y(z)=T(\varpi z)/\varpi$（$v(\varpi)=\rho$）满足 $Y\equiv\sum_{j\ge0} z^{p^j}\pmod{\pi}$。故 $v([z^N]T)=-(N-1)\rho$。\namedresult{legendre}{勒让德公式（Legendre's formula）}给出 $v(N!)=(N-1)/(p-1)$，因而 $m_N\le (N-1)\gamma$。固定 $n>0$，把 $N=an+r$ 写成满足 $0\le r<n$ 的形式。由超可加性，
 \[
  a m_n+\min_{0\le i<n}m_i\le (N-1)\gamma.
 \]
 令 $j$ 趋于无穷，对每个 $n$ 得到 $m_n\le n\gamma$。上述论证还给出达到此界的单项式 $g=y^i$，其中 $i\le n$。
 
 \paragraph{恢复多重次数}
-以 $L_j(z)$ 表示标架的局部线性形式，其中某个成员 $L_*(z)=\sum_\tau u_\tau z_\tau$ 对所有 $\tau$ 都满足 $v(u_\tau)=0$。记 $\Theta=\prod_j\theta(L_j)^{c_j}$，并令 $\mathcal A$ 为整系数形式幂级数环经代入 $y(L_j)$ 所得的像。选取六个 $p$ 进整数 $\delta_0=1,\ldots,\delta_5$，使其如附录 A.3 所述满足 $\sum\delta_i^2=0$。于是 $U(z)=\prod_{i=0}^5\Theta(\delta_i z)$ 属于 $\mathcal A$，且常数项为一。对生成元变量取形式逆，得到 $U^{-1}\in\mathcal A$。对多重次数 $\ell$，置 $n=|\ell|$，并按上文选取 $g$。$g(L_*)$ 中 $z^\ell$ 的系数为
+以 $L_j(z)$ 表示标架的局部线性形式，其中某个成员 $L_*(z)=\sum_\tau u_\tau z_\tau$ 对所有 $\tau$ 都满足 $v(u_\tau)=0$。记 $\Theta=\prod_j\theta(L_j)^{c_j}$，并令 $\mathcal A$ 为整系数形式幂级数环经代入 $y(L_j)$ 所得的像。选取六个 $p$ 进整数 $\delta_0=1,\ldots,\delta_5$，使其如\statementref{附录}{jets:sharp} 所述满足 $\sum\delta_i^2=0$。于是 $U(z)=\prod_{i=0}^5\Theta(\delta_i z)$ 属于 $\mathcal A$，且常数项为一。对生成元变量取形式逆，得到 $U^{-1}\in\mathcal A$。对多重次数 $\ell$，置 $n=|\ell|$，并按上文选取 $g$。$g(L_*)$ 中 $z^\ell$ 的系数为
 \[
  g^{(n)}(0)\prod_\tau u_\tau^{\ell_\tau}/\prod_\tau\ell_\tau!.
 \]
@@ -48,16 +48,16 @@
 对分裂素数 $p$，这是关于高度一 CM 参数的前提，包括 $p=2$ 的情形。未经缩放的环 $\mathcal O[[y]]$ 由局部曲线坐标的整系数级数组成。在加法变量 $z$ 下展开时，其系数未必整。
 
 \paragraph{每个剩余次数上的六份构造}
-选取 $\varpi^{q-1}=-p/b_1$。与附录 A.1 相同的系数归纳法表明 $Y=T(\varpi z)/\varpi$ 为整，并给出 $Y-Y^q\equiv z\pmod p$。事实上，除以 $p\varpi$ 后，自同态的高次项带有因子 $\varpi^{i(q-1)}/p\in p\mathcal O$，在次数 $m>1$ 处递推时所除的是单位 $1-p^{m-1}$。约化后得到 $[z^{q^j}]Y\equiv1\pmod p$。在 $N=q^j$ 处，由 \namedresult{legendre}{勒让德公式（Legendre's formula）}再次得 $v(N!)=(N-1)/(p-1)$。与上文完全相同，对每个多重次数 $\nu$，用六份即可得到一个赋值至多为下式的见证
+选取 $\varpi^{q-1}=-p/b_1$。与\statementref{附录}{jets:cm} 相同的系数归纳法表明 $Y=T(\varpi z)/\varpi$ 为整，并给出 $Y-Y^q\equiv z\pmod p$。事实上，除以 $p\varpi$ 后，自同态的高次项带有因子 $\varpi^{i(q-1)}/p\in p\mathcal O$，在次数 $m>1$ 处递推时所除的是单位 $1-p^{m-1}$。约化后得到 $[z^{q^j}]Y\equiv1\pmod p$。在 $N=q^j$ 处，由 \namedresult{legendre}{勒让德公式（Legendre's formula）}再次得 $v(N!)=(N-1)/(p-1)$。与上文完全相同，对每个多重次数 $\nu$，用六份即可得到一个赋值至多为下式的见证
 \begin{equation}\label{eq:jet-six-general}
  \gamma|\nu|-V(\nu),\qquad V(\nu)=\sum_\tau v(\nu_\tau!).
 \end{equation}
 这里使用整系数的加法律、六个 θ 函数的乘积恒等式，以及一个系数均为单位的形式。在分裂素数处，$\gamma=0$ 且 $S_p=0$。再取六个常数项，即完成分裂情形的全部论证。
 
 \paragraph{小惰性素数}
-设 $p$ 为惰性素数且 $p\le k$，采用附录 A.3 的惰性耦合计算中的归一化整标架及为单位的首项系数。在许可参数族中，由 $d\equiv7\pmod8$ 可知 $2$ 分裂。此外，$p$ 与 $q_1$ 互素。事实上，对 $q_0$ 的每个奇素因子，模该因子有 $d\equiv-1$，故由\namedresult{quadratic-reciprocity}{二次互反律（quadratic reciprocity）}知这些因子满足 $(p/d)=1$，而 $q_1$ 与 $q_0$ 具有相同的素因子。在素位群上置 $P(\tau)=-p\tau$。对奇数 $e$，其配对素位为 $P^e(\tau)$。若 $e$ 为正奇数，$2e<\ell_0$，且 $\tau$、$P^e\tau$ 均属于 $\Phi_b$，则称 $(\tau,e)$ 为短对。不同短对的端点互不相同，这里端点既可指起点也可指终点。在同一起点有两个不同指数，就会在禁用的幂次 $0,e,e'$ 处出现 $\Phi_b$ 的三个成员。若有两个终点相同且满足 $e<e'$ 的短对，则从较长短对的起点出发，会在幂次 $0,e'-e,e'$ 处出现三个成员。指数相等时，由于 $P$ 为置换，其起点也相同。若一个终点又为另一个起点，则会在满足 $e+e'<\ell_0$ 的幂次 $0,e,e+e'$ 处出现三个成员。同理可排除环（取 $e'=e$）。由于 $P^i=(-1)^i p^i$ 且各符号可独立选择，每次使用稀疏性均合法。
+设 $p$ 为惰性素数且 $p\le k$，采用\statementref{附录}{jets:sharp} 的惰性耦合计算中的归一化整标架及为单位的首项系数。在许可参数族中，由 $d\equiv7\pmod8$ 可知 $2$ 分裂。此外，$p$ 与 $q_1$ 互素。事实上，对 $q_0$ 的每个奇素因子，模该因子有 $d\equiv-1$，故由\namedresult{quadratic-reciprocity}{二次互反律（quadratic reciprocity）}知这些因子满足 $(p/d)=1$，而 $q_1$ 与 $q_0$ 具有相同的素因子。在素位群上置 $P(\tau)=-p\tau$。对奇数 $e$，其配对素位为 $P^e(\tau)$。若 $e$ 为正奇数，$2e<\ell_0$，且 $\tau$、$P^e\tau$ 均属于 $\Phi_b$，则称 $(\tau,e)$ 为短对。不同短对的端点互不相同，这里端点既可指起点也可指终点。在同一起点有两个不同指数，就会在禁用的幂次 $0,e,e'$ 处出现 $\Phi_b$ 的三个成员。若有两个终点相同且满足 $e<e'$ 的短对，则从较长短对的起点出发，会在幂次 $0,e'-e,e'$ 处出现三个成员。指数相等时，由于 $P$ 为置换，其起点也相同。若一个终点又为另一个起点，则会在满足 $e+e'<\ell_0$ 的幂次 $0,e,e+e'$ 处出现三个成员。同理可排除环（取 $e'=e$）。由于 $P^i=(-1)^i p^i$ 且各符号可独立选择，每次使用稀疏性均合法。
 
-在每个起点取其短对的 $j_\tau=\lfloor\ell_\tau/p^e\rfloor$ 份拷贝，在其余处置 $j_\tau=0$。以 $\nu'$ 记录各起点的 $p^ej_\tau$ 次数，以 $\nu''$ 记录其终点的 $j_\tau$ 次数。两者之和至多为 $\ell$。起点的界由取整得到，终点则满足 $j_\tau\le 2b/p\le b\le\ell_{P^e\tau}$。端点不交保证没有重复计数。惰性耦合计算的唯一性条件也成立，因为若有另一个奇指数 $a\le e$ 具有同一终点且其起点已入选，它本身就会给出一个短对。因此，用六份可得到赋值至多为 $\gamma(|\nu'|+|\nu''|)-\sum j_\tau-V(\nu')-V(\nu'')$ 的见证。其余六份在 $\mu=\ell-\nu'-\nu''$ 处使用式 \eqref{eq:jet-six-general}。在互不相交的变量块中相乘，赋值相加。每个素位的阶乘修正至多为 $3(1+\log_2(2b))$。事实上，在多项式系数的 Legendre 数字和公式中，三个正的数字和项各自除以 $p-1$ 后，均不超过 $\ell_\tau\le2b$ 的位数。
+在每个起点取其短对的 $j_\tau=\lfloor\ell_\tau/p^e\rfloor$ 份拷贝，在其余处置 $j_\tau=0$。以 $\nu'$ 记录各起点的 $p^ej_\tau$ 次数，以 $\nu''$ 记录其终点的 $j_\tau$ 次数。两者之和至多为 $\ell$。起点的界由取整得到，终点则满足 $j_\tau\le 2b/p\le b\le\ell_{P^e\tau}$。端点不交保证没有重复计数。惰性耦合计算的唯一性条件也成立，因为若有另一个奇指数 $a\le e$ 具有同一终点且其起点已入选，它本身就会给出一个短对。因此，用六份可得到赋值至多为 $\gamma(|\nu'|+|\nu''|)-\sum j_\tau-V(\nu')-V(\nu'')$ 的见证。其余六份在 $\mu=\ell-\nu'-\nu''$ 处使用式 \eqref{eq:jet-six-general}。在互不相交的变量块中相乘，赋值相加。每个素位的阶乘修正至多为 $3(1+\log_2(2b))$。事实上，在多项式系数的 \namedresult{legendre}{勒让德数位和公式（Legendre's digit-sum formula）}中，三个正的数字和项各自除以 $p-1$ 后，均不超过 $\ell_\tau\le2b$ 的位数。
 
 为吸收此修正，置 $w=a/x_1$、$n_0=\lceil\ell_0/2\rceil$。在惰性素数处有 $\sum_{e\ge1,\ e\ {\rm odd}}p^{-e}=p/(p^2-1)=\gamma$，因而
 \[
@@ -79,7 +79,7 @@
  i_\tau=\left\lfloor (\ell_\tau-h)_+/p\right\rfloor,\qquad
  j_\tau=\min(i_\tau,\ell_{P\tau}).
 \]
-由 $\ell_\tau\le2b$ 和 $p>k$，得 $i_\tau\le h$。在素位 $t$ 处使用的次数为 $p j_t+j_{P^{-1}t}\le(\ell_t-h)_++\min(h,\ell_t)=\ell_t$。由附录 A.3，前六份的赋值至多为 $-\sum j_\tau$。上一段的单位系数构造填满剩余部分。对 $r=(\ell_\tau-h)_+$，有 $\ell_\tau!\mid r! B_\tau$ 且 $v(r!)=i_\tau+v(i_\tau!)$。此外 $i_\tau!\mid h!\mid B_\tau$，其中后一式由 $\binom{r+h}{h}$ 的整性得到。因而 $v(\ell_\tau!)-i_\tau\le 2v(B_\tau)$。最终有 $h\ge x^{42}$，故 $r\le\kappa_\tau$，从而
+由 $\ell_\tau\le2b$ 和 $p>k$，得 $i_\tau\le h$。在素位 $t$ 处使用的次数为 $p j_t+j_{P^{-1}t}\le(\ell_t-h)_++\min(h,\ell_t)=\ell_t$。由\statementref{附录}{jets:sharp}，前六份的赋值至多为 $-\sum j_\tau$。上一段的单位系数构造填满剩余部分。对 $r=(\ell_\tau-h)_+$，有 $\ell_\tau!\mid r! B_\tau$ 且 $v(r!)=i_\tau+v(i_\tau!)$。此外 $i_\tau!\mid h!\mid B_\tau$，其中后一式由 $\binom{r+h}{h}$ 的整性得到。因而 $v(\ell_\tau!)-i_\tau\le 2v(B_\tau)$。最终有 $h\ge x^{42}$，故 $r\le\kappa_\tau$，从而
 \[
  i_\tau-j_\tau\le(\kappa_\tau/p-\kappa_{P\tau})_+ .
 \]

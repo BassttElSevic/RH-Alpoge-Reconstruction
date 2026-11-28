@@ -9,7 +9,7 @@
 以下在给定的几何假设下导出这个等式。分散论证在 $j=m$ 时需要 $T=1$。链的行列式还要求在每个 $j$ 上有一个共同的 赫克算子（Hecke operator）。
 
 \subsection{从标号得到尖点分量}\label{tr:label}
-在选定的分裂处，主水平是到有限群 $G_w=\mathrm{GL}_r(k_w)$ 的乘积的约化映射之核。良幂等元为 $e_0=\sum_c e_c$，其中 $c$ 遍历良元组，$e_c$ 是相应特征标幂等元的张量积。每个良元组在第一个水平素数上方的某个 $w$ 处具有一个次数为 $r$ 的本原标号。令 $q=|k_w|$，该标号在 $\mathbb F_{q^r}$ 中的根生成 $\mathbb F_{q^r}^{\times}$。按所选定的与其特征标群的等同，这给出一个阶为 $q^r-1$ 的特征标。它的 弗罗贝尼乌斯轨道（Frobenius orbit）长度为 $r$，因为当 $0<h<r$ 时有 $0<q^h-1<q^r-1$。故标号的不可约因子标识出 $G_w$ 的 Green 尖点特征标 $\chi$，对应于次数为 $r$ 的轨道和单格分拆~\cite[\S8, Theorem~14]{green}。
+在选定的分裂处，主水平是到有限群 $G_w=\mathrm{GL}_r(k_w)$ 的乘积的约化映射之核。良幂等元为 $e_0=\sum_c e_c$，其中 $c$ 遍历良元组，$e_c$ 是相应特征标幂等元的张量积。每个良元组在第一个水平素数上方的某个 $w$ 处具有一个次数为 $r$ 的本原标号。令 $q=|k_w|$，该标号在 $\mathbb F_{q^r}$ 中的根生成 $\mathbb F_{q^r}^{\times}$。按所选定的与其特征标群的等同，这给出一个阶为 $q^r-1$ 的特征标。它的 弗罗贝尼乌斯轨道（Frobenius orbit）长度为 $r$，因为当 $0<h<r$ 时有 $0<q^h-1<q^r-1$。故标号的不可约因子标识出 $G_w$ 的 Green 尖点特征标 $\chi$，对应于次数为 $r$ 的轨道和单格分拆~\cite[{\href{https://doi.org/10.1090/S0002-9947-1955-0072878-2}{\S8, Theorem~14}}]{green}。
 
 从标号的多项式定义也可读出不变量的重数。在 Hall 代数中，以 $*$ 表示抛物诱导，以 $\mathbf{u}$ 表示常值函数，以 $\mu$ 表示它关于 $*$ 的逆，以 $\beta$ 表示所选乘法特征标在各特征值上的和，按重数计。不可约标号的 Green 函数在相差一个符号的意义下是 $C=(\beta\mu)*\mathbf{u}$ 的秩 $r$ 部分，其中 $\beta\mu$ 是逐点乘积。由\namedresult{finite-mackey}{有限群的麦基公式（Finite Mackey formula）}，分块平均 $\delta$ 与 $*$ 相容（将稳定子空间按它与第一块的交及其在商中的像分类）。由 $\delta\mathbf{u}=\mathbf{u}\otimes\mathbf{u}$ 可知 $\delta\mu=\mu\otimes\mu$。特征值之和在同一分块扩张上为常数，等于其各对角块上的和。因此
 \[
@@ -58,7 +58,7 @@
 \end{equation}
 $P$ 的正整数幂的支集由约化为分块形状 $\left(\begin{smallmatrix}0&*\\0&B\end{smallmatrix}\right)$ 的矩阵组成，其中 $B$ 可逆。取乘积或在右边乘以 $J$ 均保持此形状，故零为单根。从 $a$ 中去掉 $v$ 处的分量并在该处缩小水平，保持 $w$ 处的根基和。事实上，在 $v$ 处 $a$ 中的平移均为整，而在 $w$ 处最后一个因子具有上文所证的消失性质。等价地，缩小水平前，删去该分量的检验函数沿 $v$ 分量为常数，而缩小水平是在该处分开施加 $J$ 的示性函数。左卷积使每个正整数幂保持该消失性质。因此两处比较的结论给出，对所有 $h,j\ge1$，$\operatorname{tr}(A^hP^j)$ 在两个精细水平空间上相等。
 
-为恢复 $\operatorname{tr}(AE_0)$，固定 $j$，按 $A$ 的广义特征空间分解。在 $\alpha$ 空间上，$A^hP^j$ 的迹等于 $\alpha^h\operatorname{tr} P^j$，因为 $P$ 与幂零部分交换。在两种作用的非零特征值并集上，由 Vandermonde 行列式知矩阵 $(\alpha^h)_{1\le h\le N}$ 可逆，这里 $N$ 是这类特征值的个数。因此在每个非零 $\alpha$ 空间上，$P$ 的正整数次幂和一致。式 ~\eqref{tr:parahoric} 说明 $P$ 在该空间可逆。同一 \namedresult{vandermonde}{范德蒙德行列式论证（Vandermonde argument）}表明，正整数次幂和确定带重数的非零特征值多重集。在此空间 $B_\alpha$ 上，对 \eqref{tr:parahoric} 取行列式，得
+为恢复 $\operatorname{tr}(AE_0)$，固定 $j$，按 $A$ 的广义特征空间分解。在 $\alpha$ 空间上，$A^hP^j$ 的迹等于 $\alpha^h\operatorname{tr} P^j$，因为 $P$ 与幂零部分交换。在两种作用的非零特征值并集上，由 \namedresult{vandermonde}{范德蒙德行列式（Vandermonde determinant）}知矩阵 $(\alpha^h)_{1\le h\le N}$ 可逆，这里 $N$ 是这类特征值的个数。因此在每个非零 $\alpha$ 空间上，$P$ 的正整数次幂和一致。式 ~\eqref{tr:parahoric} 说明 $P$ 在该空间可逆。同一 \namedresult{vandermonde}{范德蒙德行列式论证（Vandermonde argument）}表明，正整数次幂和确定带重数的非零特征值多重集。在此空间 $B_\alpha$ 上，对 \eqref{tr:parahoric} 取行列式，得
 \[
   |\det(P\mid B_\alpha)|^2
   =(q^{r-2})^{\dim B_\alpha}(q^r)^{\operatorname{rank}(E_0\mid B_\alpha)} .

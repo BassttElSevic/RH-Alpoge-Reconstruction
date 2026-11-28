@@ -14,7 +14,7 @@
 这里 $w_+=\max(w,0)$，对 $n$ 的求和从 $1$ 开始。
 
 \subsection{确定中心化常数}
-设 $Q\ge1$，且 $d$ 是与 $Q$ 互素的奇素数。记 $L_\eta(s)=L(s,\eta)$，特征标在非单位上以零延拓，欧拉乘积取在所示的层上。由狄利克雷 $L$ 函数的经典延拓与不消失定理可知，在 $\Re s\ge1$ 内没有零点，唯一的奇点是主特征标在 $1$ 处的极点。为消去该极点，令
+设 $Q\ge1$，且 $d$ 是与 $Q$ 互素的奇素数。记 $L_\eta(s)=L(s,\eta)$，特征标在非单位上以零延拓，\namedresult{euler-product}{欧拉乘积公式（Euler product）}取在所示的层上。由\namedresult{dirichlet-continuation}{狄利克雷 L 函数的延拓与非消失定理（continuation and nonvanishing theorem for Dirichlet L-functions）}可知，在 $\Re s\ge1$ 内没有零点，唯一的奇点是主特征标在 $1$ 处的极点。为消去该极点，令
 \[
  D_\eta(s)=
  \begin{cases}
@@ -31,7 +31,7 @@
   \sum_{\eta\bmod Q}\left(\frac{D'_{\eta\chi_d}}{D_{\eta\chi_d}}
                              -\frac{D'_\eta}{D_\eta}\right)(s)-1\right].
 \end{equation}
-当 $\Re s>1$ 时，由特征标正交性和对数导数展开的绝对收敛性，得
+当 $\Re s>1$ 时，由\namedresult{character-orthogonality}{特征标正交关系（character orthogonality relations）}和对数导数展开的绝对收敛性，得
 \begin{align}
  \sum_{n\ge1}\lambda_{d,Q}(n)n^{-s}
  &=\frac1{\varphi(Q)}\sum_{\eta\bmod Q}
@@ -144,7 +144,7 @@
 对奇数 $p$，将两个被排除的比值平方以消去符号，再分别取 $j,i$ 次幂，便得到 $2j e_2\equiv2(j-i)e_1+2i e_3\pmod o$。由此所有指数相同。由于 $2^{s+v}$ 整除 $q_1$ 中与 $p$ 互素的部分，第一个比值平方后将给出 $p^{2i}\equiv1\bmod 2^{s+1}$。对奇数 $p$ 应用恒等式 $v_2(p^{2i}-1)=v_2(p-1)+v_2(p+1)+v_2(i)$ 得到 $2^s\le (p+1)2i$，与 $o$ 的选择矛盾。对 $p=2$，所有素位模 $3\ell_0$ 的余数相同，故第一个禁用比值将给出 $4^i\equiv1\bmod 3\ell_0$。然而 $4=1+3$ 在该模数下的阶为 $\ell_0$，而 $0<i<\ell_0$。稀疏性得证。以上是\src{New/Reduction/Data/Existence}{稀疏素位的构造}中关于数字向量球面及元素阶的计算在此处的应用。
 
 \paragraph{主同余层的两个素数}
-三个层素数都必须模 $q_2^2$ 同余于 $1$。这里用到经典 \namedresult{siegel-walfisz}{西格尔–瓦尔菲什定理（Siegel–Walfisz theorem）}的如下推论。对固定的 $C>0$ 和一切充分大的 $W$，若 $1\le Q\le W^C$ 且 $W\le V\le W^C$，则有素数 $p\equiv1\bmod Q$ 满足 $V\le\log p\le V+W$。为此，置 $Z=e^{V+W}$。此时 $Q\le(\log Z)^C$，带权素数计数 $\sum_{p\le Z,\ p\equiv1\,(Q)}\log p$ 的主项为 $Z/\varphi(Q)$，误差为 $O_C(Z e^{-c_C\sqrt{\log Z}})$。误差一致地为 $o(Z/\varphi(Q))$。因为 $V,Q$ 关于 $W$ 至多按多项式增长，剔除小于 $e^V$ 的素数至多损失 $Ve^V=o(Z/\varphi(Q))$。这里采用 Montgomery 与 Vaughan 的素数加权 \namedresult{siegel-walfisz}{西格尔–瓦尔菲什定理（Siegel–Walfisz theorem）}\cite[推论~11.21]{MV}，该书推论 11.19 给出 von Mangoldt 形式。可读版使用 $Q=(q_0d)^{2(s+6)}$。这些层上的实特征标均由固定模数 $(q_0d)^2$ 诱导。由无零点区域和 \namedresult{newman}{纽曼围道法（Newman's contour argument）}即可得到\src{Lib/Analytic/Primes}{受限的素数区间}。此处采用的经典估计允许下限常数是非有效的。
+三个层素数都必须模 $q_2^2$ 同余于 $1$。这里用到经典 \namedresult{siegel-walfisz}{西格尔–瓦尔菲什定理（Siegel–Walfisz theorem）}的如下推论。对固定的 $C>0$ 和一切充分大的 $W$，若 $1\le Q\le W^C$ 且 $W\le V\le W^C$，则有素数 $p\equiv1\bmod Q$ 满足 $V\le\log p\le V+W$。为此，置 $Z=e^{V+W}$。此时 $Q\le(\log Z)^C$，带权素数计数 $\sum_{p\le Z,\ p\equiv1\,(Q)}\log p$ 的主项为 $Z/\varphi(Q)$，误差为 $O_C(Z e^{-c_C\sqrt{\log Z}})$。误差一致地为 $o(Z/\varphi(Q))$。因为 $V,Q$ 关于 $W$ 至多按多项式增长，剔除小于 $e^V$ 的素数至多损失 $Ve^V=o(Z/\varphi(Q))$。这里采用 Montgomery 与 Vaughan 的素数加权 \namedresult{siegel-walfisz}{西格尔–瓦尔菲什定理（Siegel–Walfisz theorem）}\cite[{\href{https://doi.org/10.1017/CBO9780511618314}{推论~11.21}}]{MV}，该书\href{https://doi.org/10.1017/CBO9780511618314}{推论 11.19} 给出 von Mangoldt 形式。可读版使用 $Q=(q_0d)^{2(s+6)}$。这些层上的实特征标均由固定模数 $(q_0d)^2$ 诱导。由无零点区域和 \namedresult{newman}{纽曼围道法（Newman's contour argument）}即可得到\src{Lib/Analytic/Primes}{受限的素数区间}。此处采用的经典估计允许下限常数是非有效的。
 
 设 $h$ 为 $K$ 的类数。对 $i=0,\dots,h$，在 $10L+2iW$ 处取宽为 $W$ 的对数区间。由于最终有 $(2h+1)W\le L$，这些区间互不相交且包含于 $[10L,11L]$。将前述估计用于 $Q=q_2^2$，可得 $h+1$ 个不同的素数。它们都模 $d$ 同余于 $1$，因而在 $K$ 中分裂。在每个素数上方各取一个素理想，其中有两个同属一个理想类。记这两个理想下方的素数为 $p_0,p_1$。第一个理想与第二个理想之共轭的乘积是主理想，其整理想生成元 $\alpha$ 满足 $\alpha\bar\alpha=M=p_0p_1$。特别地，$b^{20}\le M\le b^{22}$。
 
@@ -154,7 +154,7 @@
  V_*=m\log\kappa_*+(m-1)\log(M\delta_E/(2\pi))
                     -\tfrac{15}{2}L .
 \]
-利用 $V_*$ 来选取第三个层素数，此量现已计入所选素位的平均权。由于 $E\subseteq\mathbb Q(\zeta_{q_1d})$，由根判别式的域塔不等式和分圆域的判别式公式，对一切充分大的 $x$ 有 $1\le\delta_E\le q_1d\le b$。又有 $1\le\kappa_*\le b$，故最终有 $19L\le\log(M\delta_E/(2\pi))\le23L$，并且
+利用 $V_*$ 来选取第三个层素数，此量现已计入所选素位的平均权。由于 $E\subseteq\mathbb Q(\zeta_{q_1d})$，由\namedresult{tower-disc}{判别式的塔式公式（discriminant tower formula）}和\namedresult{cyclotomic-disc}{分圆域判别式公式（cyclotomic discriminant formula）}，对一切充分大的 $x$ 有 $1\le\delta_E\le q_1d\le b$。又有 $1\le\kappa_*\le b$，故最终有 $19L\le\log(M\delta_E/(2\pi))\le23L$，并且
 \[
  mL\le V_*\le24mL
 \]
@@ -180,17 +180,17 @@
 \end{equation}
 每个 \(n\le y\) 的贡献为 \(\lambda_{d,q}(n)\int_n^y t^{-2}\,dt\)。由式~\(0\le\lambda_{d,q}\le2\Lambda\) 和切比雪夫界 \(\sum_{n\le t}\Lambda(n)\le6t\) 可得 \(|e(t)|\le13t\)。在 \([u,v]\) 上积分，得到 \eqref{eq:variation}。
 
-对 \eqref{eq:PNT}，应用固定模数 \(qd\) 的\namedresult{pnt-ap}{算术级数中的素数定理（prime number theorem for arithmetic progressions）}\cite[推论~11.19]{MV}。在满足同余条件 \(1\bmod q\) 的既约剩余类中，由\namedresult{crt}{中国剩余定理（Chinese remainder theorem）}，权 \(1-\chi_d\) 之和为 \(\varphi(d)\)。在模 \(qd\) 的非单位中，只有 \(d\) 的幂可能有贡献，其总权为 \(O_d(\log(2t))\)。因此，对每个固定的 \(B>1\)，有
+对 \eqref{eq:PNT}，应用固定模数 \(qd\) 的\namedresult{pnt-ap}{算术级数中的素数定理（prime number theorem for arithmetic progressions）}\cite[{\href{https://doi.org/10.1017/CBO9780511618314}{推论~11.19}}]{MV}。在满足同余条件 \(1\bmod q\) 的既约剩余类中，由\namedresult{crt}{中国剩余定理（Chinese remainder theorem）}，权 \(1-\chi_d\) 之和为 \(\varphi(d)\)。在模 \(qd\) 的非单位中，只有 \(d\) 的幂可能有贡献，其总权为 \(O_d(\log(2t))\)。因此，对每个固定的 \(B>1\)，有
 \[
  A_{d,q}(t)=\frac{t}{\varphi(q)}+O_{q,d,B}\big(t/(\log t)^B\big)\qquad(t\ge2).
 \]
-从而 \(e(t)t^{-2}\) 在无穷远处可积。对实数 \(s>1\)，由分部求和及式~\eqref{eq:p1Dir} 可得
+从而 \(e(t)t^{-2}\) 在无穷远处可积。对实数 \(s>1\)，由\namedresult{partial-summation}{阿贝尔分部求和公式（Abel summation formula）}及式~\eqref{eq:p1Dir} 可得
 \[
  s\int_1^\infty e(t)t^{-s-1}\,dt
  =\sum_{n\ge1}\lambda_{d,q}(n)n^{-s}-\frac{s}{\varphi(q)(s-1)}
  =G_{d,q}(s).
 \]
-令 \(s\downarrow1\)，由控制收敛定理得 \(\int_1^\infty e(t)t^{-2}\,dt=G_{d,q}(1)=c_{d,q}\)。因此 \(R_{d,q}(y)\) 等于尾积分的相反数。取 \(B=K+2\)，此量为 \(O_{q,d,K}((\log y)^{-K-1})\)，从而当 \(y\) 足够大时，得到系数为一的式~\eqref{eq:PNT}。
+令 \(s\downarrow1\)，由\namedresult{dominated}{勒贝格控制收敛定理（Lebesgue dominated convergence theorem）}得 \(\int_1^\infty e(t)t^{-2}\,dt=G_{d,q}(1)=c_{d,q}\)。因此 \(R_{d,q}(y)\) 等于尾积分的相反数。取 \(B=K+2\)，此量为 \(O_{q,d,K}((\log y)^{-K-1})\)，从而当 \(y\) 足够大时，得到系数为一的式~\eqref{eq:PNT}。
 \end{proof}
 形式化论证从正则化对数导数的\namedresult{tauberian}{定量陶伯定理（quantitative Tauberian theorem）}得到式~\eqref{eq:PNT}。此处所用的\namedresult{pnt-ap}{算术级数中的素数定理（prime number theorem for arithmetic progressions）}则可由 \(\Re s=1\) 附近的经典无零点估计推出。
 
@@ -201,7 +201,7 @@
 \end{equation}
 \end{theorem}
 \begin{proof}\leavevmode\hypertarget{proof:thm:all-y}{}
-选取满足 \(7\eta\le\varepsilon\) 的 \(0<\eta<1/100\)，以及整数 \(K\ge24/\eta\)。对每个充分大的整数 \(x\)，由\statementref{假设}{hyp:scale} 可在 \(x\) 处取到\statementref{定理}{thm:p1-data} 的一组数据，使其满足式~\eqref{eq:det}。对此组数据，式~\eqref{eq:p1-data-scale} 给出 \(m\ge\sqrt{x}\)、\(L\le2x^\eta\) 及 \(\log x_1\ge x^{\eta/12}\)。当 \(q=q_0,1\) 时，式~\eqref{eq:PNT} 给出 \(|R_{d,q}(x_1)|\le x^{-2}\)。代入式~\eqref{eq:one} 得
+为证式~\eqref{eq:real}，选取满足 \(7\eta\le\varepsilon\) 的 \(0<\eta<1/100\)，以及整数 \(K\ge24/\eta\)。对每个充分大的整数 \(x\)，由\statementref{假设}{hyp:scale} 可在 \(x\) 处取到\statementref{定理}{thm:p1-data} 的一组数据，使其满足式~\eqref{eq:det}。对此组数据，式~\eqref{eq:p1-data-scale} 给出 \(m\ge\sqrt{x}\)、\(L\le2x^\eta\) 及 \(\log x_1\ge x^{\eta/12}\)。当 \(q=q_0,1\) 时，式~\eqref{eq:PNT} 给出 \(|R_{d,q}(x_1)|\le x^{-2}\)。代入式~\eqref{eq:one} 得
 \begin{align*}
  R_{d,q_0}(x)&\le64\varphi(q_0)x^{-1/2+6\eta}
                  +(1+2x^\eta)x^{-2}\\
@@ -246,8 +246,8 @@
 \end{proof}
 余项 \(E\) 为实值可测函数。由 \(0\le\lambda_{d,Q}(n)\le2\log n\)，与 \(\sum_{n\le y}2\log(n)/n\) 比较可知，在 \(y=e^v\) 时平滑和至多为 \(O(1+v^2)\)。因此当 \(v\ge0\) 时有 \(|E(v)|\ll_{d,Q}e^v\)。相应的形式化构造见\src{Lib/Analytic/EntireLFunction}{整 \(L\) 函数}和\src{New/Reduction/Zeros/PrimeError}{带极点的素数余项}。
 
-\subsection{朗道的实轴论证（Landau's real-axis argument）}
-为从 \(E\) 的上界推出全纯性，需知道可能出现在实轴边界上的极点的留数符号。下述形式的 \namedresult{landau-singularity}{朗道奇点定理（Landau's singularity theorem）}明确给出了所需符号\cite[引理~15.1]{MV}\cite[第 II 章，定理~5b]{widder}。
+\subsection[朗道的实轴论证（Landau's real-axis argument）]{\namedresult{landau-one-sided}{朗道的实轴论证（Landau's real-axis argument）}}
+为从 \(E\) 的上界推出全纯性，需知道可能出现在实轴边界上的极点的留数符号。下述形式的 \namedresult{landau-singularity}{朗道奇点定理（Landau's singularity theorem）}明确给出了所需符号\cite[{\href{https://doi.org/10.1017/CBO9780511618314}{引理~15.1}}]{MV}\cite[{\href{https://press.princeton.edu/books/hardcover/9780691653693/laplace-transform}{第 II 章，定理~5b}}]{widder}。
 
 \begin{lemma}[单侧朗道判据（One-sided Landau criterion）]\label{lem:p1landau}
 设 $E$ 是 $[0,\infty)$ 上的实值可测函数，满足 $|E(v)|\le Ce^v$。假设其按上文定义的变换 $F$ 可亚纯延拓到 $\Re s>0$，并且在其中至多有一阶极点。固定 $\beta>0$。若最终有 $E(v)\le e^{(\beta-1)v}$，且
@@ -275,7 +275,7 @@
 \]
 为非负实数，因为其中的 $P(u)$ 是正积分。此极限等于留数，故留数为零，延拓在 $\alpha$ 处正则。
 
-选取 \(r>0\)，使得延拓在以 \(\alpha\) 为中心、半径为 \(3r\) 的圆盘内全纯，并置 \(u=\alpha+r/2\)。在收敛半平面内求导，得 \((-1)^kP^{(k)}(u)=\int v^k e^{-uv}\,d\mu(v)\)。在 \(u\) 处的 泰勒级数（Taylor series）在 \(u-r<\alpha\) 处收敛。由于该点的各项非负，由单调收敛定理得
+选取 \(r>0\)，使得延拓在以 \(\alpha\) 为中心、半径为 \(3r\) 的圆盘内全纯，并置 \(u=\alpha+r/2\)。在收敛半平面内求导，得 \((-1)^kP^{(k)}(u)=\int v^k e^{-uv}\,d\mu(v)\)。在 \(u\) 处的 泰勒级数（Taylor series）在 \(u-r<\alpha\) 处收敛。由于该点的各项非负，由\namedresult{monotone}{单调收敛定理（monotone convergence theorem）}得
 \[
  \sum_{k\ge0}\frac{r^k}{k!}\int v^k e^{-uv}\,d\mu(v)
    =\int e^{-(u-r)v}\,d\mu(v).
@@ -325,12 +325,12 @@
 \[
  F_T(s)=G_j(s)L(s,\chi)M_T(s)-G_j(s)^2
 \]
-在 $\Re s=2$ 上为 $O(T^{-1})$。若 $J(\chi,T)\le T^{2\delta}$，则由 $\Re s=1/2$ 的界可知，在该直线上有 $F_T(s)\ll T^{4\delta}$。固定 $\chi,T$ 时，\namedresult{mellin-integral}{梅林积分（Mellin integral）}给出带内的一个有界全纯函数，且在边界上连续。于是由\namedresult{three-lines}{阿达马三线定理（Hadamard three-lines theorem）}\cite[引理~4.6]{brown}，对 $\beta\le\Re s\le1$ 有
+在 $\Re s=2$ 上为 $O(T^{-1})$。若 $J(\chi,T)\le T^{2\delta}$，则由 $\Re s=1/2$ 的界可知，在该直线上有 $F_T(s)\ll T^{4\delta}$。固定 $\chi,T$ 时，\namedresult{mellin-integral}{梅林积分（Mellin integral）}给出带内的一个有界全纯函数，且在边界上连续。于是由\namedresult{three-lines}{阿达马三线定理（Hadamard three-lines theorem）}\cite[{\href{https://www.ms.uky.edu/~rbrown/courses/ma773/notes.pdf}{引理~4.6}}]{brown}，对 $\beta\le\Re s\le1$ 有
 \[
  |F_T(s)|\ll T^{4\delta(1-\omega)-\omega}\le T^{-2\delta},\qquad
  \omega=\frac{\Re s-1/2}{3/2}\ge6\delta .
 \]
-在 $L(s,\chi)$ 的零点处，$|G_j(s)|^2\ll T^{-2\delta}$。对 $j=0,1$，当 $1/2\le\Re s\le1$、$|\Im s|\le H$ 时，伽马因子的模具有正下界，这在 $T$ 充分大时导致矛盾。由欧拉乘积，在 $\Re s>1$ 时不存在零点。
+在 $L(s,\chi)$ 的零点处，$|G_j(s)|^2\ll T^{-2\delta}$。对 $j=0,1$，当 $1/2\le\Re s\le1$、$|\Im s|\le H$ 时，伽马因子的模具有正下界，这在 $T$ 充分大时导致矛盾。由\namedresult{euler-product}{欧拉乘积公式（Euler product）}，在 $\Re s>1$ 时不存在零点。
 \end{proof}
 
 \subsection{对二次剩余符号取平均}
@@ -341,7 +341,7 @@
 \end{equation}
 固定 $u$ 时，由高斯衰减可逐项展开。对一对 $n,m$，特征标和为 $\sum_{v\le T^2}b_v(nm)$。当 $(nm)^\circ$ 是完全平方数时，其模至多为 $T^2$。取 $A=1/2+\delta$ 并应用 $|w_j(y)|\ll_A y^{-A}$，可知这对数的贡献至多为 $O_\delta(T^2u^{-2\delta}(nm)^{-1/2-\delta})$。写成 $n=2^h t k^2$ 和 $m=2^i t l^2$，其中 $t$ 为无平方因子的奇数，$k,l$ 为奇数。对 $h,i$ 求和，得到几何级数。$t,k,l$ 的指数均为 $-1-2\delta$，因此其余各和均收敛。
 
-当 $(nm)^\circ$ 不是完全平方数时，$b_v(nm)$ 等于一个固定符号乘以关于 $v$ 的模 $(nm)^\circ$ 非主特征标。由 \namedresult{polya-vinogradov}{波利亚–维诺格拉多夫不等式（Pólya–Vinogradov inequality）}\cite[定理~9.18]{MV}，区间和为 $\ll ((nm)^\circ)^{1/2}(1+\log((nm)^\circ))\ll_\delta(nm)^{1/2+\delta/2}$。取 $A=3/2+\delta$，得到每对数的贡献为 $O_\delta(u^{-2-2\delta}(nm)^{-1-\delta/2})$。对 $n,m$ 求和并用 $u^{-2}\le T^2$，即证式~\eqref{eq:p1-twist-second}。
+当 $(nm)^\circ$ 不是完全平方数时，$b_v(nm)$ 等于一个固定符号乘以关于 $v$ 的模 $(nm)^\circ$ 非主特征标。由 \namedresult{polya-vinogradov}{波利亚–维诺格拉多夫不等式（Pólya–Vinogradov inequality）}\cite[{\href{https://doi.org/10.1017/CBO9780511618314}{定理~9.18}}]{MV}，区间和为 $\ll ((nm)^\circ)^{1/2}(1+\log((nm)^\circ))\ll_\delta(nm)^{1/2+\delta/2}$。取 $A=3/2+\delta$，得到每对数的贡献为 $O_\delta(u^{-2-2\delta}(nm)^{-1-\delta/2})$。对 $n,m$ 求和并用 $u^{-2}\le T^2$，即证式~\eqref{eq:p1-twist-second}。
 
 记 $J_j(c,T)$ 为定义 $J$ 的积分，其中系数为 $c$、奇偶性为 $j$。对 \eqref{eq:p1-twist-second} 中的 $v$ 用 \namedresult{cauchy-schwarz}{柯西–施瓦茨不等式（Cauchy–Schwarz inequality）}，得到绝对值之和的上界为 $O_\delta(T^2u^{-\delta})$，对 $\alpha$ 和 $\mu\alpha$ 都成立。积分得
 \begin{equation}\label{eq:p1-twist-mean}
@@ -357,10 +357,10 @@
 \[
  B(X)\ll_{Q,H,\delta} X^{1-\delta/2}.
 \]
-按二进区间求和，可知例外素数的倒数之和有限。由解析形式的\namedresult{dirichlet}{狄利克雷算术级数定理（Dirichlet's theorem on arithmetic progressions）}\cite[第 4 章]{MV}，该既约剩余类中素数的倒数和发散。故此剩余类中有无穷多个素数满足命题的要求。
+按二进区间求和，可知例外素数的倒数之和有限。由解析形式的\namedresult{dirichlet}{狄利克雷算术级数定理（Dirichlet's theorem on arithmetic progressions）}\cite[{\href{https://doi.org/10.1017/CBO9780511618314}{第 4 章}}]{MV}，该既约剩余类中素数的倒数和发散。故此剩余类中有无穷多个素数满足命题的要求。
 \end{proof}
 
-形式化论证在最后一步采用权 $(\log d)/d$。同一二进区间估计仍给出例外项之和收敛，而整个算术级数上的和发散。\namedresult{poisson-transform}{泊松变换（Poisson transform）}中的高斯归一化见\src{Lib/Analytic/DirichletTheta}{狄利克雷 θ 变换}，其中 Gauss 和的绝对值为 $\sqrt q$。加权选取的论证见\src{Lib/Analytic/QuadraticTwist}{二次扭曲的选取}。
+形式化论证在最后一步采用权 $(\log d)/d$。同一二进区间估计仍给出例外项之和收敛，而整个算术级数上的和发散。\namedresult{poisson-transform}{泊松变换（Poisson transform）}中的高斯归一化见\namedresult{dirichlet-theta}{狄利克雷 θ 变换（Dirichlet theta transformation）}（\src{Lib/Analytic/DirichletTheta}{Lean 源码}），其中 Gauss 和的绝对值为 $\sqrt q$。加权选取的论证见\src{Lib/Analytic/QuadraticTwist}{二次扭曲的选取}。
 
 \section{不消失性与反射}\label{sec:descent}
 \subsection{按假定零点的高度选取扭曲}
@@ -376,11 +376,11 @@
 
 对实数 $\beta<u<1$，式~\eqref{eq:p1res} 此时给出的留数为 $n_Q(u)/[\varphi(Q)u(1-u)]\ge0$。变换在 $1$ 处正则。当 $u>\max(1,\beta)$ 时，未经扭曲的各因子也非零，因此留数为零。故由\statementref{引理}{lem:p1landau}，在 $\Re s>\beta$ 内全纯。在 $\rho$ 处留数为零，且由 $H$ 的选择知 $n_{Q,d}(\rho)=0$。于是式~\eqref{eq:p1res} 给出 $n_Q(\rho)=0$。此量是若干非负阶数之和，故对每个 $\psi\bmod Q$ 均有 $D_\psi(\rho)\ne0$。由于 $\rho\ne1$，$L(\rho,\psi)$ 也非零。
 \end{proof}
-在\src{New/Reduction/Zeros/Criterion}{单侧不消失定理}中，高度 $H$ 确定的矩形同时控制 $\rho$ 处的留数和实轴上的符号。下限 $Y_d$ 可依赖于为此矩形选取的素数。
+在\hyperref[thm:p1criterion]{单侧非消失定理（one-sided nonvanishing theorem）}（\src{New/Reduction/Zeros/Criterion}{Lean 源码}）中，高度 $H$ 确定的矩形同时控制 $\rho$ 处的留数和实轴上的符号。下限 $Y_d$ 可依赖于为此矩形选取的素数。
 
 \subsection{回到原来的模数}
 \begin{proof}[\statementref{定理}{thm:main} 的证明（Proof of Theorem~\ref{thm:main}）]
-固定特征标 $\chi\bmod q$，其中 $q\ge1$。在 $\Re s\ge1$ 上，断言由经典的不消失定理给出，主特征标在 $1$ 处的极点除外。取满足 $1/2<\Re\rho<1$ 的 $\rho$，并选取 $1/2<\beta<\Re\rho$。置
+固定特征标 $\chi\bmod q$，其中 $q\ge1$。在 $\Re s\ge1$ 上，断言由\namedresult{dirichlet-continuation}{狄利克雷 L 函数的经典非消失定理（classical nonvanishing theorem for Dirichlet L-functions）}给出，主特征标在 $1$ 处的极点除外。取满足 $1/2<\Re\rho<1$ 的 $\rho$，并选取 $1/2<\beta<\Re\rho$。置
 \[
  Q=18480q,\qquad d_0=Q/2-1=9240q-1 .
 \]
@@ -389,9 +389,9 @@
  L(s,\chi_Q)=L(s,\chi)\!
  \prod_{\substack{p\mid Q\\p\nmid q}}(1-\chi(p)p^{-s})\label{eq:level}
 \end{equation}
-在 $\Re s>1$ 内由欧拉乘积得到，其余处由亚纯延拓得到。在 $s=\rho$ 处，左端非零，故 $L(\rho,\chi)\ne0$。
+在 $\Re s>1$ 内由\namedresult{euler-product}{欧拉乘积公式（Euler product）}得到，其余处由亚纯延拓得到。在 $s=\rho$ 处，左端非零，故 $L(\rho,\chi)\ne0$。
 
-设 $\psi$ 为诱导 $\chi$ 的本原特征标。在式~\eqref{eq:level} 中从 $\psi$ 的导子升至 $q$ 时增加的欧拉因子，在 $\Re s>0$ 时均非零，因为 $|\psi(p)p^{-s}|<1$。因此 $L(s,\chi)$ 在开临界带中的零点必为 $L(s,\psi)$ 的零点。伽马因子在此带内有限且非零，而本原特征标的函数方程\cite[\S10.1]{MV} 给出 $L(1-s,\bar\psi)=0$。在 $s$ 和 $1-s$ 处分别应用半平面中的不消失性，得到 $\Re s\le1/2$ 和 $1-\Re s\le1/2$。
+设 $\psi$ 为诱导 $\chi$ 的本原特征标。在式~\eqref{eq:level} 中从 $\psi$ 的导子升至 $q$ 时增加的欧拉因子，在 $\Re s>0$ 时均非零，因为 $|\psi(p)p^{-s}|<1$。因此 $L(s,\chi)$ 在开临界带中的零点必为 $L(s,\psi)$ 的零点。伽马因子在此带内有限且非零，而本原特征标的函数方程\cite[{\href{https://doi.org/10.1017/CBO9780511618314}{\S10.1}}]{MV} 给出 $L(1-s,\bar\psi)=0$。在 $s$ 和 $1-s$ 处分别应用半平面中的不消失性，得到 $\Re s\le1/2$ 和 $1-\Re s\le1/2$。
 
 取 $q=1$，就得到 $\zeta$ 在该半平面上的断言。设 $\zeta(s)=0$，且该零点并非负偶整数。那么 $s\ne1$，并且由 $\zeta(0)=-1/2$ 知 $s\ne0$。因子 $\pi^{-s/2}\Gamma(s/2)$ 在 $s$ 处有限且非零，因此完备化的 zeta 函数在 $s$ 和 $1-s$ 处均为零。若 $\Re s<1/2$，则 $\Re(1-s)>1/2$ 且 $1-s\ne1$。伽马因子在该处有限且非零，于是 $\zeta(1-s)=0$，与半平面中的不消失性矛盾。同一不消失性也排除了 $\Re s>1/2$。
 \end{proof}
@@ -406,7 +406,7 @@
  A_{d,Q}(t)=\frac1{\varphi(Q)}
   \sum_{\xi\bmod Q}\bigl(\psi(t,\xi)-\psi(t,\xi\chi_d)\bigr).
 \]
-第一个和中恰有一个主特征标。根据\namedresult{crt}{中国剩余定理（Chinese remainder theorem）}，第二个和中的每个扭曲都是非主特征标，包括 \(Q=1\) 的情形。在 GRH 下，对固定层 \(Q,Qd\) 应用素数定理可得 \(A_{d,Q}(t)-t/\varphi(Q)\ll_{d,Q}\sqrt{t}\log^2(2t)\) \cite[定理~13.7]{MV}。非本原的欧拉因子使相应的本原和改变 \(O_{d,Q}(\log(2t))\)。由式~\eqref{eq:integralR} 和\statementref{引理}{lem:pnt}，\(R_{d,Q}(y)\) 等于该中心化误差关于 \(dt/t^2\) 的尾积分的相反数。因此 \(\lvert R_{d,Q}(y)\rvert\ll_{d,Q} y^{-1/2}\log^2(2y)\)。
+第一个和中恰有一个主特征标。根据\namedresult{crt}{中国剩余定理（Chinese remainder theorem）}，第二个和中的每个扭曲都是非主特征标，包括 \(Q=1\) 的情形。在 GRH 下，对固定层 \(Q,Qd\) 应用\namedresult{pnt-ap}{算术级数中的素数定理（prime number theorem for arithmetic progressions）}可得 \(A_{d,Q}(t)-t/\varphi(Q)\ll_{d,Q}\sqrt{t}\log^2(2t)\) \cite[{\href{https://doi.org/10.1017/CBO9780511618314}{定理~13.7}}]{MV}。非本原的欧拉因子使相应的本原和改变 \(O_{d,Q}(\log(2t))\)。由式~\eqref{eq:integralR} 和\statementref{引理}{lem:pnt}，\(R_{d,Q}(y)\) 等于该中心化误差关于 \(dt/t^2\) 的尾积分的相反数。因此 \(\lvert R_{d,Q}(y)\rvert\ll_{d,Q} y^{-1/2}\log^2(2y)\)。
 
 $-1\bmod q_0$ 的纤维有 $A$ 个成员，因此选定的子集满足 $B\le A$。将此代入式~\eqref{eq:count}，并用 $f=A\varphi(q_0)$ 和 $m<2\sqrt{x}$，得
 \[

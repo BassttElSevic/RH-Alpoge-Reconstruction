@@ -1,0 +1,55 @@
+% The first citation supplies the return destination for each printed equation
+% tag. Write the association to the auxiliary file so it also works forwards.
+\makeatletter
+\newcommand{\registerequationreturn}[2]{\csgdef{eqreturn@#1}{#2}}
+\newcommand{\recordequationuse}[1]{%
+  \ifmeasuring@\else
+    \ifcsname r@#1\endcsname
+      \ifcsname equationused@#1\endcsname\else
+        \csgdef{equationused@#1}{}%
+        \hypertarget{eq-use:#1}{}%
+        \begingroup
+        \edef\printedtag{\getrefnumber{#1}}%
+        % amsmath gives explicit tags such as (D) an extra brace group.
+        \edef\printedtag{\expandafter\@firstofone\printedtag}%
+        \protected@write\@auxout{}{\string\registerequationreturn{\printedtag}{#1}}%
+        \endgroup
+      \fi
+    \fi
+  \fi}
+\renewcommand{\eqref}[1]{%
+  \recordequationuse{#1}\hyperref[#1]{\textup{(\ref*{#1})}}}
+\AtBeginDocument{%
+  \let\originaltagform\tagform@
+  \def\tagform@#1{%
+    \ifmeasuring@\originaltagform{#1}\else
+      \begingroup
+      \let\savedmakeanchor\Hy@make@anchor
+      \let\Hy@make@anchor\@empty
+      \edef\tagkey{#1}%
+      \let\Hy@make@anchor\savedmakeanchor
+      \ifcsname eqreturn@\tagkey\endcsname
+        \hyperlink{eq-use:\csuse{eqreturn@\tagkey}}{\originaltagform{#1}}%
+      \else
+        \originaltagform{#1}%
+      \fi
+      \endgroup
+    \fi}%
+  \let\originalsectionnumber\@seccntformat
+  \renewcommand{\@seccntformat}[1]{%
+    \protect\hyperlink{contents:\@currentHref}{\originalsectionnumber{#1}}}%
+  \patchcmd{\H@old@part}{\partname\nobreakspace\thepart}%
+    {\hyperlink{contents:\@currentHref}{\partname\nobreakspace\thepart}}%
+    {}{\PackageWarning{crosslinks}{Part-number link could not be installed}}}
+
+% Place the return target on the actual contents entry, even at a page break.
+\newcommand{\linkedcontents}{%
+  \begingroup
+  \def\namedresult##1##2{##2}%
+  \def\guidetitle##1##2{##2}%
+  \let\originalcontentsline\contentsline
+  \renewcommand{\contentsline}[4]{%
+    \originalcontentsline{##1}{\hypertarget{contents:##4}{}##2}{##3}{##4}}%
+  \tableofcontents
+  \endgroup}
+\makeatother

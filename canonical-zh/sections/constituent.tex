@@ -1,9 +1,9 @@
 \subsection{主临界直线的 Selmer 数据}\label{moment:line}
 
-固定第 $1\leq j\leq m$ 步的主临界对 $(\nu,z)$，令 $t_0=2z-1$。记两个不同的水平素数为 $p_0,p_1$，并记 $f=[E:\mathbb Q]/2$。在每个选定的处，$\nu$ 的温和特征标为指定的剩余特征标的第 $j$ 次幂，该剩余特征标的阶为 $q_2=(q_0d)^{s+6}$。每个 $p_h$ 上方的每对共轭处中各选一处，且 $p_h\equiv 1\pmod {q_2^2}$。这就是构造所要求的水平条件和主临界对条件。特别地，$p_h$ 在 $E$ 中完全分裂，而该域的导子整除 $q_1d\mid q_2$。在 $\ell$ 处扩大系数域，使之包含特征标的值及所有标记的嵌入。令 $\mathcal O$ 为其整数环，$\pi$ 为素元，$T$ 为  \S\ref{rankone:main} 中的稳定直线，其特征标记为 $\tau$。在一对复嵌入处，它的权为 $z-1-c_v$ 和 $z-1+c_v$，且 $\tau^c\tau=\epsilon_\ell^{1-t_0}$。该直线只可能在 $\ell p_0p_1$ 上方的处分歧。
+固定第 $1\leq j\leq m$ 步的主临界对 $(\nu,z)$，令 $t_0=2z-1$。记两个不同的水平素数为 $p_0,p_1$，并记 $f=[E:\mathbb Q]/2$。在每个选定的处，$\nu$ 的温和特征标为指定的剩余特征标的第 $j$ 次幂，该剩余特征标的阶为 $q_2=(q_0d)^{s+6}$。每个 $p_h$ 上方的每对共轭处中各选一处，且 $p_h\equiv 1\pmod {q_2^2}$。这就是构造所要求的水平条件和主临界对条件。特别地，$p_h$ 在 $E$ 中完全分裂，而该域的导子整除 $q_1d\mid q_2$。在 $\ell$ 处扩大系数域，使之包含特征标的值及所有标记的嵌入。令 $\mathcal O$ 为其整数环，$\pi$ 为素元，$T$ 为  \hyperref[rankone:main]{\S\ref*{rankone:main}} 中的稳定直线，其特征标记为 $\tau$。在一对复嵌入处，它的权为 $z-1-c_v$ 和 $z-1+c_v$，且 $\tau^c\tau=\epsilon_\ell^{1-t_0}$。该直线只可能在 $\ell p_0p_1$ 上方的处分歧。
 
 \paragraph{$\ell$ 处的局部秩}
-对 $v\mid\ell$，令 $Z_v$ 为取值于 $T$ 的连续上闭链，其中只取有理上同调类属于 Bloch--Kato 群 $H^1_f(E_v,V)$ 的上闭链，这里 $V=T[1/\ell]$。在每一级挠系数上施加对 $Z_v$ 成立的齐次取值关系，就给出了 G.2 的整性条件。上边缘属于 $Z_v$。这个模无挠且在 $\mathcal O$ 上有限生成，因为上边缘构成 $T$ 的一个像，而局部 伽罗瓦上同调（Galois cohomology）表明 $H^1(E_v,T)$ 有限生成。紧分解群上的有理上闭链有界，因此将 $Z_v$ 与系数域作张量积，可得所有上同调类满足有限局部条件的有理上闭链。该特征标潜在晶体，因而是 de Rham 的。Bloch--Kato 维数公式（\href{https://virtualmath1.stanford.edu/~conrad/BSDseminar/refs/BKTamagawa.pdf}{\emph{L-functions and Tamagawa numbers of motives}，推论 3.8.4}~\cite{bk}）给出 $\dim H^1_f=\dim H^0+\dim(D_{\rm dR}/\mathrm{Fil}^0)$。加上上边缘的维数 $1-\dim H^0$，得到
+对 $v\mid\ell$，令 $Z_v$ 为取值于 $T$ 的连续上闭链，其中只取有理上同调类属于 Bloch--Kato 群 $H^1_f(E_v,V)$ 的上闭链，这里 $V=T[1/\ell]$。在每一级挠系数上施加对 $Z_v$ 成立的齐次取值关系，就给出了 G.2 的整性条件。上边缘属于 $Z_v$。这个模无挠且在 $\mathcal O$ 上有限生成，因为上边缘构成 $T$ 的一个像，而局部 伽罗瓦上同调（Galois cohomology）表明 $H^1(E_v,T)$ 有限生成。紧分解群上的有理上闭链有界，因此将 $Z_v$ 与系数域作张量积，可得所有上同调类满足有限局部条件的有理上闭链。该特征标潜在晶体，因而是 de Rham 的。\namedresult{bloch-kato}{布洛赫–加藤维数公式（Bloch–Kato dimension formula）}（\href{https://virtualmath1.stanford.edu/~conrad/BSDseminar/refs/BKTamagawa.pdf}{\emph{L-functions and Tamagawa numbers of motives}，推论 3.8.4}~\cite{bk}）给出 $\dim H^1_f=\dim H^0+\dim(D_{\rm dR}/\mathrm{Fil}^0)$。加上上边缘的维数 $1-\dim H^0$，得到
 \[
   \operatorname{rank}_{\mathcal O} Z_v
   =1+\#\{\sigma\mid v : \operatorname{HT}_{\sigma}(V)<0\}.
@@ -13,7 +13,7 @@
 \paragraph{惯性标量与原有局部项}
 记 $Q=q_2$。在 $p_h$ 上方的选定处 $w\nmid\ell$，根据\namedresult{local-reciprocity}{局部互反律（local reciprocity）}下的秩一公式，$\tau$ 在温和惯性生成元上的值 $\xi$ 的阶是 $Q/\gcd(Q,j)$。将生成元或特征标取逆不改变这个阶。选取 $a\in\{2,5\}$，使之不同于 $\ell$。由于 $a\mid q_0$，在所构造的尺度上有 $a^s\mid Q$ 且 $a^s\ge 2^s=m^{22}>2m$。如果 $\xi$ 的剩余阶整除 $2$，那么对某个 $b$ 就有 $Q\mid 2j\ell^b$，进而 $a^s\mid 2j$。因此 $\xi^2-1$ 和 $\xi-1$ 都是单位。在 $w$ 处，惯性群的分圆特征标平凡，所以对所选的生成元 $\sigma$ 有 $\tau(\sigma^{-c})=\tau(\sigma)=\xi$，其中 $\sigma^{-c}=(c\sigma c^{-1})^{-1}$。这也处理了共轭处。$p_0,p_1$ 中至少一个不同于 $\ell$，因此总能找到这样的 $\sigma$。秩一情形下恒等元在像中，所以矩阵代数条件成立。
 
-对 $W=T/\pi^u T$，其局部 泰特对偶（Tate dual）在每个这样的 $w$ 处都没有非零不变量，因为一个惯性生成元在对偶上作用为 $\xi^{-1}$，而 $\xi-1$ 是单位。由局部对偶性和 $w\nmid\ell$ 处的欧拉示性数可得 $\operatorname{length} Z^1(E_w,W)=\operatorname{length}W$。所以 G.2 原有局部条件所限制的上闭链没有正的超额量。如果第一个辅助素数的 Frobenius 及其共轭的逆具有指定的剩余惯性值，那么放宽该素数处条件时的两项行列式损失也都消失。这是 G.2 中的一个开同余条件。
+对 $W=T/\pi^u T$，其局部 泰特对偶（Tate dual）在每个这样的 $w$ 处都没有非零不变量，因为一个惯性生成元在对偶上作用为 $\xi^{-1}$，而 $\xi-1$ 是单位。由\namedresult{tate-duality}{局部泰特对偶（local Tate duality）}和 $w\nmid\ell$ 处的欧拉示性数可得 $\operatorname{length} Z^1(E_w,W)=\operatorname{length}W$。所以 G.2 原有局部条件所限制的上闭链没有正的超额量。如果第一个辅助素数的 Frobenius 及其共轭的逆具有指定的剩余惯性值，那么放宽该素数处条件时的两项行列式损失也都消失。这是 G.2 中的一个开同余条件。
 
 \paragraph{整体项}
 $W$ 的共轭 泰特对偶的特征标是 $\epsilon_\ell(\tau^c)^{-1}=\tau\epsilon_\ell^{t_0}$。作为 $\mathcal O$ 模，泰特对偶在 $\mathcal O/\pi^u$ 上自由且秩为一，因为 $\mathcal O$ 的迹对偶分式理想是主理想。选取 $p_h\ne\ell$。在 $p_h$ 上方剩余次数为一的处，算术 弗罗贝尼乌斯提升（Frobenius lift）的分圆特征标值是 $p_h$。$T$ 在此处分歧也不影响上述特征标之商。因此从 $W$ 到其共轭 泰特对偶的每个等变映射的像都被 $p_h^{t_0}-1$ 零化。在一个基向量上的值就决定了这个映射。对所有 $u$，等变映射空间的长度除以 $v_\pi(\ell)$ 后统一以 $v_\ell(p_h^{t_0}-1)$ 为上界。群阶给出的预算可涵盖这个整数，因为当 $t=5r$ 时有 $t_0=2z-1\le 2r-1\le r t$，并且 $p_h^{t_0}-1$ 是所选 $\mathrm{GL}_{rt}(\mathbb F_{p_h})$ 的阶的一个因子。至此，对具有上述局部条件的显式未扭曲直线，G.2 的秩、标量和长度假设均已验证。在每个固定的挠层次上，可取系数域的非分歧扩张，以满足 G.1 对剩余域大小的条件，其分歧指数不变。
@@ -32,7 +32,7 @@ $W$ 的共轭 泰特对偶的特征标是 $\epsilon_\ell(\tau^c)^{-1}=\tau\epsil
  \sum_{i=0}^{d-a}{d-a\brack i}_q(-Z)^i q^{\binom{i}{2}}
  = (Z;q)_{d-a},\qquad (Z;q)_h=\prod_{i=0}^{h-1}(1-q^iZ).
 \]
-此处高斯二项式系数计数 $\ker\bar y$ 中的 $i$ 维子空间。展开乘积即得有限 $q$ 二项式恒等式。矩阵非整时各项全为零。列向量及其转置具有相同的秩 $a\in\{0,1\}$。因此
+此处高斯二项式系数计数 $\ker\bar y$ 中的 $i$ 维子空间。展开乘积即得\namedresult{q-binomial}{有限 q 二项式定理（finite q-binomial theorem）}。矩阵非整时各项全为零。列向量及其转置具有相同的秩 $a\in\{0,1\}$。因此
 \[
  (Z;q)_{N-a}=(Z;q)_{t_0}(q^{t_0}Z;q)_{1-a}.
 \]
@@ -44,11 +44,11 @@ $W$ 的共轭 泰特对偶的特征标是 $\epsilon_\ell(\tau^c)^{-1}=\tau\epsil
 \]
 如本文对特征标提升的归一化所规定，将整体提升乘以源端的水平指数后，该恒等式仍然成立。要从中读出特征值，还要求提升非零。
 
-在几何 Frobenius 处用 $\alpha^{-1}$ 对目标端作归一化扭曲后，一次项系数的相反数为 $q^{t_0}/\beta+\sum_{a=0}^{t_0-1}q^a$。为核对归一化，记 $u=\nu\eta$。偶数秩时的分裂约定为 $a_V=u\,\upsilon_{U(1)}^{z}$，其中 $\upsilon_{U(1)}(x/\bar x)=\upsilon(x)^2$。因此 $\beta=q^{z}u(\varpi_w/\bar\varpi_w)$。由此首项为 $q^{z-1}u(\varpi_w/\bar\varpi_w)^{-1}$，即 $u(x/\bar x)^{-1}|x|^{1-z}$ 在  \S\ref{rankone:main} 中的素元值。其余各项为 $\epsilon_\ell^{-a}$ 在几何 Frobenius 上的值。如果与目标端相伴的一个连续表示具有这些 赫克多项式，那么在 $E$ 的密度为一的非分歧一次素理想集上，可得归一化的迹
+在几何 Frobenius 处用 $\alpha^{-1}$ 对目标端作归一化扭曲后，一次项系数的相反数为 $q^{t_0}/\beta+\sum_{a=0}^{t_0-1}q^a$。为核对归一化，记 $u=\nu\eta$。偶数秩时的分裂约定为 $a_V=u\,\upsilon_{U(1)}^{z}$，其中 $\upsilon_{U(1)}(x/\bar x)=\upsilon(x)^2$。因此 $\beta=q^{z}u(\varpi_w/\bar\varpi_w)$。由此首项为 $q^{z-1}u(\varpi_w/\bar\varpi_w)^{-1}$，即 $u(x/\bar x)^{-1}|x|^{1-z}$ 在  \hyperref[rankone:main]{\S\ref*{rankone:main}} 中的素元值。其余各项为 $\epsilon_\ell^{-a}$ 在几何 Frobenius 上的值。如果与目标端相伴的一个连续表示具有这些 赫克多项式，那么在 $E$ 的密度为一的非分歧一次素理想集上，可得归一化的迹
 \[
  \eta^{-1}_{\ell}\tau+\sum_{a=0}^{2z-2}\epsilon_\ell^{-a},
 \]
-其中 $\eta_\ell$ 是 $x\mapsto\eta(x/\bar x)$ 的 $\ell$ 进实现。在分歧集以外，一次素理想在 $E^+$ 上分裂，其余绝对剩余次数至少为二的素理想的范数倒数之和收敛。由 \namedresult{chebotarev}{切博塔廖夫密度定理（Chebotarev density theorem）}~\cite[Theorem~8.31]{milneANT}及连续性，这一迹等式可推广到 $G_E$，再用零特征的特征标理论即可认同半单化。
+其中 $\eta_\ell$ 是 $x\mapsto\eta(x/\bar x)$ 的 $\ell$ 进实现。在分歧集以外，一次素理想在 $E^+$ 上分裂，其余绝对剩余次数至少为二的素理想的范数倒数之和收敛。由 \namedresult{chebotarev}{切博塔廖夫密度定理（Chebotarev density theorem）}~\cite[{\href{https://www.jmilne.org/math/CourseNotes/ANT.pdf}{Theorem~8.31}}]{milneANT}及连续性，这一迹等式可推广到 $G_E$，再用零特征的特征标理论即可认同半单化。
 
 这一局部计算用到了上述分裂作用。要将它用于本文的提升，还须在这些归一化下辨认实际的非分歧截面与等变整体配对，并给出相伴的目标端表示。整扩张类与逐生成元的消分母算子还需要各自的一阶同余。对较高秩的分支，还需要分歧标记的相容性，以及主直和项中某个格上的整矩阵由相应算子张成。
 

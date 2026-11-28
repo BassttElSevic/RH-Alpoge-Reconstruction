@@ -7,13 +7,13 @@
   \fi}
 \newcommand{\linkedstatementhead}[2]{%
   \ifcsname statementdest@#1\endcsname
-    \hyperlink{\csuse{statementdest@#1}}{\textcolor{glossarygreen}{#2}}%
+    \hyperlink{\csuse{statementdest@#1}}{\textcolor{internalblue}{#2}}%
   \else
     #2%
   \fi}
 \makeatother
 \DeclareRobustCommand{\guidetitle}[2]{%
-  \hyperlink{guide:#1}{\textcolor{glossarygreen}{#2}}}
+  \hyperlink{guide:#1}{\textcolor{internalblue}{#2}}}
 \pdfstringdefDisableCommands{\def\guidetitle#1#2{#2}}
 \AtBeginDocument{%
   \mapstatement{lem:p1landau}{concept:landau-one-sided}%

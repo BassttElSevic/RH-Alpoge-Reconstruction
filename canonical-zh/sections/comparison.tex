@@ -11,22 +11,22 @@
 \begin{equation}\label{sz:nonneg}
  H\ge0,\qquad U>0,\quad V>0 .
 \end{equation}
-此证明无须判定 $\Tot_D$ 的符号。
+式~\eqref{sz:nonneg} 的证明无须判定 $\Tot_D$ 的符号。
 
-\begin{chatAtheorem}[带符号的行列式比较（Signed determinant comparison）]\label{sz:conclusion} 对一组容许数据 $D$，假设\hyperref[A:main]{定理 A（Theorem A）}、\hyperref[B:statement]{定理 B（Theorem B）}、\hyperref[c3:statement]{定理 C（Theorem C）} 的构造假设成立，分别见第~\ref{A:section}、\ref{B:frontier}、\ref{c3:frontier} 节。则这组数据的带符号的超额量满足 \eqref{eq:det}。
+\begin{chatAtheorem}[带符号的行列式比较（Signed determinant comparison）]\label{sz:conclusion} 对一组容许数据 $D$，假设\hyperref[A:main]{定理 A（Theorem A）}、\hyperref[B:statement]{定理 B（Theorem B）}、\hyperref[c3:statement]{定理 C（Theorem C）} 的构造假设成立，分别见\hyperref[A:section]{第~\ref*{A:section}}、\ref{B:frontier}、\hyperref[c3:frontier]{\ref*{c3:frontier}~节}。则这组数据的带符号的超额量满足 \eqref{eq:det}。
 \end{chatAtheorem}
 \begin{proof}
 取 \eqref{B:witnesses} 中的集合 $t$ 和实际构造的有序族。向量 $y_i=P_{g_i}\phi_i$ 满足 $g_i\in t$ 和 $\phi_i\in\mathcal S\subset\mathcal I$，其中 $\mathcal S$ 为\statementref{定理}{A:main} 的短向量集。记 $h=H-m\Tot_D+V$。固定 $\sigma$，\eqref{sz:covol} 中的矩阵就是通常的复欧氏空间中各列 $G_{\rm cl}^{1/2}v_\sigma(y_i)$ 的格拉姆矩阵。由\namedresult{gram-schmidt}{格拉姆–施密特正交化（Gram--Schmidt orthogonalization）}，其行列式等于各列正交投影余量的长度平方之积，故不超过 $\prod_i N_\sigma(y_i)\le e^{nh}$。线性相关族的行列式为零，同样满足此不等式。此论证对每个 $\sigma$ 均成立，即便 $h<0$ 亦然。这便证明了 $\hyperref[sz:covol]{\operatorname{CovolumeLe}(y,c)}$，其中
-\begin{equationwithuse}{use:det-bounds}\label{sz:upper}
+\begin{equation}\label{sz:upper}
  c=n(H-m\Tot_D+V).
-\end{equationwithuse}
+\end{equation}
 再看指数。同样的 $\phi_i$ 均为整的，并采用同样的见证 $g_i\in t$。因此，指数估计 \eqref{eq:short-index} 给出预算 $2|t|d_SU$。将 \eqref{B:theorem} 中对 $|t|d_S$ 的界乘以 $2U>0$，得到
-\begin{equationwithuse}{use:det-bounds}\label{sz:budget}
+\begin{equation}\label{sz:budget}
  2|t|d_SU\le d_TJ,\qquad J=10U\log(1+2b^2).
-\end{equationwithuse}
+\end{equation}
 放宽 \eqref{sz:index} 中的预算后，原来的局部矩阵仍然适用。因此 $\hyperref[def:indexle]{\operatorname{IndexLe}(y,\Delta)}$ 成立，其中 $\Delta=d_TJ$。
 
-这些向量线性无关，且 $(1-4/b^2)d_T\le n\le d_T$，恰好符合\hyperref[c3:statement]{定理 C（Theorem C）} 的秩假设。补全所得基的前 $n$ 列就是这些原始列。\hypertarget{use:det-bounds}{}将 \eqref{sz:upper} 和 \eqref{sz:budget} 代入 \eqref{c3:theorem}，得到
+这些向量线性无关，且 $(1-4/b^2)d_T\le n\le d_T$，恰好符合\hyperref[c3:statement]{定理 C（Theorem C）} 的秩假设。补全所得基的前 $n$ 列就是这些原始列。将 \eqref{sz:upper} 和 \eqref{sz:budget} 代入 \eqref{c3:theorem}，得到
 \[
  d_T(H-3V)\le n(H-m\Tot_D+V)+2d_TJ.
 \]

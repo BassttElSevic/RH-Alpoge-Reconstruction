@@ -1,5 +1,5 @@
 \subsection{从标架整性地恢复位置}
-\label{app:local-frame-recovery} 我们证明\statementref{附录}{sz:shells} 第二项条件中关于稳定乘积和重构的断言。整个论证在所有选定有限处的直积上进行。设 $A=\prod_v A_v$ 为相应局部域的直积，$R=\prod_v\mathcal O_v$，按 $\operatorname{vol}(R)=1$ 归一化加法测度。用 $L$ 表示局部 厄米特空间（Hermitian space）的坐标 $R$ 格，$h$ 表示其 厄米特型（Hermitian form），关于第二个变元线性。此型在 $L$ 上为整且幺模。用 $E_i=\sum_{a<i} A e_a$ 表示其迷向标架旗，设 $0\le i\le\varrho$，且 $Y_i=E_i^\perp/E_i$。Bessel 幺幂群 $U$ 保持这面旗，模 $E_i$ 固定 $e_i$，并在 $Y_{\varrho}$ 上恒等作用。这些就是定义该群的上单位三角矩阵的对角块。记 $K$ 为 $L$ 的稳定子，$K_M$ 为它在 $L/ML$ 上作用的核。水平 $M$ 为整，在对合下不变，并在每个因子中非零。
+\label{app:local-frame-recovery} 我们证明\statementref{附录}{sz:shells} \hyperref[condition:shell:2]{第二项条件}中关于稳定乘积和重构的断言。整个论证在所有选定有限处的直积上进行。设 $A=\prod_v A_v$ 为相应局部域的直积，$R=\prod_v\mathcal O_v$，按 $\operatorname{vol}(R)=1$ 归一化加法测度。用 $L$ 表示局部 厄米特空间（Hermitian space）的坐标 $R$ 格，$h$ 表示其 厄米特型（Hermitian form），关于第二个变元线性。此型在 $L$ 上为整且幺模。用 $E_i=\sum_{a<i} A e_a$ 表示其迷向标架旗，设 $0\le i\le\varrho$，且 $Y_i=E_i^\perp/E_i$。Bessel 幺幂群 $U$ 保持这面旗，模 $E_i$ 固定 $e_i$，并在 $Y_{\varrho}$ 上恒等作用。这些就是定义该群的上单位三角矩阵的对角块。记 $K$ 为 $L$ 的稳定子，$K_M$ 为它在 $L/ML$ 上作用的核。水平 $M$ 为整，在对合下不变，并在每个因子中非零。
 
 对 $g,g'=gx$ 和 $w\in E_i^\perp$，若下式成立，就称 $w'$ 为匹配提升：
 \[
@@ -32,7 +32,7 @@
 事实上，$z'-z\in E_i$、$w_0'\perp E_i$，且 $h(z,e_i)=1$。分别施以 $g'^{-1}$ 与 $g^{-1}$ 后，两项配对模 $M$ 同余，因为这两对向量均为整且模 $ML$ 同余。此时 $w'=\alpha z'+w_0'-\mu f'$ 与 $w$ 模 $E_i$ 同类；施以 $g'^{-1}$ 后，被减项模 $ML$ 为零。归纳得证。在 $i=0$，$w$ 的唯一提升就是 $w$ 本身。在 $g$ 的各列取 $w$，得 $(x^{-1}-1)L\subset ML$。再取 厄米特伴随（Hermitian adjoint）并用幺模性，还得 $(x-1)L\subset ML$。因此 $x\in K_M$。
 \end{proof}
 
-特别地，对 $x\notin K_M$ 处的每个活动点，某个 $i$ 满足 $\operatorname{vol}(I_i)\le 1/2$。更精确地说，体积为 $\prod_v q_v^{-v(c_{i,v})}$，其中 $q_v$ 是剩余域基数，故在这里可以用 $(\min_v q_v)^{-1}$ 代替 $1/2$。这就验证了所述有限幺模模型的第二项几何条件。要把此深度转化为体积节省量的高次幂，仍需其余条件中的相关与积分估计。
+特别地，对 $x\notin K_M$ 处的每个活动点，某个 $i$ 满足 $\operatorname{vol}(I_i)\le 1/2$。更精确地说，体积为 $\prod_v q_v^{-v(c_{i,v})}$，其中 $q_v$ 是剩余域基数，故在这里可以用 $(\min_v q_v)^{-1}$ 代替 $1/2$。这就验证了所述有限幺模模型的\hyperref[condition:shell:2]{第二项几何条件}。要把此深度转化为体积节省量的高次幂，仍需其余条件中的相关与积分估计。
 
 \paragraph{底层为零时的配对及其归一化}
 设 $\eta$ 是 $U$ 上的 哈尔测度（Haar measure），令 $u_F=\eta(U\cap K_M)$，并令 $d\dot y$ 为 $U\backslash G_{\rm loc}$ 上按 $d\mu=d\eta\,d\dot y$ 归一化的商测度。记 $K_Mc\in K_M\backslash Z$ 为 $V_c(y)=\chi_M(yc^{-1})$，并置 $H_x(y)=\sum_c\overline{V_c(y)}V_c(yx)$。则
@@ -45,7 +45,7 @@
  \left(\int\left|\int H_x(y'\sigma)\,d\theta_{>0}(y')\right|
                   \,d\theta_0(\sigma)\right)^2 .
 \]
-由三角不等式即得 $|a_Z(x)|^2\le u_F^2 P_Z(x)$，也就是\statementref{附录}{sz:shells} 的第一项条件，对这些归一化的逐层测度，其系数为一。
+由\namedresult{triangle}{三角不等式（triangle inequality）}即得 $|a_Z(x)|^2\le u_F^2 P_Z(x)$，也就是\statementref{附录}{sz:shells} 的\hyperref[condition:shell:1]{第一项条件}，对这些归一化的逐层测度，其系数为一。
 
 \paragraph{分母理想的计数}
 对二进高度记 $n=\varrho+1$ 与 $H=2^j$，其中 $j\ge0$。$A$ 上矩阵 $D$ 的分母理想为 $J=\{c\in R:cD\text{ 为整}\}$。它由元素 $d\in R\cap A^\times$ 生成，在每个分量上，该生成元为一致化元的一次幂，指数取零和各矩阵元极点阶数的最大值。取 $D=(x-1)/M$。每个 $x$ 都属于最小二进高度 $H\ge [R:J]$ 的壳层，尺度 $\bar d d$ 使 $(\bar d d)D$ 为整。该尺度在对合下不变，其加法模为 $[R:J]^{-2}$，因为对合保持 $R$ 的测度，并将理想送到相同指数的理想。因此在规范 $2/|\bar d d|$ 中，该区域的代价至多为 $2 H^2$。
@@ -74,7 +74,7 @@
     t\,R_Z\,2^{2\cdot10^6 n^3+1287n} H^{10^5 n^2}.
  \tag{**}\label{eq:shell-integral}
 \]
-只需对此类函数中被 $P_Z$ 控制且支集在标架相关函数相应位置上的函数施加该断言。这个不等式是一项解析条件。\statementref{附录}{sz:shells} 的第三项几何条件也是如此：若每个活动标架的深度至少为 $e^{-1}$，则它给出加权的逐点增益 $P_Z^2\le e^{2s_F} W_Z$。以下无需估计 $K$ 以外各位置处的深向量。
+只需对此类函数中被 $P_Z$ 控制且支集在标架相关函数相应位置上的函数施加该断言。这个不等式是一项解析条件。\statementref{附录}{sz:shells} 的\hyperref[condition:shell:3]{第三项几何条件}也是如此：若每个活动标架的深度至少为 $e^{-1}$，则它给出加权的逐点增益 $P_Z^2\le e^{2s_F} W_Z$。以下无需估计 $K$ 以外各位置处的深向量。
 
 对 $H\ge2$ 取 $Z=K$ 和 $F=\mathbf 1_{K\cap S_H}P_K$。在此壳层上 $N(x)\ge\sqrt H$：当 $H=2$ 时，这由 $N(x)>1$ 的整性推出；当 $H\ge4$ 时，由 $N(x)>H/2$ 推出。由前面的乘积估计可取 $e=H^{-1/(4\varrho)}$。因此在 \eqref{eq:shell-integral} 中令 $t=e^{s_F}$ 得
 \[

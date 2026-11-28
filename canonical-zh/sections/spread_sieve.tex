@@ -6,12 +6,12 @@
 \]
 公共分量上的对角核是半正定的，故 \(F_i\) 为非负实数。假设局部积分恒等式 \(\int F_i=\Re\sum_{p,q}J_i(p,q)\) 成立，并令 \(w_i(p)\ge0\) 为权重。确切地说，假设在 Poisson 常数为 \(P_i=C_{{\rm Pois},i}\) 的测度下有如下估计：
 \begin{enumerate}
-\item 单侧 \namedresult{poisson}{泊松求和公式（Poisson summation formula）}可用于 \(F_i\)，且在对偶和中，非零 Fourier 系数的绝对值之和至多为 \(\epsilon(\sum_{p\in A^i}w_i(p))^2\)。
-\item 对末分量不同的首部 \(p,q\in A^i\)，有 \( |J_i(p,q)|\le\epsilon w_i(p)w_i(q)\)。
-\item 对 \(0\le i<n\)，有 \((\sum_{p\in A^i}w_i(p))^2\le
+\item\label{condition:sieve:1} 单侧 \namedresult{poisson}{泊松求和公式（Poisson summation formula）}可用于 \(F_i\)，且在对偶和中，非零 Fourier 系数的绝对值之和至多为 \(\epsilon(\sum_{p\in A^i}w_i(p))^2\)。
+\item\label{condition:sieve:2} 对末分量不同的首部 \(p,q\in A^i\)，有 \( |J_i(p,q)|\le\epsilon w_i(p)w_i(q)\)。
+\item\label{condition:sieve:3} 对 \(0\le i<n\)，有 \((\sum_{p\in A^i}w_i(p))^2\le
   \Gamma\prod_{j<i}P_j\)。
 \end{enumerate}
-第一项估计结合由积分恒等式给出的零频率项，说明 \(D_{i+1}\) 至多为 \(P_i(\Re\sum_{p,q}J_i(p,q)+\epsilon(\sum_p w_i(p))^2)\)。在这个不加限制的首部和中，末分量相等的项贡献 \(D_i\)。由第二项估计，其余配对的贡献至多为 \(\epsilon(\sum_p w_i(p))^2\)。当 \(i=0\) 时没有其余配对。因此
+\hyperref[condition:sieve:1]{第一项估计}结合由积分恒等式给出的零频率项，说明 \(D_{i+1}\) 至多为 \(P_i(\Re\sum_{p,q}J_i(p,q)+\epsilon(\sum_p w_i(p))^2)\)。在这个不加限制的首部和中，末分量相等的项贡献 \(D_i\)。由\hyperref[condition:sieve:2]{第二项估计}，其余配对的贡献至多为 \(\epsilon(\sum_p w_i(p))^2\)。当 \(i=0\) 时没有其余配对。因此
 \[
  \frac{D_{i+1}}{\prod_{j\le i}P_j}
  \le \frac{D_i}{\prod_{j<i}P_j}+2\epsilon\Gamma .
@@ -23,4 +23,4 @@
  \epsilon=C_{\rm dec}\,b^{2002n^9f},\qquad
  \Gamma=b^{400n^9f}.
 \]
-由于 \(2n\le b^{n^9 f}\)，这些界给出所述筛法不等式。它们把零层的质量与衰减性在两处发挥的作用分别列出。若末分量 \(t,s\) 不等，则有限频率为 \((t^{-1}-s^{-1})/M\)，它是非零元素，且当 \(1/M\) 在所选各处之外为整时，此元素在那些地方也为整。这些频率上的逐点衰减界给出第 2 项。\sectionref{moment:sieve}证明了权重界，并在整个对偶格上对一个显式优函数求和。实际用到的核须满足该节中的局部控制、积分、支集和正性假设。
+由于 \(2n\le b^{n^9 f}\)，这些界给出所述筛法不等式。它们把零层的质量与衰减性在两处发挥的作用分别列出。若末分量 \(t,s\) 不等，则有限频率为 \((t^{-1}-s^{-1})/M\)，它是非零元素，且当 \(1/M\) 在所选各处之外为整时，此元素在那些地方也为整。这些频率上的逐点衰减界给出\hyperref[condition:sieve:2]{第 2 项}。\sectionref{moment:sieve}证明了权重界，并在整个对偶格上对一个显式优函数求和。实际用到的核须满足该节中的局部控制、积分、支集和正性假设。

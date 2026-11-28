@@ -13,9 +13,9 @@
 $\operatorname{GL}_d(k)$ 上的函数 $\tau_P$ 是对应于 $\eta|_{k_d^\times}$ 的轨道的尖点特征标。其在单位元的值为 $\prod_{j=1}^{d-1}(q^j-1)$。
 \end{lemma}
 \begin{proof}\leavevmode\hypertarget{proof:lem:fitted-primary-character}{}
-只有半单 $W$ 有贡献。事实上，对非半单模 $W$，其基座，即所有单子模之和，是非零真子模。对长度归纳，可得每个非半单真子模的贡献均为零。在其他真子模上 M\"obius 值之和等于对基座的整个子模格求和，故为零。由 M\"obius 递推公式得 $\mu(0,W)=0$。
+只有半单 $W$ 有贡献。事实上，对非半单模 $W$，其基座，即所有单子模之和，是非零真子模。对长度归纳，可得每个非半单真子模的贡献均为零。在其他真子模上 M\"obius 值之和等于对基座的整个子模格求和，故为零。由 \namedresult{mobius-recurrence}{莫比乌斯递推公式（Möbius recurrence）}得 $\mu(0,W)=0$。
 
-对特征多项式的每个不同的首一不可约因子 $H$，记 $s_H=\deg H$、$Q_H=q^{s_H}$，以 $m_H$ 表示 $k[X]/(H)$ 在 $V$ 的基座中的重数。每个非零半单子模均由 $\mathbb F_{Q_H}^{m_H}$ 的若干子空间指定。以 $n_H$ 表示它们的维数，并记 $B_H=\sum_{H(z)=0}\eta(z)$，其中对不同的根求和。于是 $\beta_\eta(g|_W)=\sum_H n_H B_H$。对 $\mathbb F_Q$ 上维数为 $n$ 的向量空间，其 M\"obius 值为 $(-1)^n Q^{\binom n2}$。这由 M\"obius 递推公式和有限 $q$ 二项式恒等式得到：
+对特征多项式的每个不同的首一不可约因子 $H$，记 $s_H=\deg H$、$Q_H=q^{s_H}$，以 $m_H$ 表示 $k[X]/(H)$ 在 $V$ 的基座中的重数。每个非零半单子模均由 $\mathbb F_{Q_H}^{m_H}$ 的若干子空间指定。以 $n_H$ 表示它们的维数，并记 $B_H=\sum_{H(z)=0}\eta(z)$，其中对不同的根求和。于是 $\beta_\eta(g|_W)=\sum_H n_H B_H$。对 $\mathbb F_Q$ 上维数为 $n$ 的向量空间，其 M\"obius 值为 $(-1)^n Q^{\binom n2}$。这由 \namedresult{mobius-recurrence}{莫比乌斯递推公式（Möbius recurrence）}和\namedresult{q-binomial}{有限 q 二项式定理（finite q-binomial theorem）}得到：
 \[
  \sum_{n=0}^{m}{m\brack n}_Q(-1)^n Q^{\binom n2}u^n
        =\prod_{j=0}^{m-1}(1-Q^j u),
@@ -36,4 +36,4 @@ $\operatorname{GL}_d(k)$ 上的函数 $\tau_P$ 是对应于 $\eta|_{k_d^\times}$
 此时 $s_H\mid d$，故求和中出现的根均位于 $k_d$。再者，延拓标量后有 $m_H=\dim_{k_d}\ker(g-z)$，这在每个循环准素直和项上即可看出。所有共轭类上的这些值都与正则特征标 $\eta|_{k_d^\times}$ 的 \namedresult{green-cuspidal-character}{格林的尖点特征标公式（Green's cuspidal character formula）}一致，所用形式见 D.~Prasad，\emph{The space of degenerate Whittaker models for general linear groups over a finite field}，Int. Math. Res. Not. (2000)，第~ 11 期，\href{https://repository.ias.ac.in/36158/1/36158.pdf}{定理 2，第~ 581--582 页}~\cite{prasad}。在 $g=1$ 处取 $H=X-1$、$m_H=d$ 及 $B_H=1$，两个 $(-1)^{d-1}$ 因子抵消。
 \end{proof}
 
-对无平方因子标号，拟合特征标按定义是这些准素因子的 Hall 乘积，即它们的抛物诱导。互异的不可约多项式给出不同的尖点标号，因为其次数不同，或其 弗罗贝尼乌斯轨道不同。因此 \S 10.4 的无平方因子标号论证及旗计数可直接用于取正号的拟合特征标。F7 中有限准素特征标的辨认由此完成。F7 中内形式的比较和无穷处形式次数的匹配涉及另外的对象。
+对无平方因子标号，拟合特征标按定义是这些准素因子的 Hall 乘积，即它们的抛物诱导。互异的不可约多项式给出不同的尖点标号，因为其次数不同，或其 弗罗贝尼乌斯轨道不同。因此 \sectionref{B:arithmetic} 的无平方因子标号论证及旗计数可直接用于取正号的拟合特征标。\hyperref[assumption:B:F7]{F7} 中有限准素特征标的辨认由此完成。\hyperref[assumption:B:F7]{F7} 中内形式的比较和无穷处形式次数的匹配涉及另外的对象。
